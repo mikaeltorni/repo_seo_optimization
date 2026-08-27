@@ -1,0 +1,114 @@
+# SEO Optimization Repository Instructions
+
+These instructions govern the local `seo_optimization` repository and every
+SEO/documentation maintenance run it coordinates.
+
+## Mandatory initialization reconciliation
+
+At the start of every run, before reading a scorecard as current or editing any
+repository, query GitHub for the owner's actual public inventory:
+
+```bash
+gh repo list mikaeltorni --visibility public --limit 1000 \
+  --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
+```
+
+For every result, use the immutable GitHub `id` as the identity key and verify
+the current name, full name, URL, visibility, archived state, fork state, and
+default branch with `gh repo view`. Compare that result with
+`repositories.yaml` and reconcile it before any SEO work:
+
+- A new, non-archived public repository is added to `repositories.yaml`, added
+  to `active_public_repositories`, and receives a correctly named scorecard.
+- A changed name or owner path is correlated by immutable `id`, not by the old
+  slug. Update `name`, `full_name`, URL, default branch, and scorecard path as
+  needed, while recording the prior name/path in `rename_history` and retaining
+  the existing scorecard history.
+- A repository that becomes private, archived, or temporarily unavailable is
+  removed from `active_public_repositories` and marked inactive in the registry;
+  its scorecard is retained and never deleted.
+- A repository that returns to the public, non-archived inventory is reactivated
+  by the same immutable `id` and its retained scorecard is resumed.
+- A repository must not be removed merely because its name changed. Do not
+  rename, change visibility, archive, or delete a GitHub repository yourself.
+
+After reconciliation, report additions, renames, deactivations, and
+reactivations in the relevant registry commit. The active list is the set of
+repositories that need continuous SEO review.
+
+## Active public repositories at initialization
+
+This table is the human-readable mirror of `repositories.yaml`. It was checked
+against GitHub on 2026-08-27 and must be updated in the same reconciliation
+commit whenever the public inventory changes:
+
+| Repository | Default branch | Scorecard |
+| --- | --- | --- |
+| `programming_prompts` | `master` | `scorecards/programming_prompts.md` |
+| `FluxImageGenerationAgentSystem` | `master` | `scorecards/FluxImageGenerationAgentSystem.md` |
+| `scripts` | `master` | `scorecards/scripts.md` |
+| `coding_tools` | `master` | `scorecards/coding_tools.md` |
+| `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
+| `luna_prompts_contest_solutions` | `master` | `scorecards/luna_prompts_contest_solutions.md` |
+| `prompt_challenge_generator` | `master` | `scorecards/prompt_challenge_generator.md` |
+| `pxpipe` | `main` | `scorecards/pxpipe.md` |
+| `ARC-AGI-3-Agents` | `main` | `scorecards/ARC-AGI-3-Agents.md` |
+
+## Scorecard ownership and layout
+
+- Scorecards belong only in this repository under `scorecards/`; never recreate
+  `docs/seo-scorecard.md` in a front-facing repository after migration.
+- Use the current repository name in the scorecard filename. If a rename occurs,
+  move the scorecard within this repository in the same migration and preserve
+  its complete `## Round history`.
+- Every scorecard must retain the exact GitHub SEO sections: Keyword model,
+  Criteria, Not applicable, Penalties, Pending user actions, and Round history.
+- Every round must be freshly measured. Never copy a score forward without
+  rerunning the metadata, link, structure, health, registry, and activity checks.
+- Record zero penalties explicitly. Use N/A only with a concrete reason.
+
+## Editing front-facing repositories
+
+When an active public repository needs improvement:
+
+1. Read its `AGENTS.md` and `CLAUDE.md` first, if present.
+2. Work in `/home/mk/projects/.worktrees/` on a task-specific branch such as
+   `docs/seo-<topic>-<date>`; prove the worktree path and branch before editing.
+3. Audit the actual code entry points, manifest, CLI/API surface, README, and
+   existing public metadata before writing claims.
+4. Make one focused, truthful improvement at a time; verify commands and links.
+5. Commit in the task worktree, merge into the repository's local default branch
+   with `git merge --no-ff`, and leave the remote untouched unless explicitly
+   authorized.
+
+The front-facing repository's deletion of its old scorecard is a separate
+commit whose message must say that the scorecard moved to `seo_optimization`.
+Do not rewrite the front repository's history. The deletion commit preserves all
+earlier scorecard commits in `git log --follow`.
+
+## Adding and updating scorecards here
+
+Add or migrate scorecards one at a time. Each scorecard gets its own commit,
+for example:
+
+```text
+docs(scorecard): add programming_prompts audit
+```
+
+Use a separate migration/removal commit in the source repository, for example:
+
+```text
+docs(seo): move scorecard to seo_optimization
+```
+
+Before committing a scorecard, verify that its file path matches
+`repositories.yaml`, its rubric-row sum matches the headline score, its history
+contains every prior round, and its evidence comes from the current audit.
+
+## Safety and publication boundary
+
+This repository is intended to remain local/private. Never push it, create a
+remote, publish a docs site, submit directory listings, edit the owner's profile,
+or send external messages without explicit authorization in the current task.
+Remote About descriptions/topics are separate metadata writes; record them and
+verify them, but do not infer permission to publish repository history.
