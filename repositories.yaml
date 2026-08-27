@@ -1,0 +1,128 @@
+schema_version: 1
+owner: mikaeltorni
+inventory_checked_on: 2026-08-27
+discovery_command: >-
+  gh repo list mikaeltorni --visibility public --limit 1000
+  --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
+
+active_public_repositories:
+  - programming_prompts
+  - FluxImageGenerationAgentSystem
+  - scripts
+  - coding_tools
+  - prompt_engineering_for_software_development
+  - luna_prompts_contest_solutions
+  - prompt_challenge_generator
+  - pxpipe
+  - ARC-AGI-3-Agents
+
+repositories:
+  - id: R_kgDOOL21WQ
+    name: programming_prompts
+    full_name: mikaeltorni/programming_prompts
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/programming_prompts
+    scorecard: scorecards/programming_prompts.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOPDlhWQ
+    name: FluxImageGenerationAgentSystem
+    full_name: mikaeltorni/FluxImageGenerationAgentSystem
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem
+    scorecard: scorecards/FluxImageGenerationAgentSystem.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDONznaPA
+    name: scripts
+    full_name: mikaeltorni/scripts
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/scripts
+    scorecard: scorecards/scripts.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOOLbY0A
+    name: coding_tools
+    full_name: mikaeltorni/coding_tools
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/coding_tools
+    scorecard: scorecards/coding_tools.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDONyJUHA
+    name: prompt_engineering_for_software_development
+    full_name: mikaeltorni/prompt_engineering_for_software_development
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/prompt_engineering_for_software_development
+    scorecard: scorecards/prompt_engineering_for_software_development.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOQLUEAw
+    name: luna_prompts_contest_solutions
+    full_name: mikaeltorni/luna_prompts_contest_solutions
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/luna_prompts_contest_solutions
+    scorecard: scorecards/luna_prompts_contest_solutions.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOQLCOog
+    name: prompt_challenge_generator
+    full_name: mikaeltorni/prompt_challenge_generator
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/prompt_challenge_generator
+    scorecard: scorecards/prompt_challenge_generator.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOTiqGJA
+    name: pxpipe
+    full_name: mikaeltorni/pxpipe
+    visibility: public
+    archived: false
+    is_fork: true
+    parent_full_name: teamchong/pxpipe
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/pxpipe
+    scorecard: scorecards/pxpipe.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOPYCnew
+    name: ARC-AGI-3-Agents
+    full_name: mikaeltorni/ARC-AGI-3-Agents
+    visibility: public
+    archived: false
+    is_fork: true
+    parent_full_name: arcprize/ARC-AGI-3-Agents
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/ARC-AGI-3-Agents
+    scorecard: scorecards/ARC-AGI-3-Agents.md
+    continuous_seo_review: true
+    rename_history: []
