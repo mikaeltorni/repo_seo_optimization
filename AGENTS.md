@@ -24,11 +24,17 @@ default branch with `gh repo view`. Compare that result with
   slug. Update `name`, `full_name`, URL, default branch, and scorecard path as
   needed, while recording the prior name/path in `rename_history` and retaining
   the existing scorecard history.
-- A repository that becomes private, archived, or temporarily unavailable is
-  removed from `active_public_repositories` and marked inactive in the registry;
-  its scorecard is retained and never deleted.
-- A repository that returns to the public, non-archived inventory is reactivated
-  by the same immutable `id` and its retained scorecard is resumed.
+- A repository that becomes private or archived is treated as inactive in
+  exactly the same way: remove it from `active_public_repositories` and the
+  active repository table, and mark it inactive in the registry. Retain its
+  scorecard and complete history in this repository; never delete the
+  scorecard.
+- A repository that is temporarily unavailable is also removed from
+  `active_public_repositories` and marked inactive in the registry; retain its
+  scorecard and history.
+- A repository that returns to the public, non-archived inventory, including an
+  unarchived repository, is reactivated by the same immutable `id` and its
+  retained scorecard is resumed.
 - A repository must not be removed merely because its name changed. Do not
   rename, change visibility, archive, or delete a GitHub repository yourself.
 
