@@ -8,13 +8,10 @@ discovery_command: >-
 active_public_repositories:
   - programming_prompts
   - FluxImageGenerationAgentSystem
-  - scripts
   - coding_tools
   - prompt_engineering_for_software_development
   - luna_prompts_contest_solutions
   - prompt_challenge_generator
-  - pxpipe
-  - ARC-AGI-3-Agents
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -44,13 +41,14 @@ repositories:
   - id: R_kgDONznaPA
     name: scripts
     full_name: mikaeltorni/scripts
-    visibility: public
+    visibility: private
     archived: false
     is_fork: false
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/scripts
     scorecard: scorecards/scripts.md
-    continuous_seo_review: true
+    continuous_seo_review: false
+    inactive_reason: private repository; retained for history
     rename_history: []
 
   - id: R_kgDOOLbY0A
@@ -111,7 +109,8 @@ repositories:
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/pxpipe
     scorecard: scorecards/pxpipe.md
-    continuous_seo_review: true
+    continuous_seo_review: false
+    inactive_reason: archived fork; retained for history
     rename_history: []
 
   - id: R_kgDOPYCnew
@@ -124,5 +123,6 @@ repositories:
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/ARC-AGI-3-Agents
     scorecard: scorecards/ARC-AGI-3-Agents.md
-    continuous_seo_review: true
+    continuous_seo_review: false
+    inactive_reason: archived fork; retained for history
     rename_history: []

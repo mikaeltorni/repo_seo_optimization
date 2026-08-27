@@ -9,7 +9,10 @@ focused on their actual software, prompts, research, or examples.
 
 `repositories.yaml` is the machine-readable source of truth for the public
 repositories that receive continuous review. It was checked against GitHub on
-2026-08-27 and currently contains nine active, non-archived public repositories.
+2026-08-27 and currently contains six active, non-archived public repositories.
+Private, archived, or otherwise unavailable repositories remain in the
+registry with their scorecards and history, but are excluded from the active
+review list.
 
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
