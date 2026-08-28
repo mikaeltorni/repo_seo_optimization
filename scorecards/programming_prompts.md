@@ -1,9 +1,9 @@
 # SEO Scorecard — programming_prompts
 
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
-- Round: 5   Date: 2026-08-28   Score: 73/100 (73/100 raw, 0 penalty; local candidate until push)
-- Verdict: local baseline recorded; reciprocal cross-link improvement pending
-- Public remote status: About description/topics are current; README, community files, and this scorecard are merged locally on master and remain unpushed.
+- Round: 6   Date: 2026-08-28   Score: 74.5/100 (74.5/100 raw, 0 penalty; local candidate until push)
+- Verdict: local optimization complete for this round; public publication remains user-owned
+- Public remote status: About description/topics are current; README, community files, docs site, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -39,19 +39,19 @@
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
 | E1 | License | 3 | 3 | LICENSE.md and gh community profile → MIT License recognized remotely | — |
-| E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; public community API remains 42% until push | — |
+| E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; gh api repos/mikaeltorni/programming_prompts/community/profile → health_percentage 100 | — |
 | E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
-| E4 | Community Standards | 3 | 3 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
-| F1 | Published site | 2 | 1 | docs/index.html + .nojekyll committed on master and served locally (`python3 -m http.server` → HTTP 200 for /, robots.txt, sitemap.xml, llms.txt, social-card.png); GitHub Pages is not yet enabled, so the canonical URL is not live | Half: the site exists and validates, but is unpublished. User-owned: enable Pages for the docs/ folder on master. |
-| F2 | Titles and descriptions | 2 | 2 | docs/index.html:6-7 — unique <title> measured at 52 chars (limit 60) and meta description at 129 chars (120-160 band), both checked by script this round | — |
-| F3 | Share cards | 2 | 2 | docs/index.html:12-22 — og:type/site_name/title/description/url/image plus twitter:card=summary_large_image and twitter:image, all pointing at the 1280x640 card that returns HTTP 200 | — |
-| F4 | Crawlability | 2 | 2 | docs/robots.txt (Allow + Sitemap line) and docs/sitemap.xml, parsed this round with ElementTree against the sitemaps.org 0.9 namespace; docs/index.html:8 carries <link rel="canonical"> | — |
-| F5 | Structured data | 2 | 2 | Two application/ld+json blocks in docs/index.html parsed with json.loads this round: SoftwareSourceCode and FAQPage (5 questions), each question also asserted present in the visible page text | — |
+| E4 | Community Standards | 3 | 3 | gh api repos/mikaeltorni/programming_prompts/community/profile → health_percentage 100 with code of conduct, contributing, license, pull-request template, and README files | — |
+| F1 | Published site | 2 | 1 | docs/index.html + .nojekyll + robots.txt + sitemap.xml + llms.txt + social-card.png on master; local server audit returned HTTP 200 for `/`, robots.txt, sitemap.xml, llms.txt, and social-card.png; GitHub Pages is not enabled, so the canonical URL is not live | Half: the site exists and validates, but is unpublished. User-owned: enable Pages for the docs/ folder on master. |
+| F2 | Titles and descriptions | 2 | 2 | docs/index.html:6-7 — unique <title> measured at 52 chars and meta description at 129 chars; both fit the measured 60-character title and 120–160-character description bands | — |
+| F3 | Share cards | 2 | 2 | docs/index.html:10-19 — Open Graph and Twitter title/description/url/image tags point at the local 1280×640 social-card.png; local server returned HTTP 200 for the image | — |
+| F4 | Crawlability | 2 | 2 | docs/robots.txt and docs/sitemap.xml — Allow/Sitemap directives and sitemaps.org 0.9 XML parsed successfully; docs/index.html:8 carries the canonical URL | — |
+| F5 | Structured data | 2 | 2 | docs/index.html:58-100 — SoftwareSourceCode and FAQPage JSON-LD blocks parsed with json.loads; all five FAQ questions also appear in visible page text | — |
 | G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
 | G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
 | G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
 | G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
-| H1 | Own-network cross-links | 3 | 1.5 | README.md → descriptive links to programming_prompts, prompt_engineering_for_software_development, and prompt_challenge_generator; reciprocal research link is present | Add only relevant reciprocal project links as the owner network grows. |
+| H1 | Own-network cross-links | 3 | 3 | README.md:38-45 → descriptive links to prompt_engineering_for_software_development, prompt_challenge_generator, and coding_tools; each has a reciprocal link back in its README | — |
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
@@ -87,3 +87,4 @@
 | 3 | 2026-08-28 | 59.5/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 62.5/100 | Added an accessible above-fold content-flow diagram; remaining public-surface work is user-owned. |
 | 5 | 2026-08-28 | 73/100 | Removed the README keyword-list block, added a reciprocal link to coding_tools, removed the SEO-round CI workflow, and built a docs/ GitHub Pages site (canonical, Open Graph/Twitter card, 1280x640 social card, robots.txt, sitemap.xml, llms.txt, SoftwareSourceCode + FAQPage JSON-LD); enabling Pages, the About homepage, and the social-preview upload remain user-owned. |
+| 6 | 2026-08-28 | 74.5/100 | Fresh audit after the shared no-CI policy and reciprocal-link merge: confirmed 100% community health, full reciprocal network evidence, and local HTTP 200 for every docs-site resource. |
