@@ -1,7 +1,7 @@
 # SEO Scorecard — pxpipe
 
 - Canonical URL: <https://github.com/mikaeltorni/pxpipe>
-- Round: 2   Date: 2026-08-27   Score: 66.5/100 (66.5/100 raw, 0 penalty; local candidate until push)
+- Round: 3   Date: 2026-08-28   Score: 73.3/100 (64.5/88 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on main and remain unpushed.
 
@@ -34,19 +34,19 @@
 | C5 | Accessible references | 2 | 2 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | — |
 | C6 | Positioning | 2 | 2 | README.md FAQ, scope, and limitations → project purpose and non-goals are explicit | — |
 | D1 | Question-shaped FAQ | 3 | 3 | README.md → five or more question-shaped FAQ headings with explanatory answers | — |
-| D2 | llms.txt | 2 | 2 | llms.txt:1-40 → concise machine-readable definition, scope, canonical URL, and quickstart | — |
-| D3 | Definitional sentence | 2 | 2 | README.md, llms.txt, and About → the same exact Name-is-category-for-audience sentence is repeated | — |
+| D2 | llms.txt | 2 | N/A | owner policy: no `llms.txt` in any repository — the machine-readable definition is carried by the README and the About text | — |
+| D3 | Definitional sentence | 2 | 2 | README.md and About → the same exact Name-is-category-for-audience sentence is repeated | — |
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | package.json:3-41 → package description, keywords, repository, homepage, and MIT license; npm metadata is upstream-owned | — |
 | E1 | License | 3 | 3 | LICENSE and gh community profile → MIT License recognized remotely | — |
 | E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; public community API remains 42% until push | — |
 | E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
 | E4 | Community Standards | 3 | 3 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
-| F1 | Published site | 2 | 0 | No owned published documentation site was present; repository docs remain the canonical local surface | No further local action is warranted until the relevant external surface is available. |
-| F2 | Titles and descriptions | 2 | 0 | No owned HTML/docs-site pages were present to measure title and description tags | No further local action is warranted until the relevant external surface is available. |
-| F3 | Share cards | 2 | 0 | No owned HTML/docs-site pages were present to measure Open Graph/Twitter tags | No further local action is warranted until the relevant external surface is available. |
-| F4 | Crawlability | 2 | 0 | No owned docs site with sitemap.xml, robots.txt, and canonical tags was present | No further local action is warranted until the relevant external surface is available. |
-| F5 | Structured data | 2 | 0 | No owned docs site with SoftwareSourceCode/FAQPage JSON-LD was present | No further local action is warranted until the relevant external surface is available. |
+| F1 | Published site | 2 | N/A | owner policy: no static docs site — the repository is read on GitHub itself and GitHub Pages stays disabled | — |
+| F2 | Titles and descriptions | 2 | N/A | owner policy: no site pages, so no titles or meta descriptions | — |
+| F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
+| F4 | Crawlability | 2 | N/A | owner policy: no `robots.txt` or `sitemap.xml`, because there is no published site to crawl | — |
+| F5 | Structured data | 2 | N/A | owner policy: no site pages to carry JSON-LD structured data | — |
 | G1 | Published artifact | 3 | 3 | npm view pxpipe-proxy → published package exists; package name is documented with npx pxpipe-proxy | — |
 | G2 | Registry metadata mirrors the repo | 3 | 0 | npm view pxpipe-proxy → registry description/repository still point to teamchong/pxpipe, so it does not fully mirror this fork | Publish only if this project has a user-owned, stable ecosystem artifact. |
 | G3 | Releases | 2 | 0 | gh release list → no GitHub release despite package availability | No further local action is warranted until the relevant external surface is available. |
@@ -59,16 +59,20 @@
 | I2 | Release cadence | 1 | 1 | CHANGELOG.md:5-23 → latest package release entry 0.10.0 dated 2026-07-22 | — |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
-
 ## Not applicable
 | ID | Reason |
 | --- | --- |
-| — | No criteria were marked not applicable in Round 2; all rubric dimensions remain measurable. |
+| D2 | llms.txt out of scope by owner policy |
+| F1 | static docs site out of scope by owner policy |
+| F2 | static docs site out of scope by owner policy |
+| F3 | static docs site out of scope by owner policy |
+| F4 | static docs site out of scope by owner policy |
+| F5 | static docs site out of scope by owner policy |
 
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site is published. |
+| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site exists by owner policy. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
@@ -82,3 +86,4 @@
 | --- | --- | ---: | --- |
 | 1 | 2026-08-27 | 51/100 | Baseline audit recorded before this round's documentation and metadata changes. |
 | 2 | 2026-08-27 | 66.5/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
+| 3 | 2026-08-28 | 73.3/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
