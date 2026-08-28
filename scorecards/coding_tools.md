@@ -1,8 +1,8 @@
 # SEO Scorecard — coding_tools
 
 - Canonical URL: <https://github.com/mikaeltorni/coding_tools>
-- Round: 4   Date: 2026-08-28   Score: 61.5/100 (63.5/100 raw, 2 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; one broken public link is queued for cleanup
+- Round: 5   Date: 2026-08-28   Score: 63.5/100 (63.5/100 raw, 0 penalty; local candidate until push)
+- Verdict: local optimization complete for this round; public publication remains user-owned
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
@@ -68,7 +68,7 @@
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| P6 | Broken links or missing images in the README or docs site | −2 | README.md:49 → https://github.com/mikaeltorni/scripts returned 404 because the linked repository is private and inaccessible to public readers. |
+| — | Broken links or missing images in the README or docs site | 0 | README.md:49 → replacement Programming Prompts commit-guidelines link returned HTTP 200; local docs/commit-flow.svg parsed successfully and all added references resolve. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
@@ -84,3 +84,4 @@
 | 2 | 2026-08-27 | 60.5/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 60.5/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 61.5/100 | Added an accessible above-fold commit-flow diagram; recorded the pre-existing private-repository link penalty for focused cleanup. |
+| 5 | 2026-08-28 | 63.5/100 | Replaced the inaccessible private-repository link with a verified public Programming Prompts commit-guidelines link; penalty cleared. |
