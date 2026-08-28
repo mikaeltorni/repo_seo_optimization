@@ -1,9 +1,9 @@
 # SEO Scorecard — luna_prompts_contest_solutions
 
 - Canonical URL: <https://github.com/mikaeltorni/luna_prompts_contest_solutions>
-- Round: 4   Date: 2026-08-28   Score: 64/100 (64/100 raw, 0 penalty; local candidate until push)
+- Round: 5   Date: 2026-08-28   Score: 73/100 (73/100 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
+- Public remote status: About description/topics are current; README, community files, docs site, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -39,14 +39,14 @@
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and dataset type | — |
 | E1 | License | 3 | 3 | LICENSE and gh community profile → MIT License recognized remotely | — |
-| E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; public community API remains 42% until push | — |
+| E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; gh api repos/mikaeltorni/luna_prompts_contest_solutions/community/profile → health_percentage 100 | — |
 | E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
-| E4 | Community Standards | 3 | 3 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
-| F1 | Published site | 2 | 0 | No owned published documentation site was present; repository docs remain the canonical local surface | No further local action is warranted until the relevant external surface is available. |
-| F2 | Titles and descriptions | 2 | 0 | No owned HTML/docs-site pages were present to measure title and description tags | No further local action is warranted until the relevant external surface is available. |
-| F3 | Share cards | 2 | 0 | No owned HTML/docs-site pages were present to measure Open Graph/Twitter tags | No further local action is warranted until the relevant external surface is available. |
-| F4 | Crawlability | 2 | 0 | No owned docs site with sitemap.xml, robots.txt, and canonical tags was present | No further local action is warranted until the relevant external surface is available. |
-| F5 | Structured data | 2 | 0 | No owned docs site with SoftwareSourceCode/FAQPage JSON-LD was present | No further local action is warranted until the relevant external surface is available. |
+| E4 | Community Standards | 3 | 3 | gh api repos/mikaeltorni/luna_prompts_contest_solutions/community/profile → health_percentage 100 with code of conduct, contributing, license, pull-request template, and README files | — |
+| F1 | Published site | 2 | 1 | docs/index.html + .nojekyll + robots.txt + sitemap.xml + llms.txt on master; local server audit returned HTTP 200 for `/`, robots.txt, sitemap.xml, llms.txt, and reference-flow.svg; GitHub Pages is not enabled, so the canonical URL is not live | Half: the site exists and validates, but is unpublished. User-owned: enable Pages for the docs/ folder on master. |
+| F2 | Titles and descriptions | 2 | 2 | docs/index.html:6-7 — unique <title> measured at 49 chars and meta description at 137 chars; both fit the measured 60-character title and 120–160-character description bands | — |
+| F3 | Share cards | 2 | 2 | docs/index.html:10-18 — Open Graph and Twitter title/description/url/image tags point at the local 1280×640 reference-flow.svg; local server returned HTTP 200 for the image | — |
+| F4 | Crawlability | 2 | 2 | docs/robots.txt and docs/sitemap.xml — Allow/Sitemap directives and sitemaps.org 0.9 XML parsed successfully; docs/index.html:9 carries the canonical URL | — |
+| F5 | Structured data | 2 | 2 | docs/index.html:20-21 — SoftwareSourceCode and FAQPage JSON-LD blocks parsed with json.loads; all three FAQ questions also appear in visible page text | — |
 | G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
 | G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
 | G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
@@ -68,12 +68,13 @@
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site is published. |
+| — | Broken links or missing images in the README or docs site | 0 | Local relative-file, heading-target, and docs-site asset audit found no broken references; the local site is not yet published. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 | Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/luna_prompts_contest_solutions push origin master |
+| Enable GitHub Pages for the docs/ folder | Publishing the validated local site is a repository setting only the owner can change. | gh api -X POST repos/mikaeltorni/luna_prompts_contest_solutions/pages -f 'source[branch]=master' -f 'source[path]=/docs' |
 | Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
@@ -84,3 +85,4 @@
 | 2 | 2026-08-27 | 61/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 61/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 64/100 | Added an accessible above-fold contest-solution reference-flow diagram; remaining public-surface work is user-owned. |
+| 5 | 2026-08-28 | 73/100 | Added a static docs landing page with canonical metadata, Open Graph/Twitter tags, crawl files, machine-readable llms.txt, and SoftwareSourceCode + FAQPage JSON-LD; GitHub Pages publication remains user-owned. |
