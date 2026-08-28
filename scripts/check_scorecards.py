@@ -1,0 +1,340 @@
+#!/usr/bin/env python3
+"""Verify the SEO registry and every scorecard before a round is committed.
+
+`AGENTS.md` requires that each scorecard's file path matches
+``repositories.yaml``, that its rubric rows sum to its headline score, and that
+its round history is complete. This script performs those checks mechanically so
+a round cannot be committed on an unverified number.
+
+Components
+----------
+parse_registry(path)
+    Minimal reader for this repository's own flat ``repositories.yaml`` layout.
+check_registry / check_agents_table / check_scorecard
+    The three independent check groups, each returning a list of problems.
+main(argv)
+    CLI entry point. Prints a report on stdout and exits non-zero on failure.
+
+Usage
+-----
+    python3 scripts/check_scorecards.py            # check the whole repository
+    python3 scripts/check_scorecards.py --repo-root /path/to/seo_optimization
+
+Diagnostics go to stderr through :mod:`seo_logging`; stdout carries only the
+documented report, so the exit status and report can be consumed by a wrapper.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from seo_logging import get_logger, traced  # noqa: E402
+
+log = get_logger(__name__)
+
+#: Sections every scorecard must retain, per AGENTS.md.
+REQUIRED_SECTIONS = (
+    "## Keyword model",
+    "## Criteria",
+    "## Not applicable",
+    "## Penalties",
+    "## Pending user actions",
+    "## Round history",
+)
+
+_HEADLINE = re.compile(
+    r"^- Round:\s*(?P<round>\d+)\s+Date:\s*(?P<date>\d{4}-\d{2}-\d{2})\s+"
+    r"Score:\s*(?P<total>[\d.]+)/100\s*\(\s*(?P<earned>[\d.]+)/(?P<max>[\d.]+) raw,\s*"
+    r"(?P<penalty>[\d.]+) penalt",
+    re.MULTILINE,
+)
+_CANONICAL = re.compile(r"^- Canonical URL:\s*<(?P<url>[^>]+)>", re.MULTILINE)
+
+
+@traced
+def parse_registry(path: Path) -> dict[str, Any]:
+    """Parse this repository's ``repositories.yaml``.
+
+    The file is a hand-maintained, flat mapping of scalar keys plus two lists,
+    so it is read with a narrow parser rather than adding a YAML dependency.
+
+    Parameters
+    ----------
+    path:
+        Absolute path to ``repositories.yaml``.
+
+    Returns
+    -------
+    dict with ``active`` (list of repository names) and ``repositories``
+    (list of per-repository key/value dicts, values kept as strings).
+    """
+    active: list[str] = []
+    repositories: list[dict[str, str]] = []
+    section = None
+    current: dict[str, str] | None = None
+
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        if raw.startswith("active_public_repositories:"):
+            section = "active"
+            continue
+        if raw.startswith("repositories:"):
+            section = "repositories"
+            continue
+        if not raw.startswith(" ") and raw.rstrip().endswith(":"):
+            section = None
+            continue
+
+        if section == "active" and raw.startswith("  - "):
+            active.append(raw[4:].strip())
+        elif section == "repositories":
+            if raw.startswith("  - "):
+                current = {}
+                repositories.append(current)
+                raw = "    " + raw[4:]
+            if current is not None and ":" in raw:
+                key, _, value = raw.strip().partition(":")
+                current[key.strip()] = value.strip()
+
+    log.info("registry: %d entries, %d active", len(repositories), len(active))
+    return {"active": active, "repositories": repositories}
+
+
+@traced
+def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
+    """Check registry self-consistency and that every scorecard file exists.
+
+    Parameters
+    ----------
+    root:
+        Repository root containing ``scorecards/``.
+    registry:
+        The mapping returned by :func:`parse_registry`.
+    """
+    problems: list[str] = []
+    expected_active = []
+
+    for entry in registry["repositories"]:
+        name = entry.get("name", "<unnamed>")
+        for key in ("id", "name", "full_name", "visibility", "archived", "scorecard", "canonical_url"):
+            if key not in entry:
+                problems.append(f"registry: {name} is missing required key '{key}'")
+
+        scorecard = entry.get("scorecard")
+        if scorecard and not (root / scorecard).is_file():
+            problems.append(f"registry: {name} points at missing scorecard {scorecard}")
+        if scorecard and scorecard != f"scorecards/{name}.md":
+            problems.append(f"registry: {name} scorecard path {scorecard} does not match its current name")
+
+        is_active = (
+            entry.get("visibility") == "public"
+            and entry.get("archived") == "false"
+            and entry.get("continuous_seo_review") == "true"
+        )
+        if is_active:
+            expected_active.append(name)
+        elif "inactive_reason" not in entry:
+            problems.append(f"registry: inactive repository {name} has no inactive_reason")
+
+    if expected_active != registry["active"]:
+        problems.append(
+            "registry: active_public_repositories "
+            f"{registry['active']} does not match the public, non-archived, "
+            f"continuously reviewed entries {expected_active}"
+        )
+    return problems
+
+
+@traced
+def check_agents_table(root: Path, registry: dict[str, Any]) -> list[str]:
+    """Check that the AGENTS.md active table mirrors the registry active list.
+
+    Parameters
+    ----------
+    root:
+        Repository root containing ``AGENTS.md``.
+    registry:
+        The mapping returned by :func:`parse_registry`.
+    """
+    agents = root / "AGENTS.md"
+    if not agents.is_file():
+        return ["AGENTS.md is missing"]
+
+    text = agents.read_text(encoding="utf-8")
+    start = text.find("## Active public repositories at initialization")
+    end = text.find("##", start + 10)
+    if start < 0 or end < 0:
+        return ["AGENTS.md: could not locate the active repository table"]
+
+    listed = re.findall(r"^\|\s*`([^`]+)`\s*\|", text[start:end], re.MULTILINE)
+    if listed != registry["active"]:
+        return [f"AGENTS.md: active table {listed} does not mirror repositories.yaml {registry['active']}"]
+    return []
+
+
+@traced
+def check_scorecard(path: Path, canonical_url: str | None) -> list[str]:
+    """Check one scorecard's sections, arithmetic, and round history.
+
+    Parameters
+    ----------
+    path:
+        Absolute path to the scorecard Markdown file.
+    canonical_url:
+        The canonical URL the registry records for this repository, or ``None``
+        to skip the cross-check.
+    """
+    name = path.name
+    problems: list[str] = []
+    text = path.read_text(encoding="utf-8")
+
+    for section in REQUIRED_SECTIONS:
+        if section not in text:
+            problems.append(f"{name}: missing required section '{section}'")
+
+    canonical = _CANONICAL.search(text)
+    if not canonical:
+        problems.append(f"{name}: missing '- Canonical URL: <...>' line")
+    elif canonical_url and canonical.group("url") != canonical_url:
+        problems.append(
+            f"{name}: canonical URL {canonical.group('url')} does not match registry {canonical_url}"
+        )
+
+    headline = _HEADLINE.search(text)
+    if not headline:
+        problems.append(f"{name}: headline '- Round: N Date: ... Score: ...' line is missing or malformed")
+        return problems
+
+    earned_rows, max_rows = _sum_criteria(text)
+    earned = float(headline.group("earned"))
+    applicable_max = float(headline.group("max"))
+    penalty = float(headline.group("penalty"))
+    total = float(headline.group("total"))
+
+    if abs(earned_rows - earned) > 1e-9:
+        problems.append(f"{name}: criteria scores sum to {earned_rows:g}, headline claims {earned:g} earned")
+    if abs(max_rows - applicable_max) > 1e-9:
+        problems.append(f"{name}: criteria maxima sum to {max_rows:g}, headline claims {applicable_max:g} applicable")
+
+    expected_total = max(0.0, round(100 * (earned - penalty) / applicable_max, 1)) if applicable_max else 0.0
+    if abs(expected_total - total) > 0.05:
+        problems.append(f"{name}: headline total {total:g} does not equal the normalized {expected_total:g}")
+
+    problems.extend(_check_history(name, text, int(headline.group("round")), total))
+    return problems
+
+
+def _sum_criteria(text: str) -> tuple[float, float]:
+    """Sum the Max and Score columns of the Criteria table.
+
+    Returns ``(earned, applicable_max)``. Rows whose score is ``N/A`` are
+    excluded from both sums, matching the rubric's normalization rule.
+    """
+    start = text.find("## Criteria")
+    end = text.find("## Not applicable", start)
+    earned = 0.0
+    applicable = 0.0
+
+    for row in text[start:end].splitlines():
+        cells = [cell.strip() for cell in row.strip().strip("|").split("|")]
+        if len(cells) < 4 or not re.fullmatch(r"[A-Z]\d+", cells[0]):
+            continue
+        if cells[3].upper() in {"N/A", "NA", "—"}:
+            continue
+        try:
+            applicable += float(cells[2])
+            earned += float(cells[3])
+        except ValueError:
+            continue
+    return earned, applicable
+
+
+def _check_history(name: str, text: str, current_round: int, total: float) -> list[str]:
+    """Check that the round history is contiguous and ends at the headline round."""
+    start = text.find("## Round history")
+    rows = re.findall(
+        r"^\|\s*(\d+)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([\d.]+)/100\s*\|",
+        text[start:],
+        re.MULTILINE,
+    )
+    if not rows:
+        return [f"{name}: round history has no parseable rows"]
+
+    rounds = [int(row[0]) for row in rows]
+    if rounds != list(range(1, len(rounds) + 1)):
+        return [f"{name}: round history {rounds} is not the contiguous sequence 1..{len(rounds)}"]
+    if rounds[-1] != current_round:
+        return [f"{name}: headline is round {current_round} but history ends at round {rounds[-1]}"]
+    if abs(float(rows[-1][2]) - total) > 0.05:
+        return [f"{name}: latest history score {rows[-1][2]} does not match headline total {total:g}"]
+    return []
+
+
+@traced
+def run_checks(root: Path) -> list[str]:
+    """Run every check group against the repository at ``root``.
+
+    Parameters
+    ----------
+    root:
+        The ``seo_optimization`` repository root.
+
+    Returns
+    -------
+    A flat list of human-readable problems; empty means everything passed.
+    """
+    registry = parse_registry(root / "repositories.yaml")
+    problems = check_registry(root, registry)
+    problems += check_agents_table(root, registry)
+
+    by_name = {entry.get("name"): entry for entry in registry["repositories"]}
+    for scorecard in sorted((root / "scorecards").glob("*.md")):
+        entry = by_name.get(scorecard.stem)
+        if entry is None:
+            problems.append(f"{scorecard.name}: no repositories.yaml entry claims this scorecard")
+        problems += check_scorecard(scorecard, entry.get("canonical_url") if entry else None)
+
+    log.info("checks finished with %d problem(s)", len(problems))
+    return problems
+
+
+def main(argv: list[str] | None = None) -> int:
+    """CLI entry point.
+
+    Parameters
+    ----------
+    argv:
+        Argument list, defaulting to ``sys.argv[1:]``.
+
+    Returns
+    -------
+    ``0`` when every check passed, ``1`` otherwise.
+    """
+    parser = argparse.ArgumentParser(description="Verify the SEO registry and scorecards.")
+    parser.add_argument(
+        "--repo-root",
+        type=Path,
+        default=Path(__file__).resolve().parent.parent,
+        help="Path to the seo_optimization repository root (default: this script's repository).",
+    )
+    args = parser.parse_args(argv)
+
+    problems = run_checks(args.repo_root)
+    if problems:
+        print(f"FAIL: {len(problems)} problem(s)")
+        for problem in problems:
+            print(f"  - {problem}")
+        return 1
+    print("OK: registry, AGENTS.md table, and every scorecard are consistent")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

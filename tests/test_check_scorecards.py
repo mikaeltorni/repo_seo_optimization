@@ -1,0 +1,225 @@
+"""Tests for scripts/check_scorecards.py.
+
+Each test builds a minimal repository in a temporary directory, so the suite
+never depends on — or mutates — the real registry, and proves that every check
+group both passes a healthy repository and reports a specific defect.
+"""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+
+import check_scorecards  # noqa: E402
+
+REGISTRY = """\
+schema_version: 1
+owner: mikaeltorni
+inventory_checked_on: 2026-08-28
+
+active_public_repositories:
+  - alpha
+
+repositories:
+  - id: R_alpha
+    name: alpha
+    full_name: mikaeltorni/alpha
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/alpha
+    scorecard: scorecards/alpha.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_beta
+    name: beta
+    full_name: mikaeltorni/beta
+    visibility: public
+    archived: true
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/beta
+    scorecard: scorecards/beta.md
+    continuous_seo_review: false
+    inactive_reason: archived repository; retained for history
+    rename_history: []
+"""
+
+AGENTS = """\
+# Instructions
+
+## Active public repositories at initialization
+
+| Repository | Default branch | Scorecard |
+| --- | --- | --- |
+| `alpha` | `main` | `scorecards/alpha.md` |
+
+## Scorecard ownership and layout
+
+Text.
+"""
+
+
+def scorecard(name: str, *, round_no: int = 2, total: str = "50", earned: str = "5",
+              maximum: str = "10", penalty: str = "0", history: str | None = None) -> str:
+    """Build a minimal but structurally valid scorecard for ``name``."""
+    default_history = (
+        "| 1 | 2026-08-27 | 20/100 | Baseline. |\n"
+        f"| {round_no} | 2026-08-28 | {total}/100 | This round. |\n"
+    )
+    return f"""\
+# SEO Scorecard — {name}
+
+- Canonical URL: <https://github.com/mikaeltorni/{name}>
+- Round: {round_no}   Date: 2026-08-28   Score: {total}/100 ({earned}/{maximum} raw, {penalty} penalty)
+- Verdict: in progress
+
+## Keyword model
+| Role | Terms | Why |
+| --- | --- | --- |
+| Primary | x | y |
+
+## Criteria
+| ID | Criterion | Max | Score | Evidence | Gap / next action |
+| --- | --- | ---: | ---: | --- | --- |
+| A1 | About description | 3 | 3 | measured | — |
+| A2 | Topics | 4 | 2 | measured | widen |
+| A3 | Homepage URL | 3 | 0 | measured | user-owned |
+
+## Not applicable
+| ID | Reason |
+| --- | --- |
+| — | None. |
+
+## Penalties
+| ID | Penalty | Points | Evidence |
+| --- | --- | ---: | --- |
+| — | None | 0 | Audited. |
+
+## Pending user actions
+| Action | Why it needs the user | Exact command / draft |
+| --- | --- | --- |
+| — | — | — |
+
+## Round history
+| Round | Date | Score | What changed |
+| --- | --- | ---: | --- |
+{history if history is not None else default_history}"""
+
+
+class CheckScorecardsTest(unittest.TestCase):
+    """Exercise run_checks against healthy and deliberately broken repositories."""
+
+    def setUp(self) -> None:
+        self._tmp = TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+        (self.root / "scorecards").mkdir()
+        self.write_registry(REGISTRY)
+        (self.root / "AGENTS.md").write_text(AGENTS, encoding="utf-8")
+        self.write_scorecard("alpha")
+        self.write_scorecard("beta")
+        self.addCleanup(self._tmp.cleanup)
+
+    def write_registry(self, text: str) -> None:
+        (self.root / "repositories.yaml").write_text(text, encoding="utf-8")
+
+    def write_scorecard(self, name: str, **kwargs: object) -> None:
+        (self.root / "scorecards" / f"{name}.md").write_text(
+            scorecard(name, **kwargs), encoding="utf-8"  # type: ignore[arg-type]
+        )
+
+    def assert_problem(self, needle: str) -> None:
+        problems = check_scorecards.run_checks(self.root)
+        self.assertTrue(
+            any(needle in problem for problem in problems),
+            msg=f"expected a problem containing {needle!r}, got {problems}",
+        )
+
+    def test_healthy_repository_reports_no_problems(self) -> None:
+        self.assertEqual(check_scorecards.run_checks(self.root), [])
+
+    def test_parse_registry_reads_entries_and_active_list(self) -> None:
+        registry = check_scorecards.parse_registry(self.root / "repositories.yaml")
+        self.assertEqual(registry["active"], ["alpha"])
+        self.assertEqual([e["name"] for e in registry["repositories"]], ["alpha", "beta"])
+        self.assertEqual(registry["repositories"][1]["archived"], "true")
+
+    def test_missing_scorecard_file_is_reported(self) -> None:
+        (self.root / "scorecards" / "alpha.md").unlink()
+        self.assert_problem("points at missing scorecard")
+
+    def test_active_list_must_match_registry_state(self) -> None:
+        self.write_registry(REGISTRY.replace("  - alpha\n", "  - alpha\n  - beta\n"))
+        self.assert_problem("does not match the public, non-archived")
+
+    def test_inactive_entry_without_reason_is_reported(self) -> None:
+        self.write_registry(REGISTRY.replace("    inactive_reason: archived repository; retained for history\n", ""))
+        self.assert_problem("has no inactive_reason")
+
+    def test_agents_table_drift_is_reported(self) -> None:
+        (self.root / "AGENTS.md").write_text(
+            AGENTS.replace("| `alpha` | `main` | `scorecards/alpha.md` |",
+                           "| `alpha` | `main` | `scorecards/alpha.md` |\n| `beta` | `main` | `scorecards/beta.md` |"),
+            encoding="utf-8",
+        )
+        self.assert_problem("does not mirror repositories.yaml")
+
+    def test_criteria_sum_must_match_headline_earned(self) -> None:
+        self.write_scorecard("alpha", earned="9")
+        self.assert_problem("criteria scores sum to 5, headline claims 9 earned")
+
+    def test_criteria_maxima_must_match_applicable_max(self) -> None:
+        self.write_scorecard("alpha", maximum="12", total="42")
+        self.assert_problem("criteria maxima sum to 10, headline claims 12 applicable")
+
+    def test_normalized_total_must_match(self) -> None:
+        self.write_scorecard("alpha", total="77", history="| 1 | 2026-08-27 | 20/100 | Baseline. |\n| 2 | 2026-08-28 | 77/100 | This round. |\n")
+        self.assert_problem("does not equal the normalized 50")
+
+    def test_penalty_is_subtracted_from_the_normalized_total(self) -> None:
+        self.write_scorecard(
+            "alpha", earned="5", penalty="1", total="40",
+            history="| 1 | 2026-08-27 | 20/100 | Baseline. |\n| 2 | 2026-08-28 | 40/100 | This round. |\n",
+        )
+        self.assertEqual(check_scorecards.run_checks(self.root), [])
+
+    def test_missing_required_section_is_reported(self) -> None:
+        path = self.root / "scorecards" / "alpha.md"
+        path.write_text(path.read_text(encoding="utf-8").replace("## Penalties", "## Notes"), encoding="utf-8")
+        self.assert_problem("missing required section '## Penalties'")
+
+    def test_non_contiguous_round_history_is_reported(self) -> None:
+        self.write_scorecard(
+            "alpha", round_no=3,
+            history="| 1 | 2026-08-27 | 20/100 | Baseline. |\n| 3 | 2026-08-28 | 50/100 | This round. |\n",
+        )
+        self.assert_problem("is not the contiguous sequence")
+
+    def test_history_must_end_at_the_headline_round(self) -> None:
+        self.write_scorecard(
+            "alpha", round_no=3,
+            history="| 1 | 2026-08-27 | 20/100 | Baseline. |\n| 2 | 2026-08-28 | 50/100 | Older round. |\n",
+        )
+        self.assert_problem("history ends at round 2")
+
+    def test_canonical_url_drift_is_reported(self) -> None:
+        path = self.root / "scorecards" / "alpha.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace("mikaeltorni/alpha>", "mikaeltorni/renamed>"),
+            encoding="utf-8",
+        )
+        self.assert_problem("does not match registry")
+
+    def test_orphan_scorecard_is_reported(self) -> None:
+        self.write_scorecard("gamma")
+        self.assert_problem("no repositories.yaml entry claims this scorecard")
+
+
+if __name__ == "__main__":
+    unittest.main()

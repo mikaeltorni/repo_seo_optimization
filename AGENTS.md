@@ -118,9 +118,17 @@ Use a separate migration/removal commit in the source repository, for example:
 docs(seo): move scorecard to seo_optimization
 ```
 
-Before committing a scorecard, verify that its file path matches
-`repositories.yaml`, its rubric-row sum matches the headline score, its history
-contains every prior round, and its evidence comes from the current audit.
+Before committing a scorecard, run the checker and fix everything it reports:
+
+```bash
+python3 scripts/check_scorecards.py
+```
+
+It verifies that the file path matches `repositories.yaml`, that the rubric rows
+sum to the headline score, that the normalized total follows from them, and that
+the history is a contiguous sequence ending at the current round. The checker
+cannot judge evidence: confirm separately that every evidence cell comes from a
+measurement taken in the current audit.
 
 ## Safety and publication boundary
 
