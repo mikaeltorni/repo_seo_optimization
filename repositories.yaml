@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-08-27
+inventory_checked_on: 2026-08-28
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -103,7 +103,7 @@ repositories:
     name: pxpipe
     full_name: mikaeltorni/pxpipe
     visibility: public
-    archived: false
+    archived: true
     is_fork: true
     parent_full_name: teamchong/pxpipe
     default_branch: main
@@ -117,7 +117,7 @@ repositories:
     name: ARC-AGI-3-Agents
     full_name: mikaeltorni/ARC-AGI-3-Agents
     visibility: public
-    archived: false
+    archived: true
     is_fork: true
     parent_full_name: arcprize/ARC-AGI-3-Agents
     default_branch: main

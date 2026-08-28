@@ -44,21 +44,32 @@ repositories that need continuous SEO review.
 
 ## Active public repositories at initialization
 
-This table is the human-readable mirror of `repositories.yaml`. It was checked
-against GitHub on 2026-08-27 and must be updated in the same reconciliation
-commit whenever the public inventory changes:
+This table is the human-readable mirror of the `active_public_repositories`
+list in `repositories.yaml`: the public, non-archived repositories that receive
+continuous SEO review. It was checked against GitHub on 2026-08-28 and must be
+updated in the same reconciliation commit whenever the public inventory
+changes.
 
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `programming_prompts` | `master` | `scorecards/programming_prompts.md` |
 | `FluxImageGenerationAgentSystem` | `master` | `scorecards/FluxImageGenerationAgentSystem.md` |
-| `scripts` | `master` | `scorecards/scripts.md` |
 | `coding_tools` | `master` | `scorecards/coding_tools.md` |
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
 | `luna_prompts_contest_solutions` | `master` | `scorecards/luna_prompts_contest_solutions.md` |
 | `prompt_challenge_generator` | `master` | `scorecards/prompt_challenge_generator.md` |
-| `pxpipe` | `main` | `scorecards/pxpipe.md` |
-| `ARC-AGI-3-Agents` | `main` | `scorecards/ARC-AGI-3-Agents.md` |
+
+## Inactive repositories retained for history
+
+These repositories keep their scorecards and complete round history here, but
+are excluded from continuous review until they return to the public,
+non-archived inventory under the same immutable GitHub `id`.
+
+| Repository | Reason | Scorecard |
+| --- | --- | --- |
+| `scripts` | Private repository | `scorecards/scripts.md` |
+| `pxpipe` | Archived fork of `teamchong/pxpipe` | `scorecards/pxpipe.md` |
+| `ARC-AGI-3-Agents` | Archived fork of `arcprize/ARC-AGI-3-Agents` | `scorecards/ARC-AGI-3-Agents.md` |
 
 ## Scorecard ownership and layout
 
