@@ -3,7 +3,7 @@
 - Canonical URL: <https://github.com/mikaeltorni/luna_prompts_contest_solutions>
 - Round: 4   Date: 2026-08-28   Score: 64/100 (64/100 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
+- Public remote status: About description/topics are current; README, community files, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
 | Role | Terms | Why |

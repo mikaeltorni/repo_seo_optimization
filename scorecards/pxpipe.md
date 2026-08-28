@@ -38,11 +38,10 @@
 | D3 | Definitional sentence | 2 | 2 | README.md, llms.txt, and About → the same exact Name-is-category-for-audience sentence is repeated | — |
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | package.json:3-41 → package description, keywords, repository, homepage, and MIT license; npm metadata is upstream-owned | — |
-| E1 | License | 2 | 2 | LICENSE and gh community profile → MIT License recognized remotely | — |
+| E1 | License | 3 | 3 | LICENSE and gh community profile → MIT License recognized remotely | — |
 | E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; public community API remains 42% until push | — |
 | E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
-| E4 | CI | 2 | 2 | .github/workflows/ci.yml runs typecheck, tests, and build; local verification passed 848/848 tests and typecheck | — |
-| E5 | Community Standards | 2 | 2 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
+| E4 | Community Standards | 3 | 3 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
 | F1 | Published site | 2 | 0 | No owned published documentation site was present; repository docs remain the canonical local surface | No further local action is warranted until the relevant external surface is available. |
 | F2 | Titles and descriptions | 2 | 0 | No owned HTML/docs-site pages were present to measure title and description tags | No further local action is warranted until the relevant external surface is available. |
 | F3 | Share cards | 2 | 0 | No owned HTML/docs-site pages were present to measure Open Graph/Twitter tags | No further local action is warranted until the relevant external surface is available. |
