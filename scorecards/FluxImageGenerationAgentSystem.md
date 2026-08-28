@@ -1,7 +1,7 @@
 # SEO Scorecard — FluxImageGenerationAgentSystem
 
 - Canonical URL: <https://github.com/mikaeltorni/FluxImageGenerationAgentSystem>
-- Round: 5   Date: 2026-08-28   Score: 69/100 (69/100 raw, 0 penalty; local candidate until push)
+- Round: 6   Date: 2026-08-28   Score: 69/100 (69/100 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
 - Public remote status: About description/topics are current; README, community files, docs site, and this scorecard are merged locally on master and remain unpushed.
 
@@ -25,7 +25,7 @@
 | B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
 | B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
 | B4 | Visual proof | 3 | 3 | README.md:9 and docs/generation-flow.svg → accessible 1280×640 generation-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
-| B5 | Instant start | 2 | 1 | README.md:20-34 → Conda/pip install path and documented python3 main.py start path, but no first-result output block | Move a verified install/result block nearer the top if instant activation is a priority. |
+| B5 | Instant start | 2 | 1 | README.md:20-41 → Conda/pip install path, one-iteration launch command, and `find output -type f -name '*.png' -print` first-result check; `python3 -m py_compile main.py` passed, but `python3 main.py --help` is not runnable in this checkout because `autogen` is not installed | Runtime verification still requires installing the project dependencies and suitable GPU/API prerequisites. |
 | B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
 | C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
 | C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
@@ -86,3 +86,4 @@
 | 3 | 2026-08-28 | 57/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 60/100 | Added an accessible above-fold FLUX.1 generation-flow diagram; remaining public-surface work is user-owned. |
 | 5 | 2026-08-28 | 69/100 | Added a static docs landing page with canonical metadata, Open Graph/Twitter tags, crawl files, machine-readable llms.txt, and SoftwareSourceCode + FAQPage JSON-LD; GitHub Pages publication remains user-owned. |
+| 6 | 2026-08-28 | 69/100 | Added a concrete one-iteration image-result lookup to the README; syntax verification passed, while full runtime verification remains dependency- and hardware-gated. |
