@@ -104,7 +104,7 @@ Never add a static docs site or its supporting files to an audited repository.
 Concretely, do not create — and do not restore — any of:
 
 - `docs/index.html` or any other HTML page,
-- `docs/sitemap.xml`, `docs/robots.txt`, `docs/llms.txt`,
+- `sitemap.xml` or `robots.txt` anywhere in the tree,
 - `_config.yml`, Jekyll/Pages scaffolding, or a GitHub Pages deployment,
 - README badges or links that point at a `github.io` site.
 
@@ -114,6 +114,16 @@ scored `N/A — static docs site out of scope by owner policy`, and the
 normalized total is computed without them. Never enable GitHub Pages for the
 owner's repositories.
 
+## `llms.txt` is out of scope
+
+The owner does not want an `llms.txt` in any repository — not under `docs/` and
+not at the repository root. Never add or restore one. The README and the About
+text carry the definitional sentence on their own, so rubric row `D2`
+(`llms.txt`) is scored `N/A — llms.txt out of scope by owner policy` and the
+normalized total is computed without it. Row `D3` (definitional sentence) stays
+in scope and is evidenced from the README and the About text only; never cite
+`llms.txt` as evidence for it.
+
 Diagrams and images that the README embeds (for example `docs/*.svg` and a
 `social-card.png` used as the repository social preview) are repository assets,
 not a site — keep them.
@@ -122,10 +132,12 @@ not a site — keep them.
 
 `prompt_engineering_for_software_development` is a finished Bachelor's thesis
 artifact, not a maintained open-source project. It does not accept
-contributions, so `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md`
-must not be added there, and its rubric rows `E2` (Community files) and `E4`
+contributions, so `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, and
+the `.github/` issue and pull-request templates must not be added there, and its
+rubric rows `E2` (Community files), `E3` (Templates), and `E4`
 (Community Standards, to the extent it depends on those files) are scored
-`N/A — archived thesis artifact, not accepting contributions`. Its README must
+`N/A — archived thesis artifact, not accepting contributions`. The README keeps
+no `## Contributing` section for the same reason. Its README must
 not cross-link `prompt_challenge_generator`; that project is unrelated to the
 thesis.
 
