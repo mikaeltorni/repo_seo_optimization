@@ -1,8 +1,8 @@
 # SEO Scorecard — prompt_challenge_generator
 
 - Canonical URL: <https://github.com/mikaeltorni/prompt_challenge_generator>
-- Round: 3   Date: 2026-08-28   Score: 61/100 (61/100 raw, 0 penalty; local candidate until push)
-- Verdict: local baseline recorded; focused visual-proof improvement pending
+- Round: 4   Date: 2026-08-28   Score: 64/100 (64/100 raw, 0 penalty; local candidate until push)
+- Verdict: local optimization complete for this round; public publication remains user-owned
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
@@ -24,7 +24,7 @@
 | B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
 | B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
 | B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
-| B4 | Visual proof | 3 | 0 | README.md:1-40 → no in-use screenshot or diagram above the fold | User-owned/content-dependent: add a real project screenshot or diagram only where it improves comprehension. |
+| B4 | Visual proof | 3 | 3 | README.md:9 and docs/generation-flow.svg → accessible 1280×640 generation-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
 | B5 | Instant start | 2 | 2 | README.md:38-53 → locked uv install followed by a copy-pasteable challenge-generation command | — |
 | B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
 | C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
@@ -83,3 +83,4 @@
 | 1 | 2026-08-27 | 22/100 | Baseline audit recorded before this round's documentation and metadata changes. |
 | 2 | 2026-08-27 | 61/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 61/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
+| 4 | 2026-08-28 | 64/100 | Added an accessible above-fold prompt-generation workflow diagram; remaining public-surface work is user-owned. |
