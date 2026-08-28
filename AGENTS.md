@@ -84,6 +84,19 @@ non-archived inventory under the same immutable GitHub `id`.
   rerunning the metadata, link, structure, health, registry, and activity checks.
 - Record zero penalties explicitly. Use N/A only with a concrete reason.
 
+## Continuous integration is out of scope
+
+Never add continuous integration to an audited repository. Do not create
+`.github/workflows/`, do not add a CI badge, and do not treat a missing pipeline
+as an SEO gap — CI is opt-in and only the owner requests it, per repository, in
+the task itself. The rubric reflects this: the `E` section scores License (3),
+Community files (2), Templates (2), and Community Standards (3), with no CI row.
+
+Where a repository already had CI before this project touched it, leave that
+workflow alone; it simply earns no rubric points. Community trust files
+(`LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, issue and
+pull-request templates) remain in scope and are still scored.
+
 ## Editing front-facing repositories
 
 When an active public repository needs improvement:
