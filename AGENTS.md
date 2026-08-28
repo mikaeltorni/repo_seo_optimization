@@ -108,22 +108,53 @@ Concretely, do not create — and do not restore — any of:
 - `_config.yml`, Jekyll/Pages scaffolding, or a GitHub Pages deployment,
 - README badges or links that point at a `github.io` site.
 
+`llms.txt` goes with them. The owner does not want it at the repository root
+either, so it is deleted wherever it exists and never recreated.
+
 These repositories are read on GitHub itself. A published site is not an SEO
-gap here: the rubric's `F1` (published site) and `F4` (crawlability) rows are
-scored `N/A — static docs site out of scope by owner policy`, and the
-normalized total is computed without them. Never enable GitHub Pages for the
+gap here. The whole `F` section (10 points: published site, titles and
+descriptions, share cards, crawlability, structured data) and rubric row `D2`
+(`llms.txt`, 2 points) are scored
+`N/A — static docs site out of scope by owner policy`, so the normalized total
+is computed over the remaining 88 points. Never enable GitHub Pages for the
 owner's repositories.
 
 Diagrams and images that the README embeds (for example `docs/*.svg` and a
 `social-card.png` used as the repository social preview) are repository assets,
 not a site — keep them.
 
+## Every audited repository carries this rule in its own `AGENTS.md`
+
+An agent invoked inside a single front-facing repository never reads this file,
+so each active public repository must ship an `AGENTS.md` that states the
+no-docs-site rule (including no `llms.txt`), the no-CI rule, and that repo's own
+exclusions. Create it where it is missing and keep it in sync with this file
+whenever the policy here changes; `AGENTS.md` in a front-facing repository is
+project documentation, not a scorecard, and stays in that repository.
+
+## Community trust files are per repository
+
+`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md` are wanted in every
+active public repository **except** the thesis artifact below. This repository
+owns that decision for the whole SEO flow: do not remove community files from a
+maintained project, and do not add them back to an excluded one.
+
+| Repository | Community files |
+| --- | --- |
+| `programming_prompts` | Keep |
+| `FluxImageGenerationAgentSystem` | Keep |
+| `coding_tools` | Keep |
+| `luna_prompts_contest_solutions` | Keep |
+| `prompt_challenge_generator` | Keep |
+| `prompt_engineering_for_software_development` | Excluded — see below |
+
 ## Per-repository exclusions
 
 `prompt_engineering_for_software_development` is a finished Bachelor's thesis
 artifact, not a maintained open-source project. It does not accept
 contributions, so `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md`
-must not be added there, and its rubric rows `E2` (Community files) and `E4`
+are removed there and must not be added back, and its rubric rows `E2`
+(Community files) and `E4`
 (Community Standards, to the extent it depends on those files) are scored
 `N/A — archived thesis artifact, not accepting contributions`. Its README must
 not cross-link `prompt_challenge_generator`; that project is unrelated to the
