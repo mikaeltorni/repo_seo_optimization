@@ -95,7 +95,39 @@ Community files (2), Templates (2), and Community Standards (3), with no CI row.
 Where a repository already had CI before this project touched it, leave that
 workflow alone; it simply earns no rubric points. Community trust files
 (`LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, issue and
-pull-request templates) remain in scope and are still scored.
+pull-request templates) remain in scope and are still scored, except where the
+per-repository exclusions below say otherwise.
+
+## Static docs sites are out of scope
+
+Never add a static docs site or its supporting files to an audited repository.
+Concretely, do not create — and do not restore — any of:
+
+- `docs/index.html` or any other HTML page,
+- `docs/sitemap.xml`, `docs/robots.txt`, `docs/llms.txt`,
+- `_config.yml`, Jekyll/Pages scaffolding, or a GitHub Pages deployment,
+- README badges or links that point at a `github.io` site.
+
+These repositories are read on GitHub itself. A published site is not an SEO
+gap here: the rubric's `F1` (published site) and `F4` (crawlability) rows are
+scored `N/A — static docs site out of scope by owner policy`, and the
+normalized total is computed without them. Never enable GitHub Pages for the
+owner's repositories.
+
+Diagrams and images that the README embeds (for example `docs/*.svg` and a
+`social-card.png` used as the repository social preview) are repository assets,
+not a site — keep them.
+
+## Per-repository exclusions
+
+`prompt_engineering_for_software_development` is a finished Bachelor's thesis
+artifact, not a maintained open-source project. It does not accept
+contributions, so `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md`
+must not be added there, and its rubric rows `E2` (Community files) and `E4`
+(Community Standards, to the extent it depends on those files) are scored
+`N/A — archived thesis artifact, not accepting contributions`. Its README must
+not cross-link `prompt_challenge_generator`; that project is unrelated to the
+thesis.
 
 ## Editing front-facing repositories
 
