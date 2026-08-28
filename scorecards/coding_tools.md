@@ -1,8 +1,8 @@
 # SEO Scorecard — coding_tools
 
 - Canonical URL: <https://github.com/mikaeltorni/coding_tools>
-- Round: 5   Date: 2026-08-28   Score: 63.5/100 (63.5/100 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
+- Round: 6   Date: 2026-08-28   Score: 62/100 (62/100 raw, 0 penalty; local candidate until push)
+- Verdict: local baseline recorded; reciprocal cross-link improvement pending
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
@@ -51,7 +51,7 @@
 | G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
 | G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
 | G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
-| H1 | Own-network cross-links | 3 | 3 | README.md → descriptive reciprocal links to the related scripts repository | — |
+| H1 | Own-network cross-links | 3 | 1.5 | README.md:49 → descriptive link to the public Programming Prompts commit-guidelines source; no reciprocal coding_tools link is present yet | Add a reciprocal link only from a genuinely related public owner repository. |
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
@@ -85,3 +85,4 @@
 | 3 | 2026-08-28 | 60.5/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 61.5/100 | Added an accessible above-fold commit-flow diagram; recorded the pre-existing private-repository link penalty for focused cleanup. |
 | 5 | 2026-08-28 | 63.5/100 | Replaced the inaccessible private-repository link with a verified public Programming Prompts commit-guidelines link; penalty cleared. |
+| 6 | 2026-08-28 | 62/100 | Corrected own-network evidence after the private-link cleanup; the public replacement is one-way pending a reciprocal link. |

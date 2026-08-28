@@ -1,8 +1,8 @@
 # SEO Scorecard — prompt_challenge_generator
 
 - Canonical URL: <https://github.com/mikaeltorni/prompt_challenge_generator>
-- Round: 4   Date: 2026-08-28   Score: 64/100 (64/100 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
+- Round: 5   Date: 2026-08-28   Score: 64/100 (64/100 raw, 0 penalty; local candidate until push)
+- Verdict: local baseline recorded; reciprocal cross-link improvement pending
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
 
 ## Keyword model
@@ -84,3 +84,4 @@
 | 2 | 2026-08-27 | 61/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 61/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 64/100 | Added an accessible above-fold prompt-generation workflow diagram; remaining public-surface work is user-owned. |
+| 5 | 2026-08-28 | 64/100 | Fresh own-network link baseline; related research and prompt-library links are the next local action. |
