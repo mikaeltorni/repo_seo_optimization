@@ -30,6 +30,32 @@ to correlate a renamed repository without losing its scorecard history.
    fresh evidence in its scorecard.
 5. Improve one repository at a time in a task worktree, verify the result, and
    commit each scorecard update separately.
+6. Run the consistency checker before committing, and fix everything it reports.
+
+## Verifying a round
+
+`scripts/check_scorecards.py` enforces the invariants `AGENTS.md` requires, so a
+round is never committed on an unverified number. It checks that
+
+- every registry entry has its required keys and an existing scorecard whose
+  path matches the repository's current name,
+- `active_public_repositories` equals the set of public, non-archived,
+  continuously reviewed entries, and every inactive entry states why,
+- the `AGENTS.md` active table mirrors that same list,
+- each scorecard keeps all six required sections and a canonical URL matching
+  the registry, and
+- each scorecard's rubric rows sum to its headline earned and applicable totals,
+  the normalized score follows from them, and the round history is a contiguous
+  sequence ending at the headline round.
+
+```bash
+python3 scripts/check_scorecards.py    # exits non-zero and lists every problem
+python3 -m unittest discover -s tests  # 15 tests covering each failure class
+```
+
+Diagnostics go to stderr; stdout carries only the report. Set
+`SEO_LOG_LEVEL=DEBUG` for the call trace, or `SEO_LOG_FILE=1` to mirror records
+into `.log/`.
 
 ## Migration history
 

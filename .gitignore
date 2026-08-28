@@ -4,3 +4,4 @@
 *.tmp
 reports/
 tmp/
+__pycache__/
