@@ -1,7 +1,7 @@
 # SEO Scorecard — programming_prompts
 
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
-- Round: 5   Date: 2026-08-28   Score: 62.5/100 (62.5/100 raw, 0 penalty; local candidate until push)
+- Round: 5   Date: 2026-08-28   Score: 73/100 (73/100 raw, 0 penalty; local candidate until push)
 - Verdict: local baseline recorded; reciprocal cross-link improvement pending
 - Public remote status: About description/topics are current; README, community files, workflows, and this scorecard are merged locally on master and remain unpushed.
 
@@ -20,7 +20,7 @@
 | A2 | Topics | 4 | 4 | gh repo view mikaeltorni/programming_prompts --json repositoryTopics → 14 descriptive topics, including ai-coding-agents, claude-code-plugins, codex-skills, and coding-agent-prompts | — |
 | A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/programming_prompts --json homepageUrl → empty | User-owned: set a truthful project homepage or published docs URL. |
 | A4 | Name fit | 3 | 2 | README.md:1 and repository name → descriptor-bearing H1 aligns the project name with its primary purpose | Repository name is serviceable but generic; keep the descriptor-bearing README/About positioning. |
-| A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/programming_prompts --json usesCustomOpenGraphImage → false | User-owned: upload and select a custom social-preview image in GitHub settings. |
+| A5 | Social preview | 3 | 1.5 | docs/social-card.png generated at 1280x640 (`python3 -c 'from PIL import Image; print(Image.open("docs/social-card.png").size)'` → (1280, 640)), naming the project and what it does, and served as the docs-site og:image/twitter:image (HTTP 200); `gh repo view --json usesCustomOpenGraphImage` → false | Half: the asset exists and is wired into the site. User-owned: upload it as the repository social preview in GitHub settings. |
 | B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
 | B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
 | B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
@@ -42,11 +42,11 @@
 | E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; public community API remains 42% until push | — |
 | E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
 | E4 | Community Standards | 3 | 3 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
-| F1 | Published site | 2 | 0 | No owned published documentation site was present; repository docs remain the canonical local surface | No further local action is warranted until the relevant external surface is available. |
-| F2 | Titles and descriptions | 2 | 0 | No owned HTML/docs-site pages were present to measure title and description tags | No further local action is warranted until the relevant external surface is available. |
-| F3 | Share cards | 2 | 0 | No owned HTML/docs-site pages were present to measure Open Graph/Twitter tags | No further local action is warranted until the relevant external surface is available. |
-| F4 | Crawlability | 2 | 0 | No owned docs site with sitemap.xml, robots.txt, and canonical tags was present | No further local action is warranted until the relevant external surface is available. |
-| F5 | Structured data | 2 | 0 | No owned docs site with SoftwareSourceCode/FAQPage JSON-LD was present | No further local action is warranted until the relevant external surface is available. |
+| F1 | Published site | 2 | 1 | docs/index.html + .nojekyll committed on master and served locally (`python3 -m http.server` → HTTP 200 for /, robots.txt, sitemap.xml, llms.txt, social-card.png); GitHub Pages is not yet enabled, so the canonical URL is not live | Half: the site exists and validates, but is unpublished. User-owned: enable Pages for the docs/ folder on master. |
+| F2 | Titles and descriptions | 2 | 2 | docs/index.html:6-7 — unique <title> measured at 52 chars (limit 60) and meta description at 129 chars (120-160 band), both checked by script this round | — |
+| F3 | Share cards | 2 | 2 | docs/index.html:12-22 — og:type/site_name/title/description/url/image plus twitter:card=summary_large_image and twitter:image, all pointing at the 1280x640 card that returns HTTP 200 | — |
+| F4 | Crawlability | 2 | 2 | docs/robots.txt (Allow + Sitemap line) and docs/sitemap.xml, parsed this round with ElementTree against the sitemaps.org 0.9 namespace; docs/index.html:8 carries <link rel="canonical"> | — |
+| F5 | Structured data | 2 | 2 | Two application/ld+json blocks in docs/index.html parsed with json.loads this round: SoftwareSourceCode and FAQPage (5 questions), each question also asserted present in the visible page text | — |
 | G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
 | G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
 | G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
@@ -74,7 +74,9 @@
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 | Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/programming_prompts push origin master |
-| Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
+| Enable GitHub Pages for the docs/ folder | Publishing a site is a repository setting only the owner can change. | gh api -X POST repos/mikaeltorni/programming_prompts/pages -f 'source[branch]=master' -f 'source[path]=/docs' (or Settings -> Pages -> Deploy from branch -> master /docs) |
+| Set the About homepage to the Pages URL, once the site is live | Repository metadata is a user-owned surface, and the URL 404s until Pages is enabled. | gh repo edit mikaeltorni/programming_prompts --homepage https://mikaeltorni.github.io/programming_prompts/ |
+| Upload docs/social-card.png as the repository social preview | The social preview image can only be set through GitHub settings. | Settings -> General -> Social preview -> Upload docs/social-card.png (already 1280x640) |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
@@ -84,4 +86,4 @@
 | 2 | 2026-08-27 | 59.5/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 59.5/100 | Fresh inventory and SEO baseline re-audit; existing workflows were preserved and no CI work was added. |
 | 4 | 2026-08-28 | 62.5/100 | Added an accessible above-fold content-flow diagram; remaining public-surface work is user-owned. |
-| 5 | 2026-08-28 | 62.5/100 | Fresh own-network link baseline; reciprocal links to genuinely related public repositories are the next local action. |
+| 5 | 2026-08-28 | 73/100 | Removed the README keyword-list block, made the MIT license machine-detectable, added THIRD_PARTY_NOTICES.md, and built a docs/ GitHub Pages site (canonical, Open Graph/Twitter card, robots.txt, sitemap.xml, llms.txt, SoftwareSourceCode + FAQPage JSON-LD); publishing Pages remains user-owned. Own-network link baseline was re-measured; reciprocal links remain the next local action. |
