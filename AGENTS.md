@@ -129,15 +129,13 @@ Diagrams and images that the README embeds (for example `docs/*.svg` and a
 `social-card.png` used as the repository social preview) are repository assets,
 not a site — keep them.
 
-## Every public repository carries this rule in its own `AGENTS.md`
+## Central ownership of this policy
 
-An agent invoked inside a single front-facing repository never reads this file,
-so every public repository in the current GitHub inventory must ship an
-`AGENTS.md` that states the no-docs-site rule (including no `llms.txt`), the
-no-CI rule, and this community-file policy. Create it where it is missing and
-keep it in sync with this file whenever the policy changes; `AGENTS.md` in a
-front-facing repository is project documentation, not a scorecard, and stays
-in that repository.
+This private repository is the single source of truth for the community-file
+policy and the workflows that refresh the public repositories' SEO records.
+Do not copy this policy into front-facing repositories' `AGENTS.md` files.
+Their repository instructions should describe only repository-local behavior;
+the SEO worktree and scorecards here record and apply this owner-wide policy.
 
 ## Community and contribution files are out of scope for every public repository
 
