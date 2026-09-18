@@ -1,9 +1,9 @@
 # SEO Scorecard — coding_tools
 
 - Canonical URL: <https://github.com/mikaeltorni/coding_tools>
-- Round: 8   Date: 2026-08-28   Score: 69.9/100 (61.5/88 raw, 0 penalty; local candidate until push)
+- Round: 9   Date: 2026-09-19   Score: 67.3/100 (54.5/81 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; README, community files, and this scorecard are merged locally on master and remain unpushed.
+- Public remote status: About description/topics are current; the community-file policy and removals are merged locally on master and remain unpushed, while GitHub still shows the prior files.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -39,9 +39,9 @@
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
 | E1 | License | 3 | 3 | LICENSE.md → project MIT notice plus Apache/Vue third-party notices; remote classification is Other because the file is multi-notice | — |
-| E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; gh api repos/mikaeltorni/coding_tools/community/profile → health_percentage 100 | — |
-| E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
-| E4 | Community Standards | 3 | 3 | gh api repos/mikaeltorni/coding_tools/community/profile → health_percentage 100 with code of conduct, contributing, license, pull-request template, and README files | — |
+| E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no root or nested `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
+| E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
+| E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
 | F1 | Published site | 2 | N/A | owner policy: no static docs site — the repository is read on GitHub itself and GitHub Pages stays disabled | — |
 | F2 | Titles and descriptions | 2 | N/A | owner policy: no site pages, so no titles or meta descriptions | — |
 | F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
@@ -63,6 +63,9 @@
 | ID | Reason |
 | --- | --- |
 | D2 | llms.txt out of scope by owner policy |
+| E2 | community and contribution files are out of scope by owner policy |
+| E3 | community and contribution files are out of scope by owner policy |
+| E4 | community and contribution files are out of scope by owner policy |
 | F1 | static docs site out of scope by owner policy |
 | F2 | static docs site out of scope by owner policy |
 | F3 | static docs site out of scope by owner policy |
@@ -92,3 +95,4 @@
 | 6 | 2026-08-28 | 62/100 | Corrected own-network evidence after the private-link cleanup; the public replacement is one-way pending a reciprocal link. |
 | 7 | 2026-08-28 | 72.5/100 | Added a static docs landing page with canonical metadata, Open Graph/Twitter tags, crawl files, machine-readable llms.txt, and SoftwareSourceCode + FAQPage JSON-LD; reciprocal Programming Prompts linking is now evidenced. |
 | 8 | 2026-08-28 | 69.9/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
+| 9 | 2026-09-19 | 67.3/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |

@@ -1,9 +1,9 @@
 # SEO Scorecard — prompt_engineering_for_software_development
 
 - Canonical URL: <https://github.com/mikaeltorni/prompt_engineering_for_software_development>
-- Round: 7   Date: 2026-08-28   Score: 69.1/100 (56/81 raw, 0 penalty; local candidate until push)
+- Round: 8   Date: 2026-09-19   Score: 69.1/100 (56/81 raw, 0 penalty; local candidate until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; README and this scorecard are merged locally on main and remain unpushed.
+- Public remote status: About description/topics are current; the owner-wide community-file policy is merged locally on main and remains unpushed, while GitHub still shows the prior files.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -39,9 +39,9 @@
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
 | E1 | License | 3 | 3 | LICENSE and gh community profile → MIT License recognized remotely | — |
-| E2 | Community files | 2 | N/A | archived thesis artifact: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and `SECURITY.md` are removed and must not be added back | — |
-| E3 | Templates | 2 | N/A | archived thesis artifact: no issue or pull-request templates, because the repository is closed to contributions | — |
-| E4 | Community Standards | 3 | N/A | archived thesis artifact: the Community Standards checks depend on the community files this repository deliberately does not carry | — |
+| E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
+| E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
+| E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
 | F1 | Published site | 2 | N/A | owner policy: no static docs site — the repository is read on GitHub itself and GitHub Pages stays disabled | — |
 | F2 | Titles and descriptions | 2 | N/A | owner policy: no site pages, so no titles or meta descriptions | — |
 | F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
@@ -63,9 +63,9 @@
 | ID | Reason |
 | --- | --- |
 | D2 | llms.txt out of scope by owner policy |
-| E2 | archived thesis artifact, not accepting contributions |
-| E3 | archived thesis artifact, not accepting contributions |
-| E4 | archived thesis artifact, not accepting contributions |
+| E2 | community and contribution files are out of scope by owner policy |
+| E3 | community and contribution files are out of scope by owner policy |
+| E4 | community and contribution files are out of scope by owner policy |
 | F1 | static docs site out of scope by owner policy |
 | F2 | static docs site out of scope by owner policy |
 | F3 | static docs site out of scope by owner policy |
@@ -94,3 +94,4 @@
 | 5 | 2026-08-28 | 61.5/100 | Fresh own-network link baseline; the related challenge-generator link is currently one-way. |
 | 6 | 2026-08-28 | 74/100 | Corrected the short-README navigation measurement, evidenced reciprocal project links, and added a static docs landing page with canonical metadata, crawl files, llms.txt, and structured data. |
 | 7 | 2026-08-28 | 69.1/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md; community files and templates N/A as an archived thesis artifact |
+| 8 | 2026-09-19 | 69.1/100 | Reconfirmed the owner-wide community-file exclusion locally; E2-E4 remain N/A, and the local default-branch policy remains pending user-authorized push. |
