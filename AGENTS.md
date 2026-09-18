@@ -46,7 +46,7 @@ repositories that need continuous SEO review.
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-08-28 and must be
+continuous SEO review. It was checked against GitHub on 2026-09-19 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -89,14 +89,12 @@ non-archived inventory under the same immutable GitHub `id`.
 Never add continuous integration to an audited repository. Do not create
 `.github/workflows/`, do not add a CI badge, and do not treat a missing pipeline
 as an SEO gap — CI is opt-in and only the owner requests it, per repository, in
-the task itself. The rubric reflects this: the `E` section scores License (3),
-Community files (2), Templates (2), and Community Standards (3), with no CI row.
+the task itself. The rubric has no CI row. Under the owner-wide community-file
+policy below, E2 (Community files), E3 (Templates), and E4 (Community
+Standards) are N/A for every public repository in this inventory.
 
 Where a repository already had CI before this project touched it, leave that
-workflow alone; it simply earns no rubric points. Community trust files
-(`LICENSE`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, issue and
-pull-request templates) remain in scope and are still scored, except where the
-per-repository exclusions below say otherwise.
+workflow alone; it simply earns no rubric points.
 
 ## Static docs sites are out of scope
 
@@ -131,44 +129,35 @@ Diagrams and images that the README embeds (for example `docs/*.svg` and a
 `social-card.png` used as the repository social preview) are repository assets,
 not a site — keep them.
 
-## Every audited repository carries this rule in its own `AGENTS.md`
+## Every public repository carries this rule in its own `AGENTS.md`
 
 An agent invoked inside a single front-facing repository never reads this file,
-so each active public repository must ship an `AGENTS.md` that states the
-no-docs-site rule (including no `llms.txt`), the no-CI rule, and that repo's own
-exclusions. Create it where it is missing and keep it in sync with this file
-whenever the policy here changes; `AGENTS.md` in a front-facing repository is
-project documentation, not a scorecard, and stays in that repository.
+so every public repository in the current GitHub inventory must ship an
+`AGENTS.md` that states the no-docs-site rule (including no `llms.txt`), the
+no-CI rule, and this community-file policy. Create it where it is missing and
+keep it in sync with this file whenever the policy changes; `AGENTS.md` in a
+front-facing repository is project documentation, not a scorecard, and stays
+in that repository.
 
-## Community trust files are per repository
+## Community and contribution files are out of scope for every public repository
 
-`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md` are wanted in every
-active public repository **except** the thesis artifact below. This repository
-owns that decision for the whole SEO flow: do not remove community files from a
-maintained project, and do not add them back to an excluded one.
+Do not add or restore any of these files in any public repository in this
+inventory, whether active or archived:
 
-| Repository | Community files |
-| --- | --- |
-| `programming_prompts` | Keep |
-| `FluxImageGenerationAgentSystem` | Keep |
-| `coding_tools` | Keep |
-| `luna_prompts_contest_solutions` | Keep |
-| `prompt_challenge_generator` | Keep |
-| `prompt_engineering_for_software_development` | Excluded — see below |
+- `CONTRIBUTING.md`
+- `CODE_OF_CONDUCT.md`
+- `SECURITY.md`
+- `.github/ISSUE_TEMPLATE/`
+- `.github/PULL_REQUEST_TEMPLATE.md` or equivalent pull-request templates
 
-## Per-repository exclusions
-
-`prompt_engineering_for_software_development` is a finished Bachelor's thesis
-artifact, not a maintained open-source project. It does not accept
-contributions, so `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, and
-the `.github/` issue and pull-request templates are removed there and must not
-be added back, and its rubric rows `E2` (Community files), `E3` (Templates),
-and `E4`
-(Community Standards, to the extent it depends on those files) are scored
-`N/A — archived thesis artifact, not accepting contributions`. The README keeps
-no `## Contributing` section for the same reason. Its README must
-not cross-link `prompt_challenge_generator`; that project is unrelated to the
-thesis.
+They are not required for the owner's public reference, research, prompt,
+fork, or tool repositories. Remove existing copies when applying this policy
+to a repository's local default branch. Keep `LICENSE`, `CITATION.cff`, and
+other project-specific reuse or citation metadata. Score E2, E3, and E4 as
+`N/A — community and contribution files are out of scope by owner policy` and
+record the reason in each scorecard's `Not applicable` section. The thesis
+repository remains closed to contributions, but it is no longer the only
+repository with this exclusion.
 
 ## Editing front-facing repositories
 
