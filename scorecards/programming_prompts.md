@@ -1,9 +1,9 @@
 # SEO Scorecard — programming_prompts
 
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
-- Round: 8   Date: 2026-09-19   Score: 69.8/100 (56.5/81 raw, 0 penalty; local candidate until push)
+- Round: 9   Date: 2026-09-19   Score: 69.8/100 (56.5/81 raw, 0 penalty; current documentation correction local until push)
 - Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; the community-file policy and removals are merged locally on master and remain unpushed, while GitHub still shows the prior files.
+- Public remote status: About description/topics and the earlier community-file removals are pushed; this round's README and SEO-workflow ownership correction is merged locally on master and remains unpushed.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/programming_prompts --json pushedAt → 2026-08-26T21:37:42Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/programming_prompts --json pushedAt → 2026-09-19T08:06:24Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -80,8 +80,8 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/programming_prompts push origin master |
-| Set the About homepage to the Pages URL, once the site is live | Repository metadata is a user-owned surface, and the URL 404s until Pages is enabled. | gh repo edit mikaeltorni/programming_prompts --homepage https://mikaeltorni.github.io/programming_prompts/ |
+| Push this round's verified local default-branch commit | This workflow does not push to remotes. | git -C /home/mk/projects/programming_prompts push origin master |
+| Set a truthful non-site About homepage, if one is selected | Repository metadata is a user-owned surface; GitHub Pages is out of scope by owner policy. | gh repo edit mikaeltorni/programming_prompts --homepage <stable-start-url> |
 | Upload docs/social-card.png as the repository social preview | The social preview image can only be set through GitHub settings. | Settings -> General -> Social preview -> Upload docs/social-card.png (already 1280x640) |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
@@ -96,3 +96,4 @@
 | 6 | 2026-08-28 | 74.5/100 | Fresh audit after the shared no-CI policy and reciprocal-link merge: confirmed 100% community health, full reciprocal network evidence, and local HTTP 200 for every docs-site resource. |
 | 7 | 2026-08-28 | 72.2/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 8 | 2026-09-19 | 69.8/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
+| 9 | 2026-09-19 | 69.8/100 | Fresh re-audit after routing SEO scorecards through the private `seo_optimization` repository; the score is unchanged and this round's documentation correction remains pending push. |
