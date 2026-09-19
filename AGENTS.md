@@ -131,11 +131,14 @@ not a site — keep them.
 
 ## Central ownership of this policy
 
-This private repository is the single source of truth for the community-file
-policy and the workflows that refresh the public repositories' SEO records.
-Do not copy this policy into front-facing repositories' `AGENTS.md` files.
-Their repository instructions should describe only repository-local behavior;
-the SEO worktree and scorecards here record and apply this owner-wide policy.
+This private repository is the single source of truth for SEO and
+discoverability policy, audit workflows, scorecards, and target-repository
+cleanup rules. Do not copy SEO-only instructions into a target repository's
+`AGENTS.md`, including rules about static docs sites, `llms.txt`, repository
+assets, CI, community files, scorecards, or similar owner-wide policy. Target
+repositories' `AGENTS.md` files must contain only project-local behavior and
+instructions; the SEO worktree and scorecards here record and apply the
+owner-wide policy.
 
 ## Community and contribution files are out of scope for every public repository
 
