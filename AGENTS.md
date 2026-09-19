@@ -68,8 +68,8 @@ non-archived inventory under the same immutable GitHub `id`.
 | Repository | Reason | Scorecard |
 | --- | --- | --- |
 | `scripts` | Private repository | `scorecards/scripts.md` |
-| `pxpipe` | Archived fork of `teamchong/pxpipe` | `scorecards/pxpipe.md` |
-| `ARC-AGI-3-Agents` | Archived fork of `arcprize/ARC-AGI-3-Agents` | `scorecards/ARC-AGI-3-Agents.md` |
+| `pxpipe` | Private repository; retained for history | `scorecards/pxpipe.md` |
+| `ARC-AGI-3-Agents` | Private repository; retained for history | `scorecards/ARC-AGI-3-Agents.md` |
 
 ## Scorecard ownership and layout
 
