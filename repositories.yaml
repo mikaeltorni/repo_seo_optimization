@@ -102,27 +102,27 @@ repositories:
   - id: R_kgDOTiqGJA
     name: pxpipe
     full_name: mikaeltorni/pxpipe
-    visibility: public
-    archived: true
+    visibility: private
+    archived: false
     is_fork: true
     parent_full_name: teamchong/pxpipe
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/pxpipe
     scorecard: scorecards/pxpipe.md
     continuous_seo_review: false
-    inactive_reason: archived fork; retained for history
+    inactive_reason: private repository; retained for history
     rename_history: []
 
   - id: R_kgDOPYCnew
     name: ARC-AGI-3-Agents
     full_name: mikaeltorni/ARC-AGI-3-Agents
-    visibility: public
-    archived: true
+    visibility: private
+    archived: false
     is_fork: true
     parent_full_name: arcprize/ARC-AGI-3-Agents
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/ARC-AGI-3-Agents
     scorecard: scorecards/ARC-AGI-3-Agents.md
     continuous_seo_review: false
-    inactive_reason: archived fork; retained for history
+    inactive_reason: private repository; retained for history
     rename_history: []
