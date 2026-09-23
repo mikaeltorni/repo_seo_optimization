@@ -24,6 +24,8 @@ inventory_checked_on: 2026-08-28
 active_public_repositories:
   - alpha
 
+active_private_repositories:
+
 repositories:
   - id: R_alpha
     name: alpha
@@ -59,6 +61,11 @@ AGENTS = """\
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `alpha` | `main` | `scorecards/alpha.md` |
+
+## Active private repositories by explicit request
+
+| Repository | Default branch | Scorecard |
+| --- | --- | --- |
 
 ## Scorecard ownership and layout
 
@@ -113,6 +120,30 @@ def scorecard(name: str, *, round_no: int = 2, total: str = "50", earned: str = 
 {history if history is not None else default_history}"""
 
 
+def registry_with_active_private_repository() -> str:
+    """Return the base fixture with beta explicitly active while private."""
+    return REGISTRY.replace(
+        "active_public_repositories:\n  - alpha\n",
+        "active_public_repositories:\n  - alpha\n\nactive_private_repositories:\n  - beta\n",
+    ).replace(
+        "    visibility: public\n    archived: true\n",
+        "    visibility: private\n    archived: false\n",
+    ).replace(
+        "    continuous_seo_review: false\n"
+        "    inactive_reason: archived repository; retained for history\n",
+        "    continuous_seo_review: true\n",
+    )
+
+
+def agents_with_active_private_repository(name: str) -> str:
+    """Return the base AGENTS fixture with one explicit private entry."""
+    return AGENTS.replace(
+        "## Scorecard ownership and layout",
+        f"| `{name}` | `main` | `scorecards/{name}.md` |\n\n"
+        "## Scorecard ownership and layout",
+    )
+
+
 class CheckScorecardsTest(unittest.TestCase):
     """Exercise run_checks against healthy and deliberately broken repositories."""
 
@@ -147,8 +178,43 @@ class CheckScorecardsTest(unittest.TestCase):
     def test_parse_registry_reads_entries_and_active_list(self) -> None:
         registry = check_scorecards.parse_registry(self.root / "repositories.yaml")
         self.assertEqual(registry["active"], ["alpha"])
+        self.assertEqual(registry["active_public"], ["alpha"])
+        self.assertEqual(registry["active_private"], [])
         self.assertEqual([e["name"] for e in registry["repositories"]], ["alpha", "beta"])
         self.assertEqual(registry["repositories"][1]["archived"], "true")
+
+    def test_private_repository_can_be_opted_into_continuous_review(self) -> None:
+        self.write_registry(registry_with_active_private_repository())
+        (self.root / "AGENTS.md").write_text(
+            agents_with_active_private_repository("beta"), encoding="utf-8"
+        )
+
+        self.assertEqual(check_scorecards.run_checks(self.root), [])
+
+    def test_active_private_registry_list_must_match_repository_state(self) -> None:
+        registry = registry_with_active_private_repository().replace(
+            "active_private_repositories:\n  - beta\n",
+            "active_private_repositories:\n",
+        )
+        self.write_registry(registry)
+        (self.root / "AGENTS.md").write_text(
+            agents_with_active_private_repository("beta"), encoding="utf-8"
+        )
+
+        self.assert_problem("active_private_repositories")
+
+    def test_private_registry_list_must_be_declared(self) -> None:
+        self.write_registry(REGISTRY.replace("active_private_repositories:\n\n", ""))
+
+        self.assert_problem("active_private_repositories list is missing")
+
+    def test_active_private_table_must_match_registry(self) -> None:
+        self.write_registry(registry_with_active_private_repository())
+        (self.root / "AGENTS.md").write_text(
+            agents_with_active_private_repository("gamma"), encoding="utf-8"
+        )
+
+        self.assert_problem("active private table")
 
     def test_missing_scorecard_file_is_reported(self) -> None:
         (self.root / "scorecards" / "alpha.md").unlink()
