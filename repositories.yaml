@@ -139,3 +139,16 @@ repositories:
     continuous_seo_review: false
     inactive_reason: private repository; retained for history
     rename_history: []
+
+  - id: R_kgDOStN3Ow
+    name: linux_taskbar_monitor
+    full_name: mikaeltorni/linux_taskbar_monitor
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_taskbar_monitor
+    scorecard: scorecards/linux_taskbar_monitor.md
+    continuous_seo_review: false
+    inactive_reason: private repository; SEO review activation pending
+    rename_history: []

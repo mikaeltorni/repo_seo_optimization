@@ -71,6 +71,7 @@ non-archived inventory under the same immutable GitHub `id`.
 | `scripts` | Private repository | `scorecards/scripts.md` |
 | `pxpipe` | Private repository; retained for history | `scorecards/pxpipe.md` |
 | `ARC-AGI-3-Agents` | Private repository; retained for history | `scorecards/ARC-AGI-3-Agents.md` |
+| `linux_taskbar_monitor` | Private repository; SEO review activation pending | `scorecards/linux_taskbar_monitor.md` |
 
 ## Scorecard ownership and layout
 
