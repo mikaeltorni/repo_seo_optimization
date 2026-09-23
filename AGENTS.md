@@ -39,8 +39,11 @@ default branch with `gh repo view`. Compare that result with
   rename, change visibility, archive, or delete a GitHub repository yourself.
 
 After reconciliation, report additions, renames, deactivations, and
-reactivations in the relevant registry commit. The active list is the set of
-repositories that need continuous SEO review.
+reactivations in the relevant registry commit. The combined
+`active_public_repositories` and `active_private_repositories` lists identify
+the repositories that need continuous SEO review. Private repositories enter
+that workflow only by explicit owner request; they do not become public or join
+the public inventory by being reviewed.
 
 ## Active public repositories at initialization
 
@@ -60,18 +63,28 @@ changes.
 | `prompt_challenge_generator` | `master` | `scorecards/prompt_challenge_generator.md` |
 | `codex` | `main` | `scorecards/codex.md` |
 
+## Active private repositories by explicit request
+
+This table mirrors `active_private_repositories` in `repositories.yaml`.
+Private repositories receive continuous SEO review only after an explicit
+owner request. It was checked against GitHub on 2026-09-23.
+
+| Repository | Default branch | Scorecard |
+| --- | --- | --- |
+| `linux_taskbar_monitor` | `master` | `scorecards/linux_taskbar_monitor.md` |
+
 ## Inactive repositories retained for history
 
 These repositories keep their scorecards and complete round history here, but
 are excluded from continuous review until they return to the public,
-non-archived inventory under the same immutable GitHub `id`.
+non-archived inventory under the same immutable GitHub `id` or are explicitly
+opted into the private review list.
 
 | Repository | Reason | Scorecard |
 | --- | --- | --- |
 | `scripts` | Private repository | `scorecards/scripts.md` |
 | `pxpipe` | Private repository; retained for history | `scorecards/pxpipe.md` |
 | `ARC-AGI-3-Agents` | Private repository; retained for history | `scorecards/ARC-AGI-3-Agents.md` |
-| `linux_taskbar_monitor` | Private repository; SEO review activation pending | `scorecards/linux_taskbar_monitor.md` |
 
 ## Scorecard ownership and layout
 

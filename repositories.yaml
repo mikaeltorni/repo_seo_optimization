@@ -14,6 +14,9 @@ active_public_repositories:
   - prompt_challenge_generator
   - codex
 
+active_private_repositories:
+  - linux_taskbar_monitor
+
 repositories:
   - id: R_kgDOOL21WQ
     name: programming_prompts
@@ -149,6 +152,5 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_taskbar_monitor
     scorecard: scorecards/linux_taskbar_monitor.md
-    continuous_seo_review: false
-    inactive_reason: private repository; SEO review activation pending
+    continuous_seo_review: true
     rename_history: []

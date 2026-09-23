@@ -71,10 +71,14 @@ def parse_registry(path: Path) -> dict[str, Any]:
 
     Returns
     -------
-    dict with ``active`` (list of repository names) and ``repositories``
-    (list of per-repository key/value dicts, values kept as strings).
+    dict with ``active_public``, ``active_private``, an
+    ``active_private_declared`` flag, and the legacy ``active`` alias for
+    public repository names, plus ``repositories`` (per-repository key/value
+    dicts with values kept as strings).
     """
-    active: list[str] = []
+    active_public: list[str] = []
+    active_private: list[str] = []
+    active_private_declared = False
     repositories: list[dict[str, str]] = []
     section = None
     current: dict[str, str] | None = None
@@ -83,7 +87,11 @@ def parse_registry(path: Path) -> dict[str, Any]:
         if not raw.strip() or raw.lstrip().startswith("#"):
             continue
         if raw.startswith("active_public_repositories:"):
-            section = "active"
+            section = "active_public"
+            continue
+        if raw.startswith("active_private_repositories:"):
+            section = "active_private"
+            active_private_declared = True
             continue
         if raw.startswith("repositories:"):
             section = "repositories"
@@ -92,8 +100,10 @@ def parse_registry(path: Path) -> dict[str, Any]:
             section = None
             continue
 
-        if section == "active" and raw.startswith("  - "):
-            active.append(raw[4:].strip())
+        if section == "active_public" and raw.startswith("  - "):
+            active_public.append(raw[4:].strip())
+        elif section == "active_private" and raw.startswith("  - "):
+            active_private.append(raw[4:].strip())
         elif section == "repositories":
             if raw.startswith("  - "):
                 current = {}
@@ -103,13 +113,22 @@ def parse_registry(path: Path) -> dict[str, Any]:
                 key, _, value = raw.strip().partition(":")
                 current[key.strip()] = value.strip()
 
-    log.info("registry: %d entries, %d active", len(repositories), len(active))
-    return {"active": active, "repositories": repositories}
+    log.info(
+        "registry: %d entries, %d active public, %d active private",
+        len(repositories), len(active_public), len(active_private),
+    )
+    return {
+        "active": active_public,  # Compatibility alias for existing callers.
+        "active_public": active_public,
+        "active_private": active_private,
+        "active_private_declared": active_private_declared,
+        "repositories": repositories,
+    }
 
 
 @traced
 def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
-    """Check registry self-consistency and that every scorecard file exists.
+    """Check active public/private lists and scorecard paths against the registry.
 
     Parameters
     ----------
@@ -119,11 +138,17 @@ def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
         The mapping returned by :func:`parse_registry`.
     """
     problems: list[str] = []
-    expected_active = []
+    expected_active_public = []
+    expected_active_private = []
+    if not registry.get("active_private_declared", False):
+        problems.append("registry: active_private_repositories list is missing")
 
     for entry in registry["repositories"]:
         name = entry.get("name", "<unnamed>")
-        for key in ("id", "name", "full_name", "visibility", "archived", "scorecard", "canonical_url"):
+        for key in (
+            "id", "name", "full_name", "visibility", "archived",
+            "scorecard", "canonical_url", "continuous_seo_review",
+        ):
             if key not in entry:
                 problems.append(f"registry: {name} is missing required key '{key}'")
 
@@ -133,28 +158,36 @@ def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
         if scorecard and scorecard != f"scorecards/{name}.md":
             problems.append(f"registry: {name} scorecard path {scorecard} does not match its current name")
 
-        is_active = (
-            entry.get("visibility") == "public"
-            and entry.get("archived") == "false"
-            and entry.get("continuous_seo_review") == "true"
-        )
-        if is_active:
-            expected_active.append(name)
+        is_reviewed = entry.get("continuous_seo_review") == "true"
+        if is_reviewed and entry.get("archived") != "false":
+            problems.append(f"registry: archived repository {name} cannot receive continuous SEO review")
+        elif is_reviewed and entry.get("visibility") == "public":
+            expected_active_public.append(name)
+        elif is_reviewed and entry.get("visibility") == "private":
+            expected_active_private.append(name)
+        elif is_reviewed:
+            problems.append(f"registry: active repository {name} has unsupported visibility")
         elif "inactive_reason" not in entry:
             problems.append(f"registry: inactive repository {name} has no inactive_reason")
 
-    if expected_active != registry["active"]:
+    if expected_active_public != registry["active_public"]:
         problems.append(
             "registry: active_public_repositories "
-            f"{registry['active']} does not match the public, non-archived, "
-            f"continuously reviewed entries {expected_active}"
+            f"{registry['active_public']} does not match the public, non-archived, "
+            f"continuously reviewed entries {expected_active_public}"
+        )
+    if expected_active_private != registry["active_private"]:
+        problems.append(
+            "registry: active_private_repositories "
+            f"{registry['active_private']} does not match the private, non-archived, "
+            f"continuously reviewed entries {expected_active_private}"
         )
     return problems
 
 
 @traced
 def check_agents_table(root: Path, registry: dict[str, Any]) -> list[str]:
-    """Check that the AGENTS.md active table mirrors the registry active list.
+    """Check that the AGENTS.md public table mirrors the public registry list.
 
     Parameters
     ----------
@@ -174,8 +207,41 @@ def check_agents_table(root: Path, registry: dict[str, Any]) -> list[str]:
         return ["AGENTS.md: could not locate the active repository table"]
 
     listed = re.findall(r"^\|\s*`([^`]+)`\s*\|", text[start:end], re.MULTILINE)
-    if listed != registry["active"]:
-        return [f"AGENTS.md: active table {listed} does not mirror repositories.yaml {registry['active']}"]
+    if listed != registry["active_public"]:
+        return [
+            "AGENTS.md: active public table "
+            f"{listed} does not mirror repositories.yaml {registry['active_public']}"
+        ]
+    return []
+
+
+@traced
+def check_agents_private_table(root: Path, registry: dict[str, Any]) -> list[str]:
+    """Check that the AGENTS.md private table mirrors the explicit opt-in list.
+
+    Parameters
+    ----------
+    root:
+        Repository root containing ``AGENTS.md``.
+    registry:
+        The mapping returned by :func:`parse_registry`.
+    """
+    agents = root / "AGENTS.md"
+    if not agents.is_file():
+        return ["AGENTS.md is missing"]
+
+    text = agents.read_text(encoding="utf-8")
+    start = text.find("## Active private repositories by explicit request")
+    end = text.find("##", start + 10)
+    if start < 0 or end < 0:
+        return ["AGENTS.md: could not locate the active private repository table"]
+
+    listed = re.findall(r"^\|\s*`([^`]+)`\s*\|", text[start:end], re.MULTILINE)
+    if listed != registry["active_private"]:
+        return [
+            "AGENTS.md: active private table "
+            f"{listed} does not mirror repositories.yaml {registry['active_private']}"
+        ]
     return []
 
 
@@ -293,6 +359,7 @@ def run_checks(root: Path) -> list[str]:
     registry = parse_registry(root / "repositories.yaml")
     problems = check_registry(root, registry)
     problems += check_agents_table(root, registry)
+    problems += check_agents_private_table(root, registry)
 
     by_name = {entry.get("name"): entry for entry in registry["repositories"]}
     for scorecard in sorted((root / "scorecards").glob("*.md")):
@@ -332,7 +399,7 @@ def main(argv: list[str] | None = None) -> int:
         for problem in problems:
             print(f"  - {problem}")
         return 1
-    print("OK: registry, AGENTS.md table, and every scorecard are consistent")
+    print("OK: registry, active AGENTS.md tables, and every scorecard are consistent")
     return 0
 
 
