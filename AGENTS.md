@@ -46,7 +46,7 @@ repositories that need continuous SEO review.
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-09-19 and must be
+continuous SEO review. It was checked against GitHub on 2026-09-23 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -58,6 +58,7 @@ changes.
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
 | `luna_prompts_contest_solutions` | `master` | `scorecards/luna_prompts_contest_solutions.md` |
 | `prompt_challenge_generator` | `master` | `scorecards/prompt_challenge_generator.md` |
+| `codex` | `main` | `scorecards/codex.md` |
 
 ## Inactive repositories retained for history
 
