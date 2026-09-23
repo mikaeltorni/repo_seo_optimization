@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_taskbar_monitor
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
-- Round: 1   Date: 2026-09-23   Score: 43.2/100 (38/88 raw, 0 penalty; measured 2026-09-23)
-- Verdict: Round 1 completed; the README title, definition, and navigation improvement is merged and pushed to `master`.
-- Remote status: GitHub identifies this as a private, non-archived repository. Local and remote `master` both point to `389290f` as of 2026-09-23. Public indexing and unauthenticated discovery remain unavailable while it is private.
+- Round: 2   Date: 2026-09-23   Score: 50.0/100 (44/88 raw, 0 penalty; metadata updates verified)
+- Verdict: GitHub About description and topics now match the README's project positioning.
+- Remote status: GitHub identifies this as a private, non-archived repository. Its About description exactly matches the README definition and 11 relevant topics are set; local and remote `master` both point to `389290f`.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,8 +16,8 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 0 | gh repo view mikaeltorni/linux_taskbar_monitor --json description → empty | User-owned GitHub metadata: use the README's short definition if an About description is desired. |
-| A2 | Topics | 4 | 3 | gh repo view mikaeltorni/linux_taskbar_monitor --json repositoryTopics → five relevant topics: gnome-shell-extension, gpu-monitoring, system-monitor, taskbar, ubuntu | Consider `gnome-shell` and `resource-monitor` if GitHub's topic limit leaves room. |
+| A1 | About description | 3 | 3 | gh repo view mikaeltorni/linux_taskbar_monitor --json description → exact README definition is present | — |
+| A2 | Topics | 4 | 4 | gh repo view mikaeltorni/linux_taskbar_monitor --json repositoryTopics → 11 focused topics, including gnome-shell, resource-monitor, and ubuntu-desktop | — |
 | A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/linux_taskbar_monitor --json homepageUrl → empty | No published project site is in scope; leave unset unless a truthful project homepage exists. |
 | A4 | Name fit | 3 | 3 | Repository name `linux_taskbar_monitor` and README H1 → both describe the Linux taskbar monitor | — |
 | A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/linux_taskbar_monitor --json usesCustomOpenGraphImage → false | User-owned GitHub setting: upload and select a project-specific preview if desired. |
@@ -35,7 +35,7 @@
 | C6 | Positioning | 2 | 2 | README.md Extended Features → distinguishes this installer from upstream Resource Monitor and desktop-wide panel/window behavior | — |
 | D1 | Question-shaped FAQ | 3 | 0 | README.md headings → troubleshooting scenarios exist, but no question-shaped FAQ is present | Add answers only when they address recurring user questions. |
 | D2 | llms.txt | 2 | N/A | Owner policy: no `llms.txt`; the README and About text carry the definition | — |
-| D3 | Definitional sentence | 2 | 0 | README.md defines the project, but GitHub About is empty | User-owned GitHub metadata: repeat the README's first sentence in About. |
+| D3 | Definitional sentence | 2 | 2 | README.md opening and GitHub About description → the same exact definition appears on both surfaces | — |
 | D4 | Disambiguation | 2 | 2 | README.md → identifies Resource Monitor as upstream and describes this repository's patching role | — |
 | D5 | Machine-readable metadata | 1 | 1 | Cargo.toml → package description and MIT license are declared; the helper is marked `publish = false` | — |
 | E1 | License | 3 | 3 | LICENSE.md and GitHub repository metadata → MIT License | — |
@@ -78,10 +78,10 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Add a GitHub About description | GitHub About text is a separate remote metadata write; this round only changes version-controlled files. | `Linux Taskbar Monitor is a standalone Ubuntu 24.04 taskbar system monitor for GNOME Shell 46.` |
 | Upload and select a custom social preview | This is a separate GitHub settings change and needs a real project image. | Create/select a project-specific preview in repository settings. |
 
 ## Round history
 | Round | Date | Score | What changed |
 | --- | --- | ---: | --- |
 | 1 | 2026-09-23 | 43.2/100 | Fresh private-repository baseline; improved the README title, definition, and navigation, verified its local links and installer help/list surfaces, and measured authenticated GitHub metadata. |
+| 2 | 2026-09-23 | 50.0/100 | Updated the GitHub About description to match the README and added six focused topics; rechecked remote metadata, branch activity, release and issue state, README links, installer help/list commands, and the registry. |
