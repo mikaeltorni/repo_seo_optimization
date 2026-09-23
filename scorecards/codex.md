@@ -1,7 +1,7 @@
 # SEO Scorecard — codex
 
 - Canonical URL: <https://github.com/mikaeltorni/codex>
-- Round: 1   Date: 2026-09-23   Score: 42.0/100 (34/81 raw, 0 penalty; local candidate until push)
+- Round: 1   Date: 2026-09-23   Score: 42.0/100 (34/81 raw, 0 penalty; baseline measured 2026-09-23)
 - Verdict: inventory baseline recorded; fork-specific optimization is pending
 - Public remote status: Repository is public and active. It is a fork; README install and package links point to OpenAI's upstream project, and the fork's package manifest still identifies that upstream.
 
