@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_taskbar_monitor
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
-- Round: 1   Date: 2026-09-23   Score: 43.2/100 (38/88 raw, 0 penalty; local candidate until push)
-- Verdict: first SEO round recorded; README title, definition, and navigation improved
-- Remote status: GitHub identifies this as a private, non-archived repository. Public indexing and unauthenticated discovery are unavailable while it remains private; this round measures the repository content and authenticated GitHub metadata.
+- Round: 1   Date: 2026-09-23   Score: 43.2/100 (38/88 raw, 0 penalty; measured 2026-09-23)
+- Verdict: Round 1 completed; the README title, definition, and navigation improvement is merged and pushed to `master`.
+- Remote status: GitHub identifies this as a private, non-archived repository. Local and remote `master` both point to `389290f` as of 2026-09-23. Public indexing and unauthenticated discovery remain unavailable while it is private.
 
 ## Keyword model
 | Role | Terms | Why |
