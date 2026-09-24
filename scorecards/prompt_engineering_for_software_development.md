@@ -1,9 +1,9 @@
 # SEO Scorecard — prompt_engineering_for_software_development
 
 - Canonical URL: <https://github.com/mikaeltorni/prompt_engineering_for_software_development>
-- Round: 8   Date: 2026-09-19   Score: 69.1/100 (56/81 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; the owner-wide community-file policy is merged locally on main and remains unpushed, while GitHub still shows the prior files.
+- Round: 9   Date: 2026-09-24   Score: 71.6/100 (58/81 raw, 0 penalty)
+- Verdict: the public repository links its artifact to the authoritative thesis record, and the record points back to this repository; remaining gaps are external or not applicable by owner policy.
+- Public remote status: Local `main` and `origin/main` both point to `e1f7d617`; GitHub reports the repository license as MIT and `pushedAt` as 2026-09-19T08:17:35Z. Community and contribution files are absent from the tracked tree under owner policy.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -53,9 +53,9 @@
 | G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
 | H1 | Own-network cross-links | 3 | 3 | README.md:34-37 → descriptive links to programming_prompts and prompt_challenge_generator; both related READMEs link back | — |
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
+| H3 | Canonical write-up | 2 | 2 | README.md:30,113 links to the official Theseus publication record, whose metadata identifies the repository URL and provides the authored Bachelor's thesis PDF: <https://www.theseus.fi/handle/10024/894216?show=full> | — |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/prompt_engineering_for_software_development --json pushedAt → 2026-08-16T14:12:53Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/prompt_engineering_for_software_development --json pushedAt → 2026-09-19T08:17:35Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -80,9 +80,8 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/prompt_engineering_for_software_development push origin main |
 | Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
-| Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
+| Publish directory/profile surfaces where appropriate | External submissions and profile edits require the owner's accounts and approval. The canonical thesis publication is already recorded under H3. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
 | Round | Date | Score | What changed |
@@ -95,3 +94,4 @@
 | 6 | 2026-08-28 | 74/100 | Corrected the short-README navigation measurement, evidenced reciprocal project links, and added a static docs landing page with canonical metadata, crawl files, llms.txt, and structured data. |
 | 7 | 2026-08-28 | 69.1/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md; community files and templates N/A as an archived thesis artifact |
 | 8 | 2026-09-19 | 69.1/100 | Reconfirmed the owner-wide community-file exclusion locally; E2-E4 remain N/A, and the local default-branch policy remains pending user-authorized push. |
+| 9 | 2026-09-24 | 71.6/100 | Fresh GitHub metadata and sync check confirmed the community-file cleanup is published; credited the Theseus Bachelor's thesis as the canonical write-up after verifying the official record links to this repository and README links back. |
