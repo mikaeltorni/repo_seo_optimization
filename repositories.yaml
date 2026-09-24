@@ -15,6 +15,9 @@ active_public_repositories:
   - codex
 
 active_private_repositories:
+  - scripts
+  - pxpipe
+  - ARC-AGI-3-Agents
   - linux_taskbar_monitor
 
 repositories:
@@ -51,8 +54,7 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/scripts
     scorecard: scorecards/scripts.md
-    continuous_seo_review: false
-    inactive_reason: private repository; retained for history
+    continuous_seo_review: true
     rename_history: []
 
   - id: R_kgDOOLbY0A
@@ -108,13 +110,11 @@ repositories:
     full_name: mikaeltorni/pxpipe
     visibility: private
     archived: false
-    is_fork: true
-    parent_full_name: teamchong/pxpipe
+    is_fork: false
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/pxpipe
     scorecard: scorecards/pxpipe.md
-    continuous_seo_review: false
-    inactive_reason: private repository; retained for history
+    continuous_seo_review: true
     rename_history: []
 
   - id: R_kgDOUma1Iw
@@ -134,13 +134,11 @@ repositories:
     full_name: mikaeltorni/ARC-AGI-3-Agents
     visibility: private
     archived: false
-    is_fork: true
-    parent_full_name: arcprize/ARC-AGI-3-Agents
+    is_fork: false
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/ARC-AGI-3-Agents
     scorecard: scorecards/ARC-AGI-3-Agents.md
-    continuous_seo_review: false
-    inactive_reason: private repository; retained for history
+    continuous_seo_review: true
     rename_history: []
 
   - id: R_kgDOStN3Ow

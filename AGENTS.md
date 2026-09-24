@@ -71,20 +71,16 @@ owner request. It was checked against GitHub on 2026-09-24.
 
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
+| `scripts` | `master` | `scorecards/scripts.md` |
+| `pxpipe` | `main` | `scorecards/pxpipe.md` |
+| `ARC-AGI-3-Agents` | `main` | `scorecards/ARC-AGI-3-Agents.md` |
 | `linux_taskbar_monitor` | `master` | `scorecards/linux_taskbar_monitor.md` |
 
 ## Inactive repositories retained for history
 
-These repositories keep their scorecards and complete round history here, but
-are excluded from continuous review until they return to the public,
-non-archived inventory under the same immutable GitHub `id` or are explicitly
-opted into the private review list.
-
-| Repository | Reason | Scorecard |
-| --- | --- | --- |
-| `scripts` | Private repository | `scorecards/scripts.md` |
-| `pxpipe` | Private repository; retained for history | `scorecards/pxpipe.md` |
-| `ARC-AGI-3-Agents` | Private repository; retained for history | `scorecards/ARC-AGI-3-Agents.md` |
+There are currently no inactive repositories. Any repository that later
+becomes private, archived, or temporarily unavailable will retain its scorecard
+and complete history here while it is excluded from continuous review.
 
 ## Scorecard ownership and layout
 
