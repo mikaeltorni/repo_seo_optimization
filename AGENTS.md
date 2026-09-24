@@ -72,15 +72,17 @@ owner request. It was checked against GitHub on 2026-09-24.
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
-| `pxpipe` | `main` | `scorecards/pxpipe.md` |
-| `ARC-AGI-3-Agents` | `main` | `scorecards/ARC-AGI-3-Agents.md` |
 | `linux_taskbar_monitor` | `master` | `scorecards/linux_taskbar_monitor.md` |
 
 ## Inactive repositories retained for history
 
-There are currently no inactive repositories. Any repository that later
-becomes private, archived, or temporarily unavailable will retain its scorecard
-and complete history here while it is excluded from continuous review.
+These repositories retain their scorecards and complete round history here but
+are excluded from continuous SEO review by owner request.
+
+| Repository | Reason | Scorecard |
+| --- | --- | --- |
+| `pxpipe` | Removed from continuous private review by owner request | `scorecards/pxpipe.md` |
+| `ARC-AGI-3-Agents` | Removed from continuous private review by owner request | `scorecards/ARC-AGI-3-Agents.md` |
 
 ## Scorecard ownership and layout
 
