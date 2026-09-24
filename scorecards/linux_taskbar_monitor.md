@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_taskbar_monitor
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
-- Round: 2   Date: 2026-09-23   Score: 50.0/100 (44/88 raw, 0 penalty; metadata updates verified)
-- Verdict: GitHub About description and topics now match the README's project positioning.
-- Remote status: GitHub identifies this as a private, non-archived repository. Its About description exactly matches the README definition and 11 relevant topics are set; local and remote `master` both point to `389290f`.
+- Round: 3   Date: 2026-09-24   Score: 54.5/100 (48/88 raw, 0 penalty)
+- Verdict: the README now answers five verified installation and component-selection questions; the repository remains private.
+- Remote status: GitHub identifies this as a private, non-archived repository. Its About description exactly matches the README definition and 11 relevant topics are set; local and remote `master` both point to `3d74cca` and GitHub reports `pushedAt` 2026-09-24T14:06:59Z.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -27,13 +27,13 @@
 | B4 | Visual proof | 3 | 0 | Tracked image search and README opening → no screenshot or diagram illustrates the panel output | A real Ubuntu/GNOME capture would show the installed result if one is available. |
 | B5 | Instant start | 2 | 2 | README.md Installation → `bash install.sh` is the standalone user-level entry point | — |
 | B6 | Navigation | 2 | 2 | README.md:8-22 → Contents links cover the long guide and its nested CLI, spacing, and popup sections | — |
-| C1 | Required sections | 3 | 2 | README.md headings → installation, component selection, configuration, troubleshooting, and license details are present | No question-shaped FAQ or contribution section is included. |
+| C1 | Required sections | 3 | 3 | README.md headings → installation, component selection, configuration, troubleshooting, FAQ, and license details are present | — |
 | C2 | Heading semantics | 3 | 3 | README.md headings → one H1, ordered H2 sections, and nested H3 reference sections | — |
 | C3 | Keyword coverage | 3 | 3 | README.md H1 and opening paragraph → Linux taskbar monitor, Ubuntu, GNOME Shell, and system monitor are used naturally | — |
 | C4 | Runnable examples | 2 | 2 | README.md command blocks and `bash install.sh --help` / `--list-*` output → documented installer entry points and component names match the CLI | — |
 | C5 | Accessible references | 2 | 2 | README link audit → all 16 Markdown links and 14 Contents anchors resolve; linked repository targets exist | — |
 | C6 | Positioning | 2 | 2 | README.md Extended Features → distinguishes this installer from upstream Resource Monitor and desktop-wide panel/window behavior | — |
-| D1 | Question-shaped FAQ | 3 | 0 | README.md headings → troubleshooting scenarios exist, but no question-shaped FAQ is present | Add answers only when they address recurring user questions. |
+| D1 | Question-shaped FAQ | 3 | 3 | README.md FAQ → five question-shaped headings with answers checked against the supported-platform notes, installer help, component manifest, and existing no-sudo/component-selection documentation | — |
 | D2 | llms.txt | 2 | N/A | Owner policy: no `llms.txt`; the README and About text carry the definition | — |
 | D3 | Definitional sentence | 2 | 2 | README.md opening and GitHub About description → the same exact definition appears on both surfaces | — |
 | D4 | Disambiguation | 2 | 2 | README.md → identifies Resource Monitor as upstream and describes this repository's patching role | — |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded | External submissions remain user-owned. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | — |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | — |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/linux_taskbar_monitor --json pushedAt → 2026-09-23T11:03:48Z | — |
+| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/linux_taskbar_monitor --json pushedAt → 2026-09-24T14:06:59Z | — |
 | I2 | Release cadence | 1 | 0 | `gh release list` → no releases or release cadence | Create a release only when a stable distributable milestone exists. |
 | I3 | Triage | 1 | 0 | `gh issue list -R mikaeltorni/linux_taskbar_monitor --state open` → no open issues; no response-age evidence is available | Reassess after a public support queue exists. |
 | I4 | Entry point | 1 | 0 | No pinned issue or discussion leading to the quickstart was recorded | Pin one only if the repository adopts public issue/discussion support. |
@@ -85,3 +85,4 @@
 | --- | --- | ---: | --- |
 | 1 | 2026-09-23 | 43.2/100 | Fresh private-repository baseline; improved the README title, definition, and navigation, verified its local links and installer help/list surfaces, and measured authenticated GitHub metadata. |
 | 2 | 2026-09-23 | 50.0/100 | Updated the GitHub About description to match the README and added six focused topics; rechecked remote metadata, branch activity, release and issue state, README links, installer help/list commands, and the registry. |
+| 3 | 2026-09-24 | 54.5/100 | Added five verified FAQ answers, linked from the contents map; kept the README aligned with the installer CLI and platform boundary, then confirmed the private remote update. |
