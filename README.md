@@ -1,18 +1,19 @@
 # seo_optimization — Private SEO Scorecards
 
-This local-only repository owns the continuous SEO and documentation scorecards
-for Mikael Torni's public GitHub repositories. The scorecards are deliberately
-kept out of the front-facing project repositories so those repositories remain
-focused on their actual software, prompts, research, or examples.
+This private repository owns the continuous SEO and documentation scorecards
+for Mikael Torni's public repositories and explicitly opted-in private
+repositories. The scorecards are deliberately kept out of the front-facing
+project repositories so those repositories remain focused on their actual
+software, prompts, research, or examples.
 
 ## Current inventory
 
-`repositories.yaml` is the machine-readable source of truth for the public
-repositories that receive continuous review. It was checked against GitHub on
-2026-08-28 and currently contains six active, non-archived public repositories.
-Private, archived, or otherwise unavailable repositories remain in the
-registry with their scorecards and history, but are excluded from the active
-review list.
+`repositories.yaml` is the machine-readable source of truth for continuous
+review. The public inventory was checked against GitHub on 2026-09-24 and
+contains seven active, non-archived public repositories. One private repository,
+`linux_taskbar_monitor`, is also active by explicit owner request. Other
+private, archived, or unavailable repositories retain their scorecards and
+history without joining continuous review.
 
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
@@ -31,6 +32,37 @@ to correlate a renamed repository without losing its scorecard history.
 5. Improve one repository at a time in a task worktree, verify the result, and
    commit each scorecard update separately.
 6. Run the consistency checker before committing, and fix everything it reports.
+
+## What a score can establish
+
+The score measures the rubric's documented repository evidence. It is an
+internal improvement checklist, not a search ranking, an indexing report, or a
+prediction that an AI answer will cite the project. A full score still needs
+separate visibility checks. Google says even technically eligible pages are not
+guaranteed to be indexed or served, and its AI search features require an
+indexed page eligible for a snippet. OpenAI identifies `OAI-SearchBot` as the
+crawler used for ChatGPT search results. GitHub controls the hosting and crawler
+settings for repository pages; this workflow does not add a site, `robots.txt`,
+or `llms.txt` to individual repositories.
+
+For each public repository, record the date, exact query, search engine, result
+URL, and observed snippet or citation when checking its canonical GitHub URL.
+Check an anonymous request to the canonical URL, a name query, and a specific
+task query. A missing result is an observation, not proof of a permanent block;
+repeat the check after substantive updates have had time to be discovered.
+Evaluate AI answers with the same exact-query and cited-URL record. Improve
+the README, About description, topics, and truthful links when a result is
+unclear; do not invent activity or keyword-stuff to chase a score.
+
+Private repository content is unavailable to anonymous visitors and public
+search crawlers. `linux_taskbar_monitor` can be made clear to people who have
+access, but its private README cannot appear as a public search result while
+it remains private. Visibility changes belong to the owner.
+
+Sources: [GitHub topic visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics),
+[Google indexing requirements](https://developers.google.com/search/docs/essentials/technical),
+[Google AI search eligibility](https://developers.google.com/search/docs/appearance/ai-features),
+and [OpenAI crawlers](https://developers.openai.com/api/docs/bots).
 
 ## Verifying a round
 
@@ -64,6 +96,6 @@ front-facing repositories. Their histories remain intact there; the removal is
 performed as a new commit after each scorecard is added here. No existing
 commits are rewritten, squashed, or deleted.
 
-This repository is local-only unless the owner explicitly authorizes a remote
-creation or push. Never publish scorecards, metadata, directory submissions, or
-profile changes on the owner's behalf.
+This repository remains private. Pushes, directory submissions, and profile
+changes require the owner's authorization; repository metadata changes are
+tracked separately from commits and verified after application.
