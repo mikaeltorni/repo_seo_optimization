@@ -1,9 +1,9 @@
 # SEO Scorecard — codex
 
 - Canonical URL: <https://github.com/mikaeltorni/codex>
-- Round: 1   Date: 2026-09-23   Score: 42.0/100 (34/81 raw, 0 penalty; baseline measured 2026-09-23)
-- Verdict: inventory baseline recorded; fork-specific optimization is pending
-- Public remote status: Repository is public and active. It is a fork; README install and package links point to OpenAI's upstream project, and the fork's package manifest still identifies that upstream.
+- Round: 2   Date: 2026-09-24   Score: 48.1/100 (39/81 raw, 0 penalty)
+- Verdict: GitHub About and topics now identify the repository as a personal OpenAI Codex CLI fork; README, package metadata, and install links remain upstream-owned.
+- Public remote status: GitHub's default `main` is `506a328d`; About and four focused topics are updated. The local `main` is 21 commits ahead of its remote tracking branch and the active feature branch is one commit ahead, so those histories were left untouched. GitHub reports `pushedAt` 2026-09-24T13:35:29Z.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,8 +16,8 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 2 | gh repo view mikaeltorni/codex --json description → “Lightweight coding agent that runs in your terminal” | Add the product name and audience if this fork's About text is intentionally maintained separately from upstream. |
-| A2 | Topics | 4 | 0 | gh repo view mikaeltorni/codex --json repositoryTopics → null | Add focused topics only if the fork has a distinct audience and maintenance purpose. |
+| A1 | About description | 3 | 3 | `gh repo view mikaeltorni/codex --json description` → “Personal fork of OpenAI Codex CLI, a locally running terminal coding agent for software developers.” | — |
+| A2 | Topics | 4 | 4 | `gh repo view mikaeltorni/codex --json repositoryTopics` → `codex-cli`, `openai-codex`, `coding-agent`, and `terminal`, all matching the README's CLI/product description | — |
 | A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/codex --json homepageUrl → empty | A separate homepage is not needed while the README routes to upstream documentation. |
 | A4 | Name fit | 3 | 3 | GitHub name `codex` and README's Codex CLI definition → exact product name | The fork name mirrors upstream; keep its fork relationship clear. |
 | A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/codex --json usesCustomOpenGraphImage → false | A distinct custom preview is only useful if the fork becomes a separately maintained project. |
@@ -35,7 +35,7 @@
 | C6 | Positioning | 2 | 2 | README.md opening → distinguishes CLI, IDE, desktop app, and Codex Web | — |
 | D1 | Question-shaped FAQ | 3 | 0 | README.md → no FAQ section | Not necessary for this compact README unless repeated support questions emerge. |
 | D2 | llms.txt | 2 | N/A | Owner policy: `llms.txt` is out of scope; the README and About text carry the definition | — |
-| D3 | Definitional sentence | 2 | 0 | README.md and GitHub About → both define the CLI, but their wording does not match | Align both only if the fork has separately maintained metadata. |
+| D3 | Definitional sentence | 2 | 0 | The upstream README defines OpenAI's product; this fork's About description identifies the repository's fork status and owner scope | Keep the repository description scoped to this fork without rewriting upstream product documentation. |
 | D4 | Disambiguation | 2 | 2 | README.md opening → separates CLI, IDE, desktop app, and Codex Web | — |
 | D5 | Machine-readable metadata | 1 | 1 | `codex-cli/package.json` → package name, description, license, and executable are declared; its repository field points to upstream | — |
 | E1 | License | 3 | 3 | Default-branch tree includes `LICENSE`; repository metadata reports Apache-2.0 | — |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No owner-controlled directory placement was recorded | External submissions remain user-owned. |
 | H3 | Canonical write-up | 2 | 0 | README links to official OpenAI documentation, not an owner-controlled write-up for this fork | — |
 | H4 | Profile surfaces | 2 | 0 | No mikaeltorni profile README or pinned-project evidence was recorded | — |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/codex --json pushedAt → 2026-09-22T23:22:37Z | — |
+| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/codex --json pushedAt` → 2026-09-24T13:35:29Z | — |
 | I2 | Release cadence | 1 | 0 | `gh release list -R mikaeltorni/codex` → no releases | No fork-specific stable release is recorded. |
 | I3 | Triage | 1 | 0 | `gh issue list -R mikaeltorni/codex --state open` → GitHub reports that issues are disabled | No owner-side public triage queue is available. |
 | I4 | Entry point | 1 | 0 | No owner-pinned issue or discussion was recorded | The README already supplies the upstream quickstart. |
@@ -81,10 +81,11 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Decide whether to maintain this public fork as a distinct project | GitHub metadata and the package manifest identify OpenAI's upstream; fork-specific optimization would create a separate public maintenance surface. | Keep this baseline and apply only changes that are intentionally distinct from `openai/codex`. |
+| Review local Codex history before publishing selected changes | The local default branch is 21 commits ahead of its remote and the active feature branch is one commit ahead; these commits may include unrelated user work. | Review each branch and push only the commits intentionally selected for the public fork. |
 | Review inherited community files and issue forms | Owner policy excludes these files from public repositories; upstream-oriented files are present in this fork. | Inspect `SECURITY.md` and `.github/ISSUE_TEMPLATE/` before any owner-policy cleanup commit. |
 
 ## Round history
 | Round | Date | Score | What changed |
 | --- | --- | ---: | --- |
 | 1 | 2026-09-23 | 42.0/100 | Fresh GitHub inventory baseline for the newly public fork; README, metadata, license, release state, and issue availability were measured without changing the fork. |
+| 2 | 2026-09-24 | 48.1/100 | Updated About and topics to distinguish the personal fork from OpenAI's upstream; preserved the 21 local default-branch commits and one unpublished feature-branch commit. |
