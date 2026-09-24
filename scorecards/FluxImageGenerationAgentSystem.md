@@ -1,9 +1,9 @@
 # SEO Scorecard — FluxImageGenerationAgentSystem
 
 - Canonical URL: <https://github.com/mikaeltorni/FluxImageGenerationAgentSystem>
-- Round: 8   Date: 2026-09-19   Score: 63/100 (51/81 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; the community-file policy and removals are merged locally on master and remain unpushed, while GitHub still shows the prior files.
+- Round: 9   Date: 2026-09-24   Score: 63/100 (51/81 raw, 0 penalty)
+- Verdict: in progress; README positioning is clear, while registry and external discovery surfaces remain open.
+- Public remote status: Local `master` and `origin/master` both point to `25f617ae`; GitHub reports the repository license as MIT and `pushedAt` as 2026-09-19T07:49:33Z.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -38,7 +38,7 @@
 | D3 | Definitional sentence | 2 | 2 | README.md and About → the same exact Name-is-category-for-audience sentence is repeated | — |
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
-| E1 | License | 3 | 3 | LICENSE.md:1-22 → complete standard MIT title, grant, and warranty notice; remote classification remains Other until pushed | — |
+| E1 | License | 3 | 3 | `LICENSE.md:1-22` contains the standard MIT license; `gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json licenseInfo` → `MIT License` | — |
 | E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
 | E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json pushedAt → 2026-08-16T14:12:59Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json pushedAt` → 2026-09-19T07:49:33Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -80,7 +80,6 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/FluxImageGenerationAgentSystem push origin master |
 | Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
@@ -95,3 +94,4 @@
 | 6 | 2026-08-28 | 69/100 | Added a concrete one-iteration image-result lookup to the README; syntax verification passed, while full runtime verification remains dependency- and hardware-gated. |
 | 7 | 2026-08-28 | 65.9/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 8 | 2026-09-19 | 63/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
+| 9 | 2026-09-24 | 63/100 | Fresh audit confirmed local and remote `master` are in sync and GitHub recognizes the MIT license; no target-repository edit was needed. |
