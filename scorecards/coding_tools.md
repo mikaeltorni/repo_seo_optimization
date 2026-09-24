@@ -1,9 +1,9 @@
 # SEO Scorecard — coding_tools
 
 - Canonical URL: <https://github.com/mikaeltorni/coding_tools>
-- Round: 10   Date: 2026-09-24   Score: 66/100 (53.5/81 raw, 0 penalty)
-- Verdict: in progress; README positioning is clear, but the above-fold quickstart does not produce a first useful result.
-- Public remote status: Local `master` and `origin/master` both point to `6627716c`; GitHub reports the repository license as MIT and `pushedAt` as 2026-09-19T08:07:54Z.
+- Round: 11   Date: 2026-09-24   Score: 66/100 (53.5/81 raw, 0 penalty)
+- Verdict: in progress; the above-fold quickstart now installs declared requirements and safely confirms the real CLI options, while a live suggestion still requires starting the local model server and keyboard monitor.
+- Public remote status: Local `master` and `origin/master` both point to `4192544d`; GitHub reports the repository license as MIT and `pushedAt` as 2026-09-24T13:47:37Z.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -25,7 +25,7 @@
 | B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
 | B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
 | B4 | Visual proof | 3 | 3 | README.md:9 and docs/commit-flow.svg → accessible 1280×640 commit-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
-| B5 | Instant start | 2 | 1 | README.md:25-34 → creates a Conda environment and prints CLI help, but does not install project requirements or show the first useful feedback result | Add a short verified local-server run that demonstrates one generated commit-message suggestion above the fold. |
+| B5 | Instant start | 2 | 1 | README.md:17-32 → quickstart installs `requirements.txt` and runs the verified `main.py --help`, which reports the actual positional repository paths and generation options without starting keyboard monitoring or contacting a model server | A generated suggestion requires the local server and keyboard monitor; this live path was not run because it registers global hotkeys, including a commit action. |
 | B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
 | C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
 | C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/coding_tools --json pushedAt` → 2026-09-19T08:07:54Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/coding_tools --json pushedAt` → 2026-09-24T13:47:37Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -96,3 +96,4 @@
 | 8 | 2026-08-28 | 69.9/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 9 | 2026-09-19 | 67.3/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
 | 10 | 2026-09-24 | 66/100 | Fresh audit confirmed local and remote `master` are in sync and GitHub recognizes MIT; corrected B5 to partial because the above-fold quickstart stops at CLI help. |
+| 11 | 2026-09-24 | 66/100 | Merged and pushed a verified dependency-install and safe CLI-help quickstart; retained partial B5 because generating a suggestion activates the local server and global keyboard hooks, which were not run. |
