@@ -1,9 +1,9 @@
 # SEO Scorecard — ARC-AGI-3-Agents
 
 - Canonical URL: <https://github.com/mikaeltorni/ARC-AGI-3-Agents>
-- Round: 4   Date: 2026-09-19   Score: 59.3/100 (48/81 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; the community-file policy and removals are merged locally on main and remain unpushed, while GitHub still shows the prior files.
+- Round: 5   Date: 2026-09-24   Score: 61.7/100 (50/81 raw, 0 penalty)
+- Verdict: README positioning and GitHub metadata remain aligned; the repository stays private and current GitHub activity is within the 90-day window.
+- Remote status: GitHub identifies this as private. Local `main` and `origin/main` both point to `e1ba63c0`; GitHub reports `pushedAt` 2026-09-19T08:17:35Z and recognizes MIT.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -52,10 +52,10 @@
 | G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
 | G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
 | H1 | Own-network cross-links | 3 | 0 | Owner-network README scan → no reciprocal descriptive link pair was found | Add only relevant reciprocal project links as the owner network grows. |
-| H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
-| H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 0 | gh repo view mikaeltorni/ARC-AGI-3-Agents --json pushedAt → 2025-08-06T21:09:16Z; outside the 90-day activity window | Push current default-branch work; stale public activity cannot be corrected locally. |
+| H2 | Directories and lists | 3 | 0 | No public directory placement is recorded for this private repository | Keep the repository private; no public listing is appropriate. |
+| H3 | Canonical write-up | 2 | 0 | No separate public write-up or pinned discussion is recorded for this private repository | Keep project details within the private repository. |
+| H4 | Profile surfaces | 2 | 0 | No public profile link is recorded for this private repository | Keep the private repository off public profile surfaces. |
+| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/ARC-AGI-3-Agents --json pushedAt → 2026-09-19T08:17:35Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -80,9 +80,7 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/ARC-AGI-3-Agents push origin main |
 | Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
-| Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
 | Round | Date | Score | What changed |
@@ -91,3 +89,4 @@
 | 2 | 2026-08-27 | 57/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 62.5/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 4 | 2026-09-19 | 59.3/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
+| 5 | 2026-09-24 | 61.7/100 | Fresh private-visibility, metadata, and branch-sync checks confirmed the owner-policy cleanup is published; updated activity evidence after the September 19 push and kept public directory/profile actions out of scope for this private repository. |
