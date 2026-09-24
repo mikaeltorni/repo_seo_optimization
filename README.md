@@ -10,11 +10,10 @@ software, prompts, research, or examples.
 
 `repositories.yaml` is the machine-readable source of truth for continuous
 review. The public inventory was checked against GitHub on 2026-09-24 and
-contains seven active, non-archived public repositories. Four private
-repositories—`linux_taskbar_monitor`, `scripts`, `pxpipe`, and
-`ARC-AGI-3-Agents`—are also active by explicit owner request. Private repository
-content remains private; if a repository later becomes inactive, its scorecard
-and history stay here outside continuous review.
+contains seven active, non-archived public repositories. Two private
+repositories—`linux_taskbar_monitor` and `scripts`—are also active by explicit
+owner request. `pxpipe` and `ARC-AGI-3-Agents` retain their scorecards and history
+outside continuous review. Private repository content remains private.
 
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used

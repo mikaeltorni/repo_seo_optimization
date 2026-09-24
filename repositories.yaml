@@ -16,8 +16,6 @@ active_public_repositories:
 
 active_private_repositories:
   - scripts
-  - pxpipe
-  - ARC-AGI-3-Agents
   - linux_taskbar_monitor
 
 repositories:
@@ -114,7 +112,8 @@ repositories:
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/pxpipe
     scorecard: scorecards/pxpipe.md
-    continuous_seo_review: true
+    continuous_seo_review: false
+    inactive_reason: removed from continuous private review by owner request; scorecard retained for history
     rename_history: []
 
   - id: R_kgDOUma1Iw
@@ -138,7 +137,8 @@ repositories:
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/ARC-AGI-3-Agents
     scorecard: scorecards/ARC-AGI-3-Agents.md
-    continuous_seo_review: true
+    continuous_seo_review: false
+    inactive_reason: removed from continuous private review by owner request; scorecard retained for history
     rename_history: []
 
   - id: R_kgDOStN3Ow
