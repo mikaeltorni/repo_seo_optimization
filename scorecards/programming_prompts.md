@@ -1,9 +1,9 @@
 # SEO Scorecard — programming_prompts
 
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
-- Round: 9   Date: 2026-09-19   Score: 69.8/100 (56.5/81 raw, 0 penalty; current documentation correction local until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics and the earlier community-file removals are pushed; this round's README and SEO-workflow ownership correction is merged locally on master and remains unpushed.
+- Round: 10   Date: 2026-09-24   Score: 73.5/100 (59.5/81 raw, 0 penalty)
+- Verdict: in progress; directory visibility is verified, while homepage, registry, and profile surfaces remain open.
+- Public remote status: GitHub reports `master` pushed at 2026-09-24T12:53:08Z. The local default branch is two eval-only commits ahead of `origin/master`; this SEO round makes no target-repository changes.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -20,7 +20,7 @@
 | A2 | Topics | 4 | 4 | gh repo view mikaeltorni/programming_prompts --json repositoryTopics → 14 descriptive topics, including ai-coding-agents, claude-code-plugins, codex-skills, and coding-agent-prompts | — |
 | A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/programming_prompts --json homepageUrl → empty | User-owned: set a truthful project homepage or published docs URL. |
 | A4 | Name fit | 3 | 2 | README.md:1 and repository name → descriptor-bearing H1 aligns the project name with its primary purpose | Repository name is serviceable but generic; keep the descriptor-bearing README/About positioning. |
-| A5 | Social preview | 3 | 1.5 | docs/social-card.png generated at 1280x640 (`python3 -c 'from PIL import Image; print(Image.open("docs/social-card.png").size)'` → (1280, 640)), naming the project and what it does, and served as the docs-site og:image/twitter:image (HTTP 200); `gh repo view --json usesCustomOpenGraphImage` → false | Half: the asset exists and is wired into the site. User-owned: upload it as the repository social preview in GitHub settings. |
+| A5 | Social preview | 3 | 1.5 | `file docs/social-card.png` → PNG, 1280 × 640; visual inspection shows the project name and a concise purpose statement; `gh repo view mikaeltorni/programming_prompts --json usesCustomOpenGraphImage` → false | Half: a suitable image asset exists, but GitHub has no custom social preview set. Upload it through Settings → General → Social preview. |
 | B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
 | B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
 | B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
@@ -52,10 +52,10 @@
 | G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
 | G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
 | H1 | Own-network cross-links | 3 | 3 | README.md:38-45 → descriptive links to prompt_engineering_for_software_development, prompt_challenge_generator, and coding_tools; each has a reciprocal link back in its README | — |
-| H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
+| H2 | Directories and lists | 3 | 3 | Fetched listings: [ClaudeAtlas setup-repository-guidelines](https://www.claudeatlas.com/skills/mikaeltorni/setup-repository-guidelines/) and [Awesome Claude Skills source catalog](https://chat2anyllm.github.io/awesome-claude-skills/) both list `mikaeltorni/programming_prompts` | — |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/programming_prompts --json pushedAt → 2026-09-19T08:06:24Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/programming_prompts --json pushedAt` → 2026-09-24T12:53:08Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -80,10 +80,9 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push this round's verified local default-branch commit | This workflow does not push to remotes. | git -C /home/mk/projects/programming_prompts push origin master |
 | Set a truthful non-site About homepage, if one is selected | Repository metadata is a user-owned surface; GitHub Pages is out of scope by owner policy. | gh repo edit mikaeltorni/programming_prompts --homepage <stable-start-url> |
 | Upload docs/social-card.png as the repository social preview | The social preview image can only be set through GitHub settings. | Settings -> General -> Social preview -> Upload docs/social-card.png (already 1280x640) |
-| Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
+| Publish a canonical write-up or pin the project on the owner profile, if desired | These public profile and publication changes require owner action. | Add a descriptive link to the project in the profile README, or publish a write-up linking to this repository. |
 
 ## Round history
 | Round | Date | Score | What changed |
@@ -97,3 +96,4 @@
 | 7 | 2026-08-28 | 72.2/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 8 | 2026-09-19 | 69.8/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
 | 9 | 2026-09-19 | 69.8/100 | Fresh re-audit after routing SEO scorecards through the private `seo_optimization` repository; the score is unchanged and this round's documentation correction remains pending push. |
+| 10 | 2026-09-24 | 73.5/100 | Fresh audit corrected the directory-listing evidence from two live catalogs and refreshed the social-preview and activity evidence; no target-repository files changed. |
