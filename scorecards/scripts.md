@@ -1,9 +1,9 @@
 # SEO Scorecard — scripts
 
 - Canonical URL: <https://github.com/mikaeltorni/scripts>
-- Round: 3   Date: 2026-08-28   Score: 64.8/100 (57/88 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; README, community files, and this scorecard are merged locally on master and remain unpushed.
+- Round: 4   Date: 2026-09-24   Score: 64.8/100 (57/88 raw, 0 penalty)
+- Verdict: README and GitHub positioning remain aligned; existing project-specific contribution metadata is present and the private remote is synchronized.
+- Remote status: GitHub identifies this as a private, non-archived repository. Local `master` and `origin/master` both point to `85034d75`; GitHub reports `pushedAt` 2026-08-28T05:31:53Z and its community profile API reports 100% health.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -39,9 +39,9 @@
 | D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
 | D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
 | E1 | License | 3 | 3 | LICENSE.md and gh community profile → MIT License recognized remotely | — |
-| E2 | Community files | 2 | 2 | git ls-files CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md → all three project-specific files; public community API remains 42% until push | — |
-| E3 | Templates | 2 | 2 | git ls-files .github → project-specific pull-request template and bug-report issue form | — |
-| E4 | Community Standards | 3 | 3 | local community files are complete; gh community/profile currently reports 42% because local commits are not public yet | — |
+| E2 | Community files | 2 | 2 | `git ls-files` → project-specific `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SECURITY.md`; the synchronized private remote exposes the contribution and conduct files through GitHub's community profile | — |
+| E3 | Templates | 2 | 2 | `git ls-files .github` → project-specific pull-request template and bug-report issue form; GitHub's community profile reports the pull-request template | — |
+| E4 | Community Standards | 3 | 3 | `gh api repos/mikaeltorni/scripts/community/profile --jq .health_percentage` → 100 | — |
 | F1 | Published site | 2 | N/A | owner policy: no static docs site — the repository is read on GitHub itself and GitHub Pages stays disabled | — |
 | F2 | Titles and descriptions | 2 | N/A | owner policy: no site pages, so no titles or meta descriptions | — |
 | F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/scripts --json pushedAt → 2026-08-16T14:12:57Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/scripts --json pushedAt → 2026-08-28T05:31:53Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -77,7 +77,6 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/scripts push origin master |
 | Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
@@ -87,3 +86,4 @@
 | 1 | 2026-08-27 | 22/100 | Baseline audit recorded before this round's documentation and metadata changes. |
 | 2 | 2026-08-27 | 59/100 | README navigation, community trust files, CI checks, machine-readable discovery metadata, and local license/documentation corrections were merged; remaining public-surface work is user-owned. |
 | 3 | 2026-08-28 | 64.8/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
+| 4 | 2026-09-24 | 64.8/100 | Fresh README, GitHub metadata, branch-sync, and private community-profile checks confirmed the existing content and published project files remain accurate; no justified README change was identified. |
