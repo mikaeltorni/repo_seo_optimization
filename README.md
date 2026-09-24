@@ -10,10 +10,11 @@ software, prompts, research, or examples.
 
 `repositories.yaml` is the machine-readable source of truth for continuous
 review. The public inventory was checked against GitHub on 2026-09-24 and
-contains seven active, non-archived public repositories. One private repository,
-`linux_taskbar_monitor`, is also active by explicit owner request. Other
-private, archived, or unavailable repositories retain their scorecards and
-history without joining continuous review.
+contains seven active, non-archived public repositories. Four private
+repositories—`linux_taskbar_monitor`, `scripts`, `pxpipe`, and
+`ARC-AGI-3-Agents`—are also active by explicit owner request. Private repository
+content remains private; if a repository later becomes inactive, its scorecard
+and history stay here outside continuous review.
 
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
@@ -55,9 +56,9 @@ the README, About description, topics, and truthful links when a result is
 unclear; do not invent activity or keyword-stuff to chase a score.
 
 Private repository content is unavailable to anonymous visitors and public
-search crawlers. `linux_taskbar_monitor` can be made clear to people who have
-access, but its private README cannot appear as a public search result while
-it remains private. Visibility changes belong to the owner.
+search crawlers. The four active private repositories can be made clear to
+people who have access, but their private READMEs cannot appear as public search
+results while they remain private. Visibility changes belong to the owner.
 
 Sources: [GitHub topic visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics),
 [Google indexing requirements](https://developers.google.com/search/docs/essentials/technical),
