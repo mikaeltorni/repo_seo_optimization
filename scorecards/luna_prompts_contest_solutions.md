@@ -1,9 +1,9 @@
 # SEO Scorecard — luna_prompts_contest_solutions
 
 - Canonical URL: <https://github.com/mikaeltorni/luna_prompts_contest_solutions>
-- Round: 7   Date: 2026-09-19   Score: 67.9/100 (55/81 raw, 0 penalty; local candidate until push)
-- Verdict: local optimization complete for this round; public publication remains user-owned
-- Public remote status: About description/topics are current; the community-file policy and removals are merged locally on master and remain unpushed, while GitHub still shows the prior files.
+- Round: 8   Date: 2026-09-24   Score: 67.9/100 (55/81 raw, 0 penalty)
+- Verdict: README and GitHub positioning remain aligned; the default branch and owner-policy cleanup are published, while remaining scored gaps need external surfaces or artifacts.
+- Public remote status: Local `master` and `origin/master` both point to `e958384c`; GitHub recognizes MIT and reports `pushedAt` 2026-09-19T08:17:35Z. No community or contribution files are tracked under owner policy.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
 | H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
 | H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json pushedAt → 2026-08-16T14:12:51Z; within the 90-day activity window | — |
+| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json pushedAt → 2026-09-19T08:17:35Z; within the 90-day activity window | — |
 | I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
 | I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
 | I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
@@ -80,7 +80,6 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Push the verified local default-branch commits | This workflow does not push to remotes. | git -C /home/mk/projects/luna_prompts_contest_solutions push origin master |
 | Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
@@ -94,3 +93,4 @@
 | 5 | 2026-08-28 | 73/100 | Added a static docs landing page with canonical metadata, Open Graph/Twitter tags, crawl files, machine-readable llms.txt, and SoftwareSourceCode + FAQPage JSON-LD; GitHub Pages publication remains user-owned. |
 | 6 | 2026-08-28 | 70.5/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 7 | 2026-09-19 | 67.9/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
+| 8 | 2026-09-24 | 67.9/100 | Fresh metadata, README, and branch-sync checks confirmed MIT classification and the published community-file cleanup; no justified README change was identified. |
