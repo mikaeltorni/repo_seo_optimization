@@ -23,7 +23,7 @@
 | A5 | Social preview | 3 | 0 | gh repo view --json usesCustomOpenGraphImage → false | Upload and select a project-specific 1280×640 preview if desired. |
 | B1 | H1 | 3 | 3 | README.md:1 → one H1 names Linux Taskbar Monitor and GNOME system status for Ubuntu | — |
 | B2 | Value proposition | 3 | 3 | README.md:3-6 → the first prose sentence defines the standalone Ubuntu 24.04 / GNOME Shell 46 panel monitor and its metrics | — |
-| B3 | Badges | 2 | 0 | README.md opening → no informational badges are present | Add only maintained, useful status badges; CI badges are prohibited. |
+| B3 | Badges | 2 | 0 | Published master at b30c450 has no informational badges. Local master now has Last commit, Commit activity, and Issues badges at 1ea6f70; all six image and destination URLs returned HTTP 200. | Publish the local master branch before awarding B3. |
 | B4 | Visual proof | 3 | 3 | README.md:8 → the 805×50 GNOME panel capture resolves with HTTP 200, shows compact Resource Monitor values, and has descriptive alt text | — |
 | B5 | Instant start | 2 | 1 | README.md:80 shows bash install.sh, but no three-line first-use result is beside it above the fold | Add a short, verified first-result example if it can remain safe and accurate. |
 | B6 | Navigation | 2 | 2 | README.md is 409 lines; all 15 internal fragment links resolve to headings | — |
@@ -121,6 +121,7 @@ Captured output:
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
+| Publish the activity badge row | The three verified badges are merged locally, but GitHub still serves master at b30c450. | `git -C /home/mk/projects/linux_taskbar_monitor push origin master` |
 | Upload and select a custom social preview | This GitHub settings change needs a real project-specific image. | Create/select a 1280×640 project preview in repository settings. |
 | Consider release/package publication | Cargo.toml currently disables publication, and no stable release artifact exists. | Owner decision required; no release or package has been created. |
 | Consider external directory or canonical write-up | No relevant listing or owner-controlled write-up was found, and submissions/publications need owner approval. | Draft for approval only after choosing a relevant venue. |
