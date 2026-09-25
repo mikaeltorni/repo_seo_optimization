@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-09-24
+inventory_checked_on: 2026-09-25
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -13,10 +13,10 @@ active_public_repositories:
   - luna_prompts_contest_solutions
   - prompt_challenge_generator
   - codex
+  - linux_taskbar_monitor
 
 active_private_repositories:
   - scripts
-  - linux_taskbar_monitor
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -144,7 +144,7 @@ repositories:
   - id: R_kgDOStN3Ow
     name: linux_taskbar_monitor
     full_name: mikaeltorni/linux_taskbar_monitor
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
