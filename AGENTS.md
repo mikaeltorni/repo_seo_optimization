@@ -97,6 +97,46 @@ are excluded from continuous SEO review by owner request.
   rerunning the metadata, link, structure, health, registry, and activity checks.
 - Record zero penalties explicitly. Use N/A only with a concrete reason.
 
+## Recent commit graph evidence is mandatory
+
+Every scorecard round must inspect and record the published default-branch
+commit graph. GitHub's `pushedAt` value alone is not enough to establish recent
+activity: it does not show which commits are on the default branch, their
+subjects, or their merge structure.
+
+For each repository:
+
+1. Read the current default branch from `gh repo view` and resolve its published
+   head with `gh api repos/{owner}/{repo}/commits/{default-branch} --jq .sha`.
+2. In a local clone, fetch that branch into its remote-tracking ref with
+   `git fetch origin "refs/heads/$DEFAULT_BRANCH:refs/remotes/origin/$DEFAULT_BRANCH"`
+   and compare `git rev-parse "origin/$DEFAULT_BRANCH"` with the GitHub API
+   SHA. If no local clone exists, create a read-only clone in the shared
+   `.worktrees/` project group first. Keep the GitHub head and any local-only
+   commits distinct.
+3. Capture the graph from the remote-tracking branch, not an ahead or stale
+   local branch:
+
+   ```bash
+   git log --graph --oneline --date=short --no-decorate \
+     --pretty=format:'%h %ad %s' -n 12 "origin/$DEFAULT_BRANCH" \
+     | sed 's/[[:space:]]*$//'
+   ```
+
+4. Put the captured command and output in a
+   `### Recent default-branch commit graph (I1 evidence)` subsection directly
+   below the Criteria table, keeping it inside `## Criteria` so scorecards keep
+   their required top-level sections. The I1 Evidence cell must point to this
+   graph and name the published HEAD's short SHA, date, and subject; include
+   `pushedAt` as a separate supporting measurement.
+5. Recheck the GitHub API SHA before committing the scorecard. If the default
+   branch moved during the audit, refresh the graph and affected evidence first.
+
+The checker validates registry paths, score arithmetic, and history, but does
+not verify that the commit graph is present or current. Before committing, read
+the graph subsection and independently confirm its head matches GitHub; do not
+treat a passing checker as activity evidence.
+
 ## Continuous integration is out of scope
 
 Never add continuous integration to an audited repository. Do not create

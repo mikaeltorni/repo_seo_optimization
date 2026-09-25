@@ -1,84 +1,130 @@
 # SEO Scorecard — linux_taskbar_monitor
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
-- Round: 3   Date: 2026-09-24   Score: 54.5/100 (48/88 raw, 0 penalty)
-- Verdict: the README now answers five verified installation and component-selection questions; the repository remains private.
-- Remote status: GitHub identifies this as a private, non-archived repository. Its About description exactly matches the README definition and 11 relevant topics are set; local and remote `master` both point to `3d74cca` and GitHub reports `pushedAt` 2026-09-24T14:06:59Z.
+- Round: 4   Date: 2026-09-25   Score: 54.9/100 (44.5/81 raw, 0 penalty)
+- Verdict: in progress
+- Remote status: GitHub identifies the repository as public, non-archived, on default branch master. The published head is b30c450f069e, dated 2026-09-25; GitHub reports pushedAt 2026-09-25T15:19:39Z. The current public README has descriptive alt text for its panel image and no link to the private helper repository.
 
 ## Keyword model
 | Role | Terms | Why |
 | --- | --- | --- |
-| Primary | Ubuntu GNOME taskbar system monitor | Describes the tested operating system, desktop, and core use in the README. |
-| Secondary | Linux taskbar monitor; GNOME Shell Resource Monitor; Ubuntu system status panel; GPU and VRAM monitor; disk activity panel | Adjacent queries supported by the installer and its documented panel indicators. |
-| Long-tail | show CPU and RAM usage in the Ubuntu GNOME panel; GNOME taskbar monitor with GPU VRAM and disk activity; install Resource Monitor taskbar indicators on Ubuntu 24.04 | Specific use cases supported by the README and installer. |
-| Confusable with | GNOME system monitor app; Dash-to-Panel; upstream Resource Monitor extension | README distinguishes this installer from the upstream extension and unrelated panel behavior. |
+| Primary | Ubuntu GNOME taskbar system monitor | Matches the tested platform and the panel-monitoring job performed by the standalone installer. |
+| Secondary | GNOME Shell Resource Monitor installer; Ubuntu system status panel; GNOME Shell GPU and VRAM monitor; taskbar disk activity monitor; GNOME panel system metrics | Search results distinguish established upstream GNOME extensions; describe this repository as the Ubuntu installer and patch set for Resource Monitor. See [Resource Monitor on GNOME Extensions](https://extensions.gnome.org/extension/1634/resource-monitor/) and [GNOME System Monitor on GNOME Extensions](https://extensions.gnome.org/extension/120/system-monitor/). |
+| Long-tail | show CPU and RAM usage in the Ubuntu 24.04 GNOME panel; install Resource Monitor on GNOME Shell 46; add GPU VRAM and disk activity to the Ubuntu GNOME top panel; configure Resource Monitor with per-disk activity on Ubuntu; run the GNOME Resource Monitor installer without sudo on Ubuntu | Each phrase describes a documented platform, installer path, or panel feature. |
+| Confusable with | Upstream Resource Monitor GNOME Shell extension; GNOME System Monitor extension; desktop-wide taskbar and dock utilities | Search results surface these adjacent projects; the README should keep this project clearly identified as a standalone installer and patch set. |
 
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | gh repo view mikaeltorni/linux_taskbar_monitor --json description → exact README definition is present | — |
-| A2 | Topics | 4 | 4 | gh repo view mikaeltorni/linux_taskbar_monitor --json repositoryTopics → 11 focused topics, including gnome-shell, resource-monitor, and ubuntu-desktop | — |
-| A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/linux_taskbar_monitor --json homepageUrl → empty | No published project site is in scope; leave unset unless a truthful project homepage exists. |
-| A4 | Name fit | 3 | 3 | Repository name `linux_taskbar_monitor` and README H1 → both describe the Linux taskbar monitor | — |
-| A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/linux_taskbar_monitor --json usesCustomOpenGraphImage → false | User-owned GitHub setting: upload and select a project-specific preview if desired. |
-| B1 | H1 | 3 | 3 | README.md:1 → “Linux Taskbar Monitor: GNOME System Status for Ubuntu” includes the product and desktop use | — |
-| B2 | Value proposition | 3 | 3 | README.md:3-6 → defines the tested platform, GNOME version, upstream extension, and visible metrics | — |
-| B3 | Badges | 2 | 0 | README.md opening → no status badges | Add badges only when they communicate an existing, maintained status surface. |
-| B4 | Visual proof | 3 | 0 | Tracked image search and README opening → no screenshot or diagram illustrates the panel output | A real Ubuntu/GNOME capture would show the installed result if one is available. |
-| B5 | Instant start | 2 | 2 | README.md Installation → `bash install.sh` is the standalone user-level entry point | — |
-| B6 | Navigation | 2 | 2 | README.md:8-22 → Contents links cover the long guide and its nested CLI, spacing, and popup sections | — |
-| C1 | Required sections | 3 | 3 | README.md headings → installation, component selection, configuration, troubleshooting, FAQ, and license details are present | — |
-| C2 | Heading semantics | 3 | 3 | README.md headings → one H1, ordered H2 sections, and nested H3 reference sections | — |
-| C3 | Keyword coverage | 3 | 3 | README.md H1 and opening paragraph → Linux taskbar monitor, Ubuntu, GNOME Shell, and system monitor are used naturally | — |
-| C4 | Runnable examples | 2 | 2 | README.md command blocks and `bash install.sh --help` / `--list-*` output → documented installer entry points and component names match the CLI | — |
-| C5 | Accessible references | 2 | 2 | README link audit → all 16 Markdown links and 14 Contents anchors resolve; linked repository targets exist | — |
-| C6 | Positioning | 2 | 2 | README.md Extended Features → distinguishes this installer from upstream Resource Monitor and desktop-wide panel/window behavior | — |
-| D1 | Question-shaped FAQ | 3 | 3 | README.md FAQ → five question-shaped headings with answers checked against the supported-platform notes, installer help, component manifest, and existing no-sudo/component-selection documentation | — |
-| D2 | llms.txt | 2 | N/A | Owner policy: no `llms.txt`; the README and About text carry the definition | — |
-| D3 | Definitional sentence | 2 | 2 | README.md opening and GitHub About description → the same exact definition appears on both surfaces | — |
-| D4 | Disambiguation | 2 | 2 | README.md → identifies Resource Monitor as upstream and describes this repository's patching role | — |
-| D5 | Machine-readable metadata | 1 | 1 | Cargo.toml → package description and MIT license are declared; the helper is marked `publish = false` | — |
-| E1 | License | 3 | 3 | LICENSE.md and GitHub repository metadata → MIT License | — |
-| E2 | Community files | 2 | 0 | `git ls-files` → no CONTRIBUTING.md, CODE_OF_CONDUCT.md, or SECURITY.md | Community files are owner-excluded when this repository is public; no files are being added. |
-| E3 | Templates | 2 | 0 | `git ls-files .github` → no issue or pull-request templates | Templates are owner-excluded when this repository is public; no files are being added. |
-| E4 | Community Standards | 3 | 0 | No community/contribution files or public community profile evidence were recorded | Public community-file criteria are excluded by owner policy. |
-| F1 | Published site | 2 | N/A | Owner policy: static docs sites and GitHub Pages are out of scope | — |
-| F2 | Titles and descriptions | 2 | N/A | Owner policy: no site pages are in scope | — |
-| F3 | Share cards | 2 | N/A | Owner policy: no site pages are in scope | — |
-| F4 | Crawlability | 2 | N/A | Owner policy: do not add `robots.txt` or `sitemap.xml` | — |
-| F5 | Structured data | 2 | N/A | Owner policy: no site pages are in scope | — |
-| G1 | Published artifact | 3 | 0 | `gh release list -R mikaeltorni/linux_taskbar_monitor` → no GitHub releases | Publish only when a stable distributable milestone exists. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | Cargo.toml → `publish = false`; no other package registry metadata was found | Keep the installer standalone unless an ecosystem package is intentionally maintained. |
-| G3 | Releases | 2 | 0 | `gh release list -R mikaeltorni/linux_taskbar_monitor` → no releases | Create a release when a stable milestone is ready. |
-| G4 | Install parity | 2 | 0 | README documents `bash install.sh`; no separate package-registry install command exists | — |
-| H1 | Own-network cross-links | 3 | 0 | README links to the shared installer framework and upstream extension; no reciprocal link to another mikaeltorni project was found | Add reciprocal project links only when they are useful to both projects. |
-| H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded | External submissions remain user-owned. |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | — |
-| H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | — |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/linux_taskbar_monitor --json pushedAt → 2026-09-24T14:06:59Z | — |
-| I2 | Release cadence | 1 | 0 | `gh release list` → no releases or release cadence | Create a release only when a stable distributable milestone exists. |
-| I3 | Triage | 1 | 0 | `gh issue list -R mikaeltorni/linux_taskbar_monitor --state open` → no open issues; no response-age evidence is available | Reassess after a public support queue exists. |
-| I4 | Entry point | 1 | 0 | No pinned issue or discussion leading to the quickstart was recorded | Pin one only if the repository adopts public issue/discussion support. |
+| A1 | About description | 3 | 3 | gh repo view --json description → “Linux Taskbar Monitor is a standalone Ubuntu 24.04 taskbar system monitor for GNOME Shell 46.”; matches the README definition | — |
+| A2 | Topics | 4 | 4 | gh repo view --json repositoryTopics → 11 relevant topics covering GNOME Shell, Linux, Ubuntu, GPU monitoring, Resource Monitor, and taskbar monitoring | — |
+| A3 | Homepage URL | 2 | 0 | gh repo view --json homepageUrl → empty; no published site, package registry page, or release exists | Choose a truthful start page only if one becomes available; do not create a static site. |
+| A4 | Name fit | 3 | 3 | Repository name linux_taskbar_monitor and README H1 identify the Linux taskbar monitor; rm-monitor is the documented helper binary | — |
+| A5 | Social preview | 3 | 0 | gh repo view --json usesCustomOpenGraphImage → false | Upload and select a project-specific 1280×640 preview if desired. |
+| B1 | H1 | 3 | 3 | README.md:1 → one H1 names Linux Taskbar Monitor and GNOME system status for Ubuntu | — |
+| B2 | Value proposition | 3 | 3 | README.md:3-6 → the first prose sentence defines the standalone Ubuntu 24.04 / GNOME Shell 46 panel monitor and its metrics | — |
+| B3 | Badges | 2 | 0 | README.md opening → no informational badges are present | Add only maintained, useful status badges; CI badges are prohibited. |
+| B4 | Visual proof | 3 | 3 | README.md:8 → the 805×50 GNOME panel capture resolves with HTTP 200, shows compact Resource Monitor values, and has descriptive alt text | — |
+| B5 | Instant start | 2 | 1 | README.md:80 shows bash install.sh, but no three-line first-use result is beside it above the fold | Add a short, verified first-result example if it can remain safe and accurate. |
+| B6 | Navigation | 2 | 2 | README.md is 409 lines; all 15 internal fragment links resolve to headings | — |
+| C1 | Required sections | 3 | 1.5 | README has features, installation, usage, configuration, troubleshooting, FAQ, and license information; it has no substantive Contributing section or License heading | Add only truthful project-status sections if useful; owner policy excludes contribution files. |
+| C2 | Heading semantics | 3 | 1.5 | README has one H1 and ordered H2/H3 levels, but generic headings include Installation, Configuration, FAQ, and Disclaimer | Make headings more specific where they improve navigation. |
+| C3 | Keyword coverage | 3 | 1.5 | The primary term is represented in README.md:1-6, but fewer than two H2 headings contain the primary keyword; several adjacent terms appear naturally | Add keyword-bearing H2 wording only where it reads naturally. |
+| C4 | Runnable examples | 2 | 1 | README fenced blocks are language-tagged and safe list/detect commands match current installer output; examples such as --select a,b and --configure-component ID use placeholders, and install commands were not run because they change desktop state | Replace invalid placeholders with real component IDs; verify mutating install commands in a safe test environment before claiming them. |
+| C5 | Accessible references | 2 | 2 | All 15 internal fragments resolve; the Resource Monitor link, repository clone URL, and panel image return HTTP 200; the image alt text describes the panel | — |
+| C6 | Positioning | 2 | 2 | README.md:65 and 382-387 identify the upstream Resource Monitor extension and distinguish this installer from desktop-wide panel behavior | — |
+| D1 | Question-shaped FAQ | 3 | 3 | README.md:351-380 has five question headings with answers checked against platform notes, installer help, component manifest, and CLI output | — |
+| D2 | llms.txt | 2 | N/A | Owner policy excludes llms.txt; the README and About text carry the definition | — |
+| D3 | Definitional sentence | 2 | 2 | GitHub About description and README.md:3 use the same sentence describing the project and tested platform | — |
+| D4 | Disambiguation | 2 | 2 | README.md:3-6 and 65 explain that this project patches the upstream Resource Monitor extension rather than being the upstream extension itself | — |
+| D5 | Machine-readable metadata | 1 | 0 | Cargo.toml describes unpublished helper binaries for the installer, not the About definition or keyword model; no CITATION.cff exists | Decide whether citation metadata is appropriate for this standalone installer. |
+| E1 | License | 3 | 3 | LICENSE.md and gh repo view --json licenseInfo → MIT License / SPDX MIT; README names the MIT license | — |
+| E2 | Community files | 2 | N/A | Owner policy excludes community and contribution files for every public repository; gh api community/profile reports those files absent | — |
+| E3 | Templates | 2 | N/A | Owner policy excludes issue and pull-request templates for every public repository; gh api community/profile reports them absent | — |
+| E4 | Community Standards | 3 | N/A | Owner policy excludes E2-E4 for public repositories; GitHub community/profile currently reports health_percentage 42 | — |
+| F1 | Published site | 2 | N/A | Owner policy excludes static docs sites and GitHub Pages | — |
+| F2 | Titles and descriptions | 2 | N/A | Owner policy excludes static docs sites | — |
+| F3 | Share cards | 2 | N/A | Owner policy excludes static docs sites | — |
+| F4 | Crawlability | 2 | N/A | Owner policy excludes robots.txt and sitemap.xml | — |
+| F5 | Structured data | 2 | N/A | Owner policy excludes static docs sites | — |
+| G1 | Published artifact | 3 | 0 | gh release list is empty; Cargo.toml sets publish = false | Publish only if a stable, supportable artifact is intentionally chosen. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No registry artifact exists; Cargo.toml package description is for internal helper binaries and has no keywords | Reassess if the project adopts a package registry. |
+| G3 | Releases | 2 | 0 | gh release list and git tag --sort=-creatordate returned no releases or tags | Create a release only when a stable distributable milestone is ready. |
+| G4 | Install parity | 2 | 0 | README install path is bash install.sh; there is no published artifact whose installation can be compared | — |
+| H1 | Own-network cross-links | 3 | 0 | gh search code linux_taskbar_monitor --owner mikaeltorni returned no matches; README links to upstream Resource Monitor and a private framework, not a reciprocal public owner project | Add reciprocal links only where they help both public projects. |
+| H2 | Directories and lists | 3 | 0 | Searches for GNOME Shell and Ubuntu monitor directories surfaced upstream extension listings, not this installer | Choose relevant directories before drafting submissions; do not submit without owner approval. |
+| H3 | Canonical write-up | 2 | 0 | Exact-name web searches for linux_taskbar_monitor and Linux Taskbar Monitor surfaced unrelated taskbar-monitor projects; no owner-controlled write-up or pinned discussion surfaced | Create a write-up only if the owner wants an external publication. |
+| H4 | Profile surfaces | 2 | 0 | GitHub pinnedItems lists FluxImageGenerationAgentSystem, luna_prompts_contest_solutions, prompt_engineering_for_software_development, and programming_prompts; linux_taskbar_monitor is absent | Pin this repository and name it in the profile README only if the owner considers it a flagship. |
+| I1 | Activity | 2 | 2 | See the measured default-branch graph below: published master HEAD b30c450 is dated 2026-09-25; gh repo view reports pushedAt 2026-09-25T15:19:39Z | — |
+| I2 | Release cadence | 1 | 0 | gh release list returned no releases; README does not claim stable and complete | Add a release only when a stable distributable milestone is ready. |
+| I3 | Triage | 1 | 1 | GitHub API returned no open issues and no open pull requests | — |
+| I4 | Entry point | 1 | 0 | No pinned issue or discussion leading to the quickstart was recorded | Pin a quickstart issue only if the repository adopts public support triage. |
+
+### Recent default-branch commit graph (I1 evidence)
+
+Confirmed gh api repos/mikaeltorni/linux_taskbar_monitor/commits/master returned b30c450f069e.
+
+Command:
+
+~~~bash
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master | sed 's/[[:space:]]*$//'
+~~~
+
+Captured output:
+
+~~~text
+*   b30c450 2026-09-25 Merge README accessibility and public link corrections
+|\
+| * e4ad85f 2026-09-25 docs(readme): improve panel image and public links
+* |   7db7cdf 2026-09-25 merge: fix VM taskbar installation
+|\ \
+| |/
+|/|
+| * 3ba97f2 2026-09-25 fix(installer): complete standalone defaults and sudo staging
+* |   cda4a25 2026-09-25 Merge branch 'docs/linux_taskbar_monitor_remove-shared-workflow'
+|\ \
+| |/
+|/|
+| * b409634 2026-09-25 docs: remove shared workflow boilerplate
+|/
+* 2e9eb36 2026-09-25 Update README.md
+*   3d74cca 2026-09-24 merge linux taskbar monitor FAQ
+|\
+| * d38b688 2026-09-24 docs: add installer FAQ
+|/
+*   389290f 2026-09-23 Merge branch 'docs/linux_taskbar_monitor_seo-linux-taskbar-monitor-2026-09-23'
+|\
+| * 6495db3 2026-09-23 docs(readme): clarify taskbar monitor search terms
+|/
+*   3fe0a89 2026-09-23 Merge branch 'chore/linux_taskbar_monitor_release-readiness-audit'
+|\
+~~~
 
 ## Not applicable
 | ID | Reason |
 | --- | --- |
 | D2 | llms.txt out of scope by owner policy |
-| F1 | static docs site out of scope by owner policy |
-| F2 | static docs site out of scope by owner policy |
-| F3 | static docs site out of scope by owner policy |
-| F4 | static docs site out of scope by owner policy |
-| F5 | static docs site out of scope by owner policy |
+| E2 | Community and contribution files are out of scope for every public repository |
+| E3 | Issue and pull-request templates are out of scope for every public repository |
+| E4 | Community Standards checklist is N/A with the public community-file exclusion |
+| F1 | Static docs site out of scope by owner policy |
+| F2 | Static docs site out of scope by owner policy |
+| F3 | Static docs site out of scope by owner policy |
+| F4 | Static docs site out of scope by owner policy |
+| F5 | Static docs site out of scope by owner policy |
 
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local Markdown targets and heading anchors resolve; no README images are referenced, and the docs-site portion is N/A by owner policy. |
+| — | No penalties | 0 | All 15 internal fragments resolve; the three external README URLs and the panel image return HTTP 200. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Upload and select a custom social preview | This is a separate GitHub settings change and needs a real project image. | Create/select a project-specific preview in repository settings. |
+| Upload and select a custom social preview | This GitHub settings change needs a real project-specific image. | Create/select a 1280×640 project preview in repository settings. |
+| Consider release/package publication | Cargo.toml currently disables publication, and no stable release artifact exists. | Owner decision required; no release or package has been created. |
+| Consider external directory or canonical write-up | No relevant listing or owner-controlled write-up was found, and submissions/publications need owner approval. | Draft for approval only after choosing a relevant venue. |
+| Consider profile pin and quickstart pointer | Pinning and profile updates are owner-controlled surfaces; no pinned quickstart issue or discussion exists. | Owner decision required; nothing was changed on the profile. |
 
 ## Round history
 | Round | Date | Score | What changed |
@@ -86,3 +132,4 @@
 | 1 | 2026-09-23 | 43.2/100 | Fresh private-repository baseline; improved the README title, definition, and navigation, verified its local links and installer help/list surfaces, and measured authenticated GitHub metadata. |
 | 2 | 2026-09-23 | 50.0/100 | Updated the GitHub About description to match the README and added six focused topics; rechecked remote metadata, branch activity, release and issue state, README links, installer help/list commands, and the registry. |
 | 3 | 2026-09-24 | 54.5/100 | Added five verified FAQ answers, linked from the contents map; kept the README aligned with the installer CLI and platform boundary, then confirmed the private remote update. |
+| 4 | 2026-09-25 | 54.9/100 | Reconciled the same GitHub repository ID as public, recorded the latest published commit graph, refreshed all criteria, and verified the panel alt text and README links; no penalties remain. |
