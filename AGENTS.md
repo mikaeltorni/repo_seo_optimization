@@ -137,6 +137,23 @@ not verify that the commit graph is present or current. Before committing, read
 the graph subsection and independently confirm its head matches GitHub; do not
 treat a passing checker as activity evidence.
 
+## README activity badges are separate from commit graph evidence
+
+During every audit, inspect the published README's opening for its informational
+badge row and score criterion B3 independently from I1's commit graph. Several
+owner repositories use a compact row for Last commit, Commit activity, and
+Issues; compare the audited repository with suitable sibling READMEs and add
+only badges that are useful for that project. Fetch each badge image and its
+destination link, confirm both resolve, and keep the count within the rubric's
+2–6 badges. Never add a CI or build-status badge.
+
+Measure B3 against the published default-branch README SHA. A badge row in the
+scorecard's commit graph does not count as a README badge, and a README badge
+does not replace the required commit graph. If a verified badge improvement is
+only in the local default branch, keep the published score unchanged and record
+the exact push command under the scorecard's Pending user actions until GitHub
+serves that commit.
+
 ## Continuous integration is out of scope
 
 Never add continuous integration to an audited repository. Do not create
