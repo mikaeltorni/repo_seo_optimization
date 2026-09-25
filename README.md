@@ -1,7 +1,7 @@
 # seo_optimization — Private SEO Scorecards
 
 This private repository owns the continuous SEO and documentation scorecards
-for Mikael Torni's public repositories and explicitly opted-in private
+for Mikael Törni's public repositories and explicitly opted-in private
 repositories. The scorecards are deliberately kept out of the front-facing
 project repositories so those repositories remain focused on their actual
 software, prompts, research, or examples.
