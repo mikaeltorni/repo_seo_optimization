@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-09-25
+inventory_checked_on: 2026-09-27
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -17,6 +17,7 @@ active_public_repositories:
 
 active_private_repositories:
   - scripts
+  - linux_taskbar_window_count
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -52,6 +53,18 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/scripts
     scorecard: scorecards/scripts.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS32qVA
+    name: linux_taskbar_window_count
+    full_name: mikaeltorni/linux_taskbar_window_count
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_taskbar_window_count
+    scorecard: scorecards/linux_taskbar_window_count.md
     continuous_seo_review: true
     rename_history: []
 

@@ -49,7 +49,7 @@ the public inventory by being reviewed.
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-09-25 and must be
+continuous SEO review. It was checked against GitHub on 2026-09-27 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -68,11 +68,12 @@ changes.
 
 This table mirrors `active_private_repositories` in `repositories.yaml`.
 Private repositories receive continuous SEO review only after an explicit
-owner request. It was checked against GitHub on 2026-09-25.
+owner request. It was checked against GitHub on 2026-09-27.
 
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
+| `linux_taskbar_window_count` | `master` | `scorecards/linux_taskbar_window_count.md` |
 
 ## Inactive repositories retained for history
 
