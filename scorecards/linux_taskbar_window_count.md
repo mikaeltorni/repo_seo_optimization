@@ -23,7 +23,7 @@
 | A5 | Social preview | 3 | 0 | `gh repo view --json usesCustomOpenGraphImage` → false; `openGraphImageUrl` is the account avatar | Upload a real project-specific image through repository settings if desired. |
 | B1 | H1 | 3 | 3 | Published `README.md:1` has one H1: “Linux Taskbar Window Count” | — |
 | B2 | Value proposition | 3 | 3 | Published README opening identifies the extension, per-app badge, current workspace, and per-monitor scope | — |
-| B3 | Badges | 2 | 2 | Published README has three useful Ubuntu, GNOME Shell, and MIT badges; each image URL and destination returned HTTP 200. | — |
+| B3 | Badges | 2 | 2 | Published README has three Ubuntu, GNOME Shell, and MIT badges; each image URL and destination returned HTTP 200. | The required Last commit, Commit activity, and Issues row is pending publication from the task worktree. |
 | B4 | Visual proof | 3 | 0 | The published README and repository tree contain no extension screenshot or other visual proof | Add a genuine extension screenshot with descriptive alt text if one is available. |
 | B5 | Instant start | 2 | 2 | The published README leads with `bash install.sh --default`, a no-sudo direct install command | — |
 | B6 | Navigation | 2 | 2 | Published README has a contents list with 14 internal links; each fragment resolves to its heading | — |
@@ -128,6 +128,7 @@ Output:
 ## Pending user actions
 | Action | Evidence | Next step |
 | --- | --- | --- |
+| Publish the required README activity badge row | The task worktree adds Last commit, Commit activity, and Issues; GitHub still serves `master` without them. | `git -C /home/mk/projects/linux_taskbar_window_count push origin master` |
 | Add real visual proof and a custom social preview | No authentic extension screenshot exists in the published repository; GitHub currently uses the account avatar | Capture the extension in use and add it to the README and repository Settings → General → Social preview. |
 | Repair the shared `--export-selection` route before documenting it | The authenticated CLI probe failed at `linux_installation_scripts_functions/installation_config.sh:101` with an unbound array-key error | Fix and test the shared framework and target wrapper in their own worktrees; keep the command out of user-facing README examples until it succeeds. |
 

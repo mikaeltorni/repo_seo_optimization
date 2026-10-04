@@ -23,7 +23,7 @@
 | A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/codex --json usesCustomOpenGraphImage → false | A distinct custom preview is only useful if the fork becomes a separately maintained project. |
 | B1 | H1 | 3 | 0 | README.md → begins with centered HTML paragraphs and has no Markdown H1 | Add a semantic H1 if changing the fork's README. |
 | B2 | Value proposition | 3 | 3 | README.md opening paragraph → defines Codex CLI as a local coding agent from OpenAI | — |
-| B3 | Badges | 2 | 0 | README.md → no repository status badges | Badges are not needed for an upstream-maintained fork. |
+| B3 | Badges | 2 | 0 | Published README at `d17953a` has no repository status badges. | Owner policy requires the Last commit, Commit activity, and Issues row; it is pending publication from the local task branch. |
 | B4 | Visual proof | 3 | 3 | README.md opening image and `.github/codex-cli-splash.png` in the default-branch tree → splash image appears above the quickstart with alt text | — |
 | B5 | Instant start | 2 | 2 | README.md Quickstart → platform install commands, package-manager options, then `codex` | — |
 | B6 | Navigation | 2 | 2 | README.md → concise Quickstart and Docs sections route readers to installation and official documentation | — |
@@ -81,7 +81,7 @@
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Review local Codex history before publishing selected changes | The local default branch is 21 commits ahead of its remote and the active feature branch is one commit ahead; these commits may include unrelated user work. | Review each branch and push only the commits intentionally selected for the public fork. |
+| Publish the required README activity badge row | The task worktree adds Last commit, Commit activity, and Issues; GitHub still serves `main` without them. | `git -C /home/mk/projects/codex push origin main` |
 | Review inherited community files and issue forms | Owner policy excludes these files from public repositories; upstream-oriented files are present in this fork. | Inspect `SECURITY.md` and `.github/ISSUE_TEMPLATE/` before any owner-policy cleanup commit. |
 
 ## Round history
