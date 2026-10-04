@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_taskbar_monitor
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
-- Round: 4   Date: 2026-09-25   Score: 54.9/100 (44.5/81 raw, 0 penalty)
+- Round: 5   Date: 2026-10-04   Score: 57.4/100 (46.5/81 raw, 0 penalty)
 - Verdict: in progress
-- Remote status: GitHub identifies the repository as public, non-archived, on default branch master. The published head is b30c450f069e, dated 2026-09-25; GitHub reports pushedAt 2026-09-25T15:19:39Z. The current public README has descriptive alt text for its panel image and no link to the private helper repository.
+- Remote status: GitHub identifies repository `R_kgDOStN3Ow` as public, non-archived, and not a fork, with default branch `master`. Published master HEAD is `1ea6f7089c86e9ceac33b99b652bce506ad26d18`, dated 2026-09-25; GitHub reports `pushedAt` 2026-09-25T16:01:47Z. The published README has the required activity badges at lines 3–5, descriptive panel-image alt text, and no link to the private helper repository.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -22,21 +22,21 @@
 | A4 | Name fit | 3 | 3 | Repository name linux_taskbar_monitor and README H1 identify the Linux taskbar monitor; rm-monitor is the documented helper binary | — |
 | A5 | Social preview | 3 | 0 | gh repo view --json usesCustomOpenGraphImage → false | Upload and select a project-specific 1280×640 preview if desired. |
 | B1 | H1 | 3 | 3 | README.md:1 → one H1 names Linux Taskbar Monitor and GNOME system status for Ubuntu | — |
-| B2 | Value proposition | 3 | 3 | README.md:3-6 → the first prose sentence defines the standalone Ubuntu 24.04 / GNOME Shell 46 panel monitor and its metrics | — |
-| B3 | Badges | 2 | 0 | Published master at b30c450 has no informational badges. Local master now has Last commit, Commit activity, and Issues badges at 1ea6f70; all six image and destination URLs returned HTTP 200. | Publish the local master branch before awarding B3. |
-| B4 | Visual proof | 3 | 3 | README.md:8 → the 805×50 GNOME panel capture resolves with HTTP 200, shows compact Resource Monitor values, and has descriptive alt text | — |
-| B5 | Instant start | 2 | 1 | README.md:80 shows bash install.sh, but no three-line first-use result is beside it above the fold | Add a short, verified first-result example if it can remain safe and accurate. |
-| B6 | Navigation | 2 | 2 | README.md is 409 lines; all 15 internal fragment links resolve to headings | — |
+| B2 | Value proposition | 3 | 3 | README.md:7-10 → the first prose sentence defines the standalone Ubuntu 24.04 / GNOME Shell 46 panel monitor and its metrics | — |
+| B3 | Badges | 2 | 2 | Published master HEAD 1ea6f70 has Last commit, Commit activity, and Issues badges at README.md:3-5; all three badge images and all three destinations returned HTTP 200. | — |
+| B4 | Visual proof | 3 | 3 | README.md:12 → the 805×50 GNOME panel capture resolves with HTTP 200, shows compact Resource Monitor values, and has descriptive alt text | — |
+| B5 | Instant start | 2 | 1 | README.md:84 shows bash install.sh, but no three-line first-use result is beside it above the fold | Add a short, verified first-result example if it can remain safe and accurate. |
+| B6 | Navigation | 2 | 2 | README.md is 414 lines; all 15 internal fragment links resolve to headings | — |
 | C1 | Required sections | 3 | 1.5 | README has features, installation, usage, configuration, troubleshooting, FAQ, and license information; it has no substantive Contributing section or License heading | Add only truthful project-status sections if useful; owner policy excludes contribution files. |
 | C2 | Heading semantics | 3 | 1.5 | README has one H1 and ordered H2/H3 levels, but generic headings include Installation, Configuration, FAQ, and Disclaimer | Make headings more specific where they improve navigation. |
-| C3 | Keyword coverage | 3 | 1.5 | The primary term is represented in README.md:1-6, but fewer than two H2 headings contain the primary keyword; several adjacent terms appear naturally | Add keyword-bearing H2 wording only where it reads naturally. |
+| C3 | Keyword coverage | 3 | 1.5 | The primary term appears in README.md:1 and 7-10, but fewer than two H2 headings contain the primary keyword; several adjacent terms appear naturally | Add keyword-bearing H2 wording only where it reads naturally. |
 | C4 | Runnable examples | 2 | 1 | README fenced blocks are language-tagged and safe list/detect commands match current installer output; examples such as --select a,b and --configure-component ID use placeholders, and install commands were not run because they change desktop state | Replace invalid placeholders with real component IDs; verify mutating install commands in a safe test environment before claiming them. |
-| C5 | Accessible references | 2 | 2 | All 15 internal fragments resolve; the Resource Monitor link, repository clone URL, and panel image return HTTP 200; the image alt text describes the panel | — |
-| C6 | Positioning | 2 | 2 | README.md:65 and 382-387 identify the upstream Resource Monitor extension and distinguish this installer from desktop-wide panel behavior | — |
-| D1 | Question-shaped FAQ | 3 | 3 | README.md:351-380 has five question headings with answers checked against platform notes, installer help, component manifest, and CLI output | — |
+| C5 | Accessible references | 2 | 2 | All 15 internal fragments resolve; all three badge images and destinations, the Resource Monitor link, repository clone URL, and panel image return HTTP 200; the image alt text describes the panel | — |
+| C6 | Positioning | 2 | 2 | README.md:68 and 389-392 identify the upstream Resource Monitor extension and distinguish this installer from desktop-wide panel behavior | — |
+| D1 | Question-shaped FAQ | 3 | 3 | README.md:354-384 has five question headings with answers checked against platform notes, installer help, component manifest, and CLI output | — |
 | D2 | llms.txt | 2 | N/A | Owner policy excludes llms.txt; the README and About text carry the definition | — |
-| D3 | Definitional sentence | 2 | 2 | GitHub About description and README.md:3 use the same sentence describing the project and tested platform | — |
-| D4 | Disambiguation | 2 | 2 | README.md:3-6 and 65 explain that this project patches the upstream Resource Monitor extension rather than being the upstream extension itself | — |
+| D3 | Definitional sentence | 2 | 2 | GitHub About description and README.md:7-10 use the same sentence as the GitHub About description for the project and tested platform | — |
+| D4 | Disambiguation | 2 | 2 | README.md:7-10 and 68 explain that this project patches the upstream Resource Monitor extension rather than being the upstream extension itself | — |
 | D5 | Machine-readable metadata | 1 | 0 | Cargo.toml describes unpublished helper binaries for the installer, not the About definition or keyword model; no CITATION.cff exists | Decide whether citation metadata is appropriate for this standalone installer. |
 | E1 | License | 3 | 3 | LICENSE.md and gh repo view --json licenseInfo → MIT License / SPDX MIT; README names the MIT license | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes community and contribution files for every public repository; gh api community/profile reports those files absent | — |
@@ -55,26 +55,31 @@
 | H2 | Directories and lists | 3 | 0 | Searches for GNOME Shell and Ubuntu monitor directories surfaced upstream extension listings, not this installer | Choose relevant directories before drafting submissions; do not submit without owner approval. |
 | H3 | Canonical write-up | 2 | 0 | Exact-name web searches for linux_taskbar_monitor and Linux Taskbar Monitor surfaced unrelated taskbar-monitor projects; no owner-controlled write-up or pinned discussion surfaced | Create a write-up only if the owner wants an external publication. |
 | H4 | Profile surfaces | 2 | 0 | GitHub pinnedItems lists FluxImageGenerationAgentSystem, luna_prompts_contest_solutions, prompt_engineering_for_software_development, and programming_prompts; linux_taskbar_monitor is absent | Pin this repository and name it in the profile README only if the owner considers it a flagship. |
-| I1 | Activity | 2 | 2 | See the measured default-branch graph below: published master HEAD b30c450 is dated 2026-09-25; gh repo view reports pushedAt 2026-09-25T15:19:39Z | — |
+| I1 | Activity | 2 | 2 | See the measured default-branch graph below: published master HEAD 1ea6f70 is dated 2026-09-25, “Merge branch 'docs/linux_taskbar_monitor_seo-linux-taskbar-monitor-2026-09-25'”; GitHub `pushedAt` is 2026-09-25T16:01:47Z | — |
 | I2 | Release cadence | 1 | 0 | gh release list returned no releases; README does not claim stable and complete | Add a release only when a stable distributable milestone is ready. |
 | I3 | Triage | 1 | 1 | GitHub API returned no open issues and no open pull requests | — |
 | I4 | Entry point | 1 | 0 | No pinned issue or discussion leading to the quickstart was recorded | Pin a quickstart issue only if the repository adopts public support triage. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Confirmed gh api repos/mikaeltorni/linux_taskbar_monitor/commits/master returned b30c450f069e.
+Captured from `origin/master` after fetching `refs/heads/master`; GitHub API and the local remote-tracking ref both matched `1ea6f7089c86e9ceac33b99b652bce506ad26d18`.
 
 Command:
 
 ~~~bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master | sed 's/[[:space:]]*$//'
+git log --graph --oneline --date=short --no-decorate \
+  --pretty=format:'%h %ad %s' -n 12 "origin/master" \
+  | sed 's/[[:space:]]*$//'
 ~~~
 
 Captured output:
 
 ~~~text
-*   b30c450 2026-09-25 Merge README accessibility and public link corrections
+*   1ea6f70 2026-09-25 Merge branch 'docs/linux_taskbar_monitor_seo-linux-taskbar-monitor-2026-09-25'
 |\
+| * 7681115 2026-09-25 docs(readme): add repository activity badges
+* | b30c450 2026-09-25 Merge README accessibility and public link corrections
+|\|
 | * e4ad85f 2026-09-25 docs(readme): improve panel image and public links
 * |   7db7cdf 2026-09-25 merge: fix VM taskbar installation
 |\ \
@@ -94,10 +99,6 @@ Captured output:
 |/
 *   389290f 2026-09-23 Merge branch 'docs/linux_taskbar_monitor_seo-linux-taskbar-monitor-2026-09-23'
 |\
-| * 6495db3 2026-09-23 docs(readme): clarify taskbar monitor search terms
-|/
-*   3fe0a89 2026-09-23 Merge branch 'chore/linux_taskbar_monitor_release-readiness-audit'
-|\
 ~~~
 
 ## Not applicable
@@ -116,12 +117,11 @@ Captured output:
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | No penalties | 0 | All 15 internal fragments resolve; the three external README URLs and the panel image return HTTP 200. |
+| — | No penalties | 0 | All 15 internal fragments resolve; the three badge images and destinations, the Resource Monitor link, and panel image return HTTP 200. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the activity badge row | The three verified badges are merged locally, but GitHub still serves master at b30c450. | `git -C /home/mk/projects/linux_taskbar_monitor push origin master` |
 | Upload and select a custom social preview | This GitHub settings change needs a real project-specific image. | Create/select a 1280×640 project preview in repository settings. |
 | Consider release/package publication | Cargo.toml currently disables publication, and no stable release artifact exists. | Owner decision required; no release or package has been created. |
 | Consider external directory or canonical write-up | No relevant listing or owner-controlled write-up was found, and submissions/publications need owner approval. | Draft for approval only after choosing a relevant venue. |
@@ -134,3 +134,4 @@ Captured output:
 | 2 | 2026-09-23 | 50.0/100 | Updated the GitHub About description to match the README and added six focused topics; rechecked remote metadata, branch activity, release and issue state, README links, installer help/list commands, and the registry. |
 | 3 | 2026-09-24 | 54.5/100 | Added five verified FAQ answers, linked from the contents map; kept the README aligned with the installer CLI and platform boundary, then confirmed the private remote update. |
 | 4 | 2026-09-25 | 54.9/100 | Reconciled the same GitHub repository ID as public, recorded the latest published commit graph, refreshed all criteria, and verified the panel alt text and README links; no penalties remain. |
+| 5 | 2026-10-04 | 57.4/100 | Refreshed published metadata, README links and structure, repository health, registry, and commit-graph evidence; activity badges published on master now earn 2 B3 points. |
