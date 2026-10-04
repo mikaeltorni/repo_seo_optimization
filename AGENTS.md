@@ -140,20 +140,30 @@ treat a passing checker as activity evidence.
 
 ## README activity badges are separate from commit graph evidence
 
-During every audit, inspect the published README's opening for its informational
-badge row and score criterion B3 independently from I1's commit graph. Several
-owner repositories use a compact row for Last commit, Commit activity, and
-Issues; compare the audited repository with suitable sibling READMEs and add
-only badges that are useful for that project. Fetch each badge image and its
-destination link, confirm both resolve, and keep the count within the rubric's
-2–6 badges. Never add a CI or build-status badge.
+During every audit, inspect the published README opening and record B3
+separately from I1's commit graph. Every repository in the verified public
+GitHub inventory, including forks, must have one badge block near the README
+opening with these three informational badges: Last commit, Commit activity,
+and Issues. Apply the same requirement to a private repository only after the
+owner explicitly requests its SEO review.
 
-Measure B3 against the published default-branch README SHA. A badge row in the
-scorecard's commit graph does not count as a README badge, and a README badge
-does not replace the required commit graph. If a verified badge improvement is
-only in the local default branch, keep the published score unchanged and record
-the exact push command under the scorecard's Pending user actions until GitHub
-serves that commit.
+Use the repository's current name and default branch in each destination link:
+
+```markdown
+[![Last commit](https://img.shields.io/github/last-commit/OWNER/REPO)](https://github.com/OWNER/REPO/commits/DEFAULT_BRANCH)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/OWNER/REPO)](https://github.com/OWNER/REPO/graphs/commit-activity)
+[![Issues](https://img.shields.io/github/issues/OWNER/REPO)](https://github.com/OWNER/REPO/issues)
+```
+
+Add the block when a repository is missing it. Keep the README's total badge
+count within the rubric's 2–6 badges, and fetch every badge image URL and
+destination link to confirm both resolve. Never add a CI or build-status badge.
+
+Measure B3 against the published default-branch README at its recorded SHA.
+Use the README for B3 evidence and the published commit graph for I1 evidence.
+If the block exists only in a local default branch, keep the published score
+unchanged and record the exact `git push` command under the scorecard's Pending
+user actions until GitHub serves that commit.
 
 ## Continuous integration is out of scope
 
