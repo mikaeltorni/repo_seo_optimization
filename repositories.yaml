@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-09-27
+inventory_checked_on: 2026-10-20
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -8,6 +8,7 @@ discovery_command: >-
 active_public_repositories:
   - programming_prompts
   - FluxImageGenerationAgentSystem
+  - linux_taskbar_window_count
   - coding_tools
   - prompt_engineering_for_software_development
   - luna_prompts_contest_solutions
@@ -17,7 +18,7 @@ active_public_repositories:
 
 active_private_repositories:
   - scripts
-  - linux_taskbar_window_count
+  - linux_automatic_window_tiling
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -59,12 +60,24 @@ repositories:
   - id: R_kgDOS32qVA
     name: linux_taskbar_window_count
     full_name: mikaeltorni/linux_taskbar_window_count
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_taskbar_window_count
     scorecard: scorecards/linux_taskbar_window_count.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSyUGBQ
+    name: linux_automatic_window_tiling
+    full_name: mikaeltorni/linux_automatic_window_tiling
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_automatic_window_tiling
+    scorecard: scorecards/linux_automatic_window_tiling.md
     continuous_seo_review: true
     rename_history: []
 
