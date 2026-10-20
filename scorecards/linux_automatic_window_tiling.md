@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_automatic_window_tiling
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_automatic_window_tiling>
-- Round: 1   Date: 2026-10-20   Score: 34.5/100 (25.5/74 raw, 0 penalty)
+- Round: 2   Date: 2026-10-20   Score: 42.6/100 (31.5/74 raw, 0 penalty)
 - Verdict: in progress
-- Remote status: GitHub identifies repository `R_kgDOSyUGBQ` as private, non-archived, and not a fork, with default branch `master`. Published HEAD is `4d3842cbcc1ba319c74c04dc373d2eee51f1d631`; the task checkout and fetched `origin/master` match it. GitHub reports `pushedAt` 2026-10-20T17:52:36Z, five topics, no homepage, no custom Open Graph image, MIT license, no releases or tags, no open issues or pull requests, and Discussions disabled. The published README has 360 lines and no badge block, image, or navigation list.
+- Remote status: GitHub identifies repository `R_kgDOSyUGBQ` as private, non-archived, and not a fork, with default branch `master`. Published HEAD and fetched `origin/master` remain `4d3842cbcc1ba319c74c04dc373d2eee51f1d631`; local `master` is `f28ac8c4376d3edb30d5d7f96cf4c638ad4ae2f0` and includes unpushed metadata and README commits. GitHub reports `pushedAt` 2026-10-20T17:52:36Z, the updated About definition and 12 relevant topics, no homepage, no custom Open Graph image, MIT license, no releases or tags, no open issues or pull requests, and Discussions disabled. The published README remains at 360 lines with no badge block, image, or navigation list.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,28 +16,28 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 0 | `gh repo view --json description` returned an empty string. | Add a concise definition that names shortcut-driven GNOME Shell window tiling and the workspace/monitor scope. |
-| A2 | Topics | 4 | 2 | `gh repo view --json repositoryTopics` returned five relevant topics: `gnome`, `gnome-shell-extension`, `tiling-window-manager`, `ubuntu`, and `window-tiling`. | Add relevant existing topics for GNOME Shell, keyboard shortcuts, Linux, JavaScript, and same-application tiling. |
+| A1 | About description | 3 | 3 | `gh repo view --json description` returned the concise definition: “Linux Automatic Window Tiling is a GNOME Shell extension for shortcut-driven tiling of same-application windows or all eligible windows.” | — |
+| A2 | Topics | 4 | 4 | `gh repo view --json repositoryTopics` returned 12 relevant topics: `gnome`, `gnome-shell-extension`, `tiling-window-manager`, `ubuntu`, `window-tiling`, `gnome-shell`, `javascript`, `keyboard-shortcuts`, `linux`, `window-management`, `automatic-window-tiling`, and `same-application-tiling`. | — |
 | A3 | Homepage URL | 2 | 0 | `gh repo view --json homepageUrl` returned an empty value; no separate documentation site, registry page, or release exists. | Keep empty until a useful, in-scope starting page or release exists. |
 | A4 | Name fit | 3 | 3 | `README.md:1`, `metadata.json`, and the extension UUID `automatic-window-tiling@local` identify the Linux automatic window-tiling extension. | — |
-| A5 | Social preview | 3 | 0 | `gh repo view --json usesCustomOpenGraphImage,openGraphImageUrl` returned `false` and the account avatar URL. | Choose a genuine 1280×640 project preview in repository settings if desired. |
-| B1 | H1 | 3 | 1.5 | Published `README.md:1` has one H1, “Linux Automatic Window Tiling,” without a short GNOME Shell descriptor. | Add a short descriptor that identifies the GNOME Shell extension. |
-| B2 | Value proposition | 3 | 1.5 | The opening definition at `README.md:5` describes workspace and monitor behavior but is a sentence fragment; the preceding blockquote describes the parent installer. | Put a complete, specific definition in the first prose sentence. |
-| B3 | Badges | 2 | 0 | Published README opening has no badges. The three GitHub-specific Shields endpoints return HTTP 200 but display “repo not found” because the repository is private. | Add repository-local activity badges so private metrics resolve only to authorized readers. |
-| B4 | Visual proof | 3 | 0 | The published tree has no screenshot, GIF, or diagram asset. | Add a truthful diagram of the focused-app and all-window modes. |
-| B5 | Instant start | 2 | 0 | The standalone install command is at `README.md:77`, outside the opening 40 rendered lines; no first-use example appears above the fold. | Move a verified standalone install command and short first-use result near the definition. |
-| B6 | Navigation | 2 | 0 | `wc -l README.md` returned 360; the README has no contents list or compact navigation row. | Add navigation links for the long README. |
-| C1 | Required sections | 3 | 1.5 | The README has behavior, installation, examples, and component configuration, but no substantive Features, FAQ/Troubleshooting, Contributing, or License headings. | Add concise feature, FAQ, and license sections; document authorized contribution steps only. |
-| C2 | Heading semantics | 3 | 1.5 | The README has one H1 and ordered H2/H3 levels, but headings such as “Behavior,” “Integration,” and “Disclaimer” are generic. | Use descriptive headings for GNOME window tiling, installation, configuration, and troubleshooting. |
-| C3 | Keyword coverage | 3 | 1.5 | The project name and GNOME window tiling terms appear in the H1 and opening text, but no H2 carries the primary term and the secondary terms are not organized around the documented modes. | Use the primary term naturally in the opening and two useful H2 headings. |
+| A5 | Social preview | 3 | 0 | `gh repo view --json usesCustomOpenGraphImage,openGraphImageUrl` returned `false` and the account avatar URL. | Choose a project-specific 1280×640 preview in repository settings if desired. |
+| B1 | H1 | 3 | 1.5 | The published `README.md:1` still says “Linux Automatic Window Tiling,” without a short GNOME Shell descriptor; the local `master` README now has the improved title, pending push. | Push the local README update so GitHub shows the GNOME Shell descriptor. |
+| B2 | Value proposition | 3 | 1.5 | The published README opening still has a sentence fragment; the local README now opens with the complete About definition, pending push. | Push the local README update to publish the complete opening definition. |
+| B3 | Badges | 2 | 0 | The published README has no badge block. Shields endpoints respond with “repo not found” for this private repository; the local README now has three repository-local snapshots, pending push. | Push the local badge block; keep its values private to repository readers. |
+| B4 | Visual proof | 3 | 0 | The published tree has no screenshot, GIF, or diagram; a new mode diagram is committed to local `master`, pending push. | Push the local diagram and README embed. |
+| B5 | Instant start | 2 | 0 | The published standalone install command remains at `README.md:77`; the local README now puts it near the opening, pending push. | Push the local README update to put the standalone command and first-use example above the fold. |
+| B6 | Navigation | 2 | 0 | The published 360-line README has no contents list; the local README now has compact section navigation, pending push. | Push the local README navigation. |
+| C1 | Required sections | 3 | 1.5 | The published README has behavior, installation, examples, and configuration, but lacks substantive Features, FAQ/Troubleshooting, Contributing, and License headings; the local README adds these sections, pending push. | Push the local section updates. |
+| C2 | Heading semantics | 3 | 1.5 | The published README still uses generic headings such as “Behavior,” “Integration,” and “Disclaimer”; the local README now uses descriptive GNOME window-tiling headings, pending push. | Push the local heading updates. |
+| C3 | Keyword coverage | 3 | 1.5 | The published README has no H2 carrying the primary term; the local README now uses GNOME Shell window tiling in feature, install, configure, and integration headings, pending push. | Push the local README update. |
 | C4 | Runnable examples | 2 | 1 | Fenced blocks are language-tagged and the documented `bash install.sh --standalone --help` command passed. Several X11/D-Bus examples intentionally use replaceable window IDs or component lists. | Keep real copy-pasteable quick-start commands prominent and mark the variable-input examples clearly. |
-| C5 | Accessible references | 2 | 2 | README links to the private `installation_scripts` repository and `DEPENDENCIES.md`; authenticated `gh api` confirmed both targets and the dependency-map entry resolve. No images are currently embedded. | — |
+| C5 | Accessible references | 2 | 2 | The published README links to the private `installation_scripts` repository and `DEPENDENCIES.md`; authenticated `gh api` confirmed both targets and the dependency-map entry resolve. The local README adds a framework link and an alt-described diagram, pending push. | — |
 | C6 | Positioning | 2 | 2 | `README.md:3-35` distinguishes the standalone installer from the optional parent bundle and says `linux_hotkey_setup` does not configure this extension. | — |
-| D1 | Question-shaped FAQ | 3 | 0 | The README has no question-shaped FAQ headings. | Add self-contained answers about shortcut modes, workspace/monitor scope, portrait displays, size limits, and automatic reflow. |
+| D1 | Question-shaped FAQ | 3 | 0 | The published README has no question-shaped FAQ headings; the local README now answers six project-specific questions, pending push. | Push the local FAQ section. |
 | D2 | `llms.txt` | 2 | N/A | Owner policy excludes `llms.txt`; use the README and About text for the definition. | — |
-| D3 | Definitional sentence | 2 | 0 | GitHub About text is empty and the README has no complete definitional sentence repeated verbatim in About. | Align the About description and README definition. |
-| D4 | Disambiguation | 2 | 1 | `README.md:5` identifies a GNOME Shell extension, but the opening and About text do not distinguish shortcut-triggered same-application grouping from broader tiling suites. | Explain the shortcut-triggered behavior and same-application scope in the opening and About text. |
-| D5 | Machine-readable metadata | 1 | 0 | `metadata.json` has a short extension description; `Cargo.toml` describes the separate unpublished `awt-tools` installer helper and has no keywords. | Keep extension and helper metadata accurate; add citation or package metadata only if the project adopts that format. |
+| D3 | Definitional sentence | 2 | 0 | The About text now has a complete definition, but the published README does not repeat it verbatim. The local README has the exact same sentence as About, pending push. | Push the local README and aligned manifest. |
+| D4 | Disambiguation | 2 | 2 | The current About text specifies shortcut-driven same-application or all-eligible-window tiling; the published README opening describes the two shortcuts and current workspace/monitor scope. Together they distinguish this behavior from broader tiling suites. | — |
+| D5 | Machine-readable metadata | 1 | 0 | Published `metadata.json` has the previous short description; the local manifest now matches About and links to the repository, pending push. `Cargo.toml` describes the separate unpublished `awt-tools` helper. | Push the local manifest update. |
 | E1 | License | 3 | 3 | GitHub reports MIT; `LICENSE.md:1`, `Cargo.toml:6`, and `README.md:354` name the MIT License. | — |
 | E2 | Community files | 2 | N/A | The repository is private and under owner-only review; public contribution and trust files are not required. | — |
 | E3 | Templates | 2 | N/A | The repository is private and has no public issue or pull-request intake. | — |
@@ -51,7 +51,7 @@
 | G2 | Registry metadata mirrors the repo | 3 | 0 | No marketplace or package-registry artifact is published; `Cargo.toml` sets `publish = false` for the separate helper binary. | Reassess only if the project adopts an extension marketplace or package registry. |
 | G3 | Releases | 2 | 0 | GitHub API returned zero releases and zero tags; no `CHANGELOG` file exists. | Create a release and changelog only when a stable distributable milestone is ready. |
 | G4 | Install parity | 2 | 0 | There is no published artifact to compare with the README's source installer. | — |
-| H1 | Own-network cross-links | 3 | 1 | README links to the private `installation_scripts` repository; its authenticated `DEPENDENCIES.md` links back to `linux_automatic_window_tiling`. The shared installer framework is named but not linked. | Keep the reciprocal parent link and add a descriptive framework link if useful. |
+| H1 | Own-network cross-links | 3 | 1 | The published README links to `installation_scripts`, whose authenticated `DEPENDENCIES.md` links back. The shared installer framework is named but not linked in the published README; the local README adds that link, pending push. | Push the local README link. |
 | H2 | Directories and lists | 3 | N/A | Public directory listings would disclose this private repository. | — |
 | H3 | Canonical write-up | 2 | N/A | A public write-up would disclose this private repository. | — |
 | H4 | Profile surfaces | 2 | N/A | Public profile pins or links would disclose this private repository. | — |
@@ -82,20 +82,16 @@ Output:
 |\|
 | * 4ceed0c 2026-10-20 docs: describe standalone release installation and verification
 * | 3f949ee 2026-10-20 merge: build sudo installs in the target user environment
-|\ \
-| |/
-|/|
+|\|
 | * 2e8b6db 2026-10-20 fix: build installer helper as the target desktop user
 * | 580ec93 2026-10-20 merge: provide independent standalone installation
-|\ \
-| |/
-|/|
+|\|
 | * be68959 2026-10-20 feat: install standalone without the shared framework
 * | 44e85e4 2026-10-20 merge: separate tiling engine and lifecycle
-|\ \
-| * 5842b33 2026-10-20 refactor: separate tiling operations from shell lifecycle
+|\|
+| * 5842b33 2026-10-20 refactor: separate tiling operations and shell lifecycle
 * | 81b6341 2026-10-20 merge: retain maximization across Mutter versions
-|\ \
+|\|
 | * 717e914 2026-10-20 fix: support current Mutter maximization methods
 ```
 
@@ -124,9 +120,11 @@ Output:
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 | Choose a homepage URL if a suitable release or registry page becomes available | The project has no separate start page; owner policy excludes a docs site. | Leave homepage empty unless such a destination exists. |
+| Push the committed local SEO updates when ready | README images, badges, headings, and aligned extension metadata are on local `master`; published scoring remains at the GitHub `master` baseline until pushed. | `git -C /home/mk/projects/linux_automatic_window_tiling push origin master` |
 | Set a project-specific social preview | GitHub currently uses the account avatar; the owner must select the image in repository settings. | Repository Settings → General → Social preview → Upload an image. |
 
 ## Round history
 | Round | Date | Score | What changed |
 | --- | --- | ---: | --- |
 | 1 | 2026-10-20 | 34.5/100 | Added the repository to explicit private review and recorded its first measured baseline against the published `master` branch. |
+| 2 | 2026-10-20 | 42.6/100 | Reconciled GitHub inventory, set the About definition and 12 topics, and improved disambiguation. Local `master` now contains aligned manifest metadata, an expanded README, local badges, and a tiling diagram; these source changes are not included in the published score until pushed. |
