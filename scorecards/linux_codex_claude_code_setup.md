@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_codex_claude_code_setup
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_codex_claude_code_setup>
-- Round: 1   Date: 2026-10-21   Score: 33.8/100 (25/74 raw, 0 penalty)
+- Round: 2   Date: 2026-10-21   Score: 68.9/100 (51/74 raw, 0 penalty)
 - Verdict: in progress
-- Remote status: GitHub identifies immutable repository `R_kgDOTAr_kw` as private, non-archived, and not a fork, with default branch `main`. Published HEAD and fetched `origin/main` match `5afaaa8a1d17bd0d0989ee4b51e99f30f0b49803`. The About description is “Standalone Codex and Claude Code installation with programming_prompts plugin integration”; topics are `ai-agents`, `claude-code`, `cli`, `codex`, and `plugins`; homepage is empty; there is no custom Open Graph image; GitHub recognizes MIT. The published README is 600 lines with no badges, images, or navigation list. GitHub reports `pushedAt` 2026-10-21T13:20:11Z, 90 commits in the last 30 days, no releases or tags, no open issues or pull requests, and Discussions disabled.
+- Remote status: GitHub identifies immutable repository `R_kgDOTAr_kw` as private, non-archived, and not a fork, with default branch `main`. Published HEAD and fetched `origin/main` match `6e5315f4ea0711e25e9879aeafbd216294226928` (2026-10-21, “Merge branch 'docs/linux_codex_claude_code_setup_seo-optimization-2026-10-21'”). GitHub reports `pushedAt` 2026-10-21T14:23:22Z, the 160-character About definition, 17 topics, empty homepage, no custom Open Graph image, MIT, 92 commits in the last 30 days, no releases/tags/open issues/open pull requests, and Discussions disabled. The published README is 673 lines and contains the new definition, badges, setup diagram, navigation, and FAQ. The local target `main` has four later SEO commits and clearer headings, but those changes are not on GitHub; existing user edits remain unstaged. Current GitHub visibility is private.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,53 +16,53 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 1.5 | `gh repo view --json description` returned “Standalone Codex and Claude Code installation with programming_prompts plugin integration” (89 characters). It identifies the software but does not say Linux or name its audience. | Align About with a concise Linux installer definition in the README. |
-| A2 | Topics | 4 | 2 | `gh repo view --json repositoryTopics` returned five relevant topics: `ai-agents`, `claude-code`, `cli`, `codex`, `plugins`. Linux, implementation language, installer domain, and specific setup queries are missing. | Add relevant existing GitHub topics without removing current valid topics. |
-| A3 | Homepage URL | 2 | 0 | `gh repo view --json homepageUrl` returned an empty value. Owner policy excludes a static docs site; there is no release or separate public start page. | Keep empty unless an in-scope start page or release is adopted. |
-| A4 | Name fit | 3 | 1.5 | Published README H1 is `Linux Codex, Claude Code, Cline, Grok, and opencode Setup`; `Cargo.toml` names the unpublished package `codex-claude-setup`. The repository slug is descriptive but does not match a command users type. | Clarify installer identity in the title and About text; do not rename the repository. |
-| A5 | Social preview | 3 | 0 | `gh repo view --json usesCustomOpenGraphImage,openGraphImageUrl` returned `false` and the account avatar URL. | Create a project-specific 1280×640 asset; upload it in repository settings. |
-| B1 | H1 | 3 | 1.5 | Published `README.md:1` names Linux and the installed CLIs but ends in the generic descriptor “Setup”; it does not state CLI installer. | Add the primary installer phrase to the H1. |
-| B2 | Value proposition | 3 | 1.5 | `README.md:3-10` starts with a parent-project fragment, followed by a generic installation summary; no concise definition is aligned with About. | Lead with one standalone definition matching About. |
-| B3 | Badges | 2 | 0 | `rg '^\\[!\\[' README.md` found no badge block. Third-party Shields endpoints for private repositories cannot expose repository metrics. | Add local informational badge snapshots for commit, activity, and issue status. |
-| B4 | Visual proof | 3 | 0 | The published README has no image, screenshot, GIF, or diagram. | Add an alt-described installation-flow diagram above the fold. |
-| B5 | Instant start | 2 | 1 | The top 40 lines include barebones install commands, but no short first-use result example accompanies them. `bash install.sh --barebones --help` was run and returned the usage options. | Put a short verified help/first-use example next to the install command. |
-| B6 | Navigation | 2 | 0 | The 600-line README has no contents list or compact section links. | Add compact top-level navigation. |
-| C1 | Required sections | 3 | 1.5 | The README contains usage examples, installation instructions, configuration details, and MIT terms, but has no substantive Features, FAQ/Troubleshooting, Contributing, or License headings. | Add concise feature, installation, configuration, FAQ, contribution, and license sections. |
-| C2 | Heading semantics | 3 | 1.5 | There is one H1 and headings use H2/H3 levels, but broad headings include `Usage`, `Tests`, and `Disclaimer`; the page lacks descriptive installation and configuration headings. | Use descriptive Linux CLI setup headings while preserving heading levels. |
-| C3 | Keyword coverage | 3 | 0 | The H1 and opening mention products, but the primary phrase is absent from the first paragraph and two H2s. | Add the primary and related phrases naturally to the title, opening, and useful section headings. |
-| C4 | Runnable examples | 2 | 1 | All 16 fenced blocks are language-tagged (`bash` or `text`). The safe help command works; not every documented installer or generated CLI example was executed in this audit. | Keep examples complete and verify the safe quick-start forms when updating them. |
-| C5 | Accessible references | 2 | 2 | The published README has descriptive link labels and no image alt-text gaps. Every external URL returned HTTP 200; the private `installation_scripts` and public Codex fork targets were confirmed through authenticated `gh api` lookups. | — |
-| C6 | Positioning | 2 | 2 | `README.md:161-166` says the core CLIs install independently and other integrations are optional; later text distinguishes the local Codex fork from npm installation. | — |
-| D1 | Question-shaped FAQ | 3 | 0 | `rg '^#{2,6} .*\\?' README.md` found no question-form headings. | Add at least five concise question-and-answer entries for install and configuration choices. |
+| A1 | About description | 3 | 3 | `gh api repos/mikaeltorni/linux_codex_claude_code_setup` returned “Linux Codex and Claude Code Setup is a Linux CLI installer for developers who need isolated accounts, selectable Codex sources, and programming-prompts plugins.” (160 characters); it matches published `README.md:3`. | — |
+| A2 | Topics | 4 | 4 | `gh api repos/mikaeltorni/linux_codex_claude_code_setup/topics` returned 17 relevant lowercase topics covering Linux, CLI installation, Rust, Codex, Claude Code, agents, and plugins. | — |
+| A3 | Homepage URL | 2 | 0 | GitHub API returned an empty `homepage`; static docs sites are out of scope and there is no release or separate start page. | Set a homepage only if an in-scope, live start surface or release is adopted. |
+| A4 | Name fit | 3 | 1.5 | Published `README.md:1` names the Linux Codex and Claude Code setup and CLI installer. `Cargo.toml:2` names the package `codex-claude-setup`; the actual install entry point remains `bash install.sh`. The repo name is readable but does not match the package/command users type. | Decide whether a package or repository naming migration is worthwhile; do not rename without an owner decision. |
+| A5 | Social preview | 3 | 1.5 | GitHub reports `usesCustomOpenGraphImage=false` and exposes the account avatar. Published SHA `6e5315f` contains `docs/social-card.png`, a legible 1280×640 project image, but it is not set as the repository preview. | Upload the existing image in repository settings. |
+| B1 | H1 | 3 | 3 | Published `README.md:1` has one H1 with the canonical project name and the “Linux CLI Installer” descriptor. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence at published `README.md:3` is the concrete 160-character definition and matches About. | — |
+| B3 | Badges | 2 | 1 | Published `README.md:7` has three informational badges with tracked SVGs and valid GitHub destinations. The activity badge says 90 while the current published branch has 92 commits in 30 days, so the snapshot is stale. | Publish the local 92-count badge update. |
+| B4 | Visual proof | 3 | 3 | Published `README.md:11` embeds `docs/linux-cli-setup-flow.svg` above the fold with alt text describing component selection, user-local installation, account/plugin setup, and launch. | — |
+| B5 | Instant start | 2 | 1 | Published `README.md:27-37` shows the install command and three first-use checks; `bash install.sh --barebones --help` returned the documented usage. The full install and version checks were not run in this audit because they install software into a user environment. | Verify the quick start in an isolated clean Ubuntu environment. |
+| B6 | Navigation | 2 | 2 | Published `README.md:9` has a compact contents row for the 673-line page. | — |
+| C1 | Required sections | 3 | 3 | Published README has substantive Features, Linux Codex and Claude Code installation, Usage, Configuration, seven-entry FAQ, Contributing, and MIT License sections; installation prerequisites are stated. | — |
+| C2 | Heading semantics | 3 | 1.5 | Published SHA `6e5315f` has one H1 and valid H2/H3 levels, but broad headings include `Features`, `Quick start`, `FAQ`, `Contributing`, and `License`. The local target `main` now has descriptive heading replacements, not yet published. | Publish the local README heading update. |
+| C3 | Keyword coverage | 3 | 3 | Published H1, first paragraph, and two H2s identify Linux Codex and Claude Code installation; the README naturally covers isolated accounts, npm/fork source selection, and programming-prompts plugins. | — |
+| C4 | Runnable examples | 2 | 1 | All 19 fenced blocks are language-tagged, and the barebones help command passed. Not every install, generated-command, and VM example was executed in this audit. | Verify command examples in an isolated clean Ubuntu environment before claiming full runnable coverage. |
+| C5 | Accessible references | 2 | 2 | Every external README URL fetched this round returned HTTP 200; GitHub API checks resolved private repo links, all relative targets exist at published SHA, image alt text is descriptive, and no weak “here” links were found. | — |
+| C6 | Positioning | 2 | 2 | Published README says the core CLIs run independently, integrations are optional, and Agent Command Center features belong to that separate project rather than this installer. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Published README has seven question-form FAQ headings; each answer is a self-contained two-sentence paragraph. | — |
 | D2 | `llms.txt` | 2 | N/A | Owner policy excludes `llms.txt`; use the README and About text for the project definition. | — |
-| D3 | Definitional sentence | 2 | 0 | About describes standalone Codex and Claude Code installation, while the README opening uses a parent-project tagline and a separate summary. No shared definitional sentence exists. | Use the same truthful sentence in About and the README opening. |
-| D4 | Disambiguation | 2 | 2 | About calls this an installation project, and the README H1/opening name the Linux setup scope and distinguish Codex and Claude Code as upstream CLIs. Topics include `claude-code`, `codex`, and `cli`. | — |
-| D5 | Machine-readable metadata | 1 | 0 | `Cargo.toml` has no package `description` or `keywords`; it names the package `codex-claude-setup` and sets `publish = false`. | Add aligned descriptive metadata to the package manifest. |
-| E1 | License | 3 | 1.5 | GitHub recognizes MIT, `LICENSE.md` contains the MIT License, and README disclaimer text names MIT. `Cargo.toml` has no `license` field. | Name MIT in the README License section and Cargo manifest. |
+| D3 | Definitional sentence | 2 | 2 | Published `README.md:3` and the GitHub About text contain the same 160-character project definition; the evidence uses only README/About per owner policy. | — |
+| D4 | Disambiguation | 2 | 2 | The published first paragraph identifies this as the Linux installer around vendor Codex and Claude Code tools; About and topics identify Linux, CLI, Codex, and Claude Code. | — |
+| D5 | Machine-readable metadata | 1 | 1 | Published `Cargo.toml` has matching `description`, relevant `keywords`, repository URL, README path, and MIT license metadata. | — |
+| E1 | License | 3 | 3 | GitHub reports SPDX `MIT`; published `LICENSE.md`, README License section, and `Cargo.toml` all identify MIT. | — |
 | E2 | Community files | 2 | N/A | This is a private repository in owner-only review; public contribution and trust files are not applicable. | — |
 | E3 | Templates | 2 | N/A | This private repository is not a public issue or pull-request intake surface. | — |
-| E4 | Community Standards | 3 | N/A | GitHub's community profile reports 42%; public community standards are outside this private repository review. | — |
+| E4 | Community Standards | 3 | N/A | Public Community Standards are outside this private repository review under owner policy. | — |
 | F1 | Published site | 2 | N/A | Owner policy excludes static docs sites and GitHub Pages. | — |
 | F2 | Titles and descriptions | 2 | N/A | Owner policy excludes static docs sites. | — |
 | F3 | Share cards | 2 | N/A | Owner policy excludes static docs sites; repository preview is measured under A5. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes `robots.txt` and `sitemap.xml`. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes static docs sites. | — |
-| G1 | Published artifact | 3 | 0 | `Cargo.toml` sets `publish = false`; GitHub reports zero releases and tags. | Consider a distributable only if the project adopts a supported release channel. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | The project has no published package registry or artifact metadata; Cargo publishing is disabled. | Reassess if a registry or distributable is adopted. |
-| G3 | Releases | 2 | 0 | `gh release list` returned no releases and the GitHub tags endpoint returned zero tags. | Publish a release only when a supported stable artifact is ready. |
-| G4 | Install parity | 2 | 0 | No release artifact exists to compare with the source installation instructions. | — |
-| H1 | Own-network cross-links | 3 | 1.5 | README links to the owner's private `installation_scripts` framework; its authenticated `DEPENDENCIES.md` lists this repository. Other related projects do not all link back. | Add descriptive reciprocal links only where a repository relationship is genuinely useful and safe to disclose. |
+| G1 | Published artifact | 3 | 0 | Published `Cargo.toml` sets `publish = false`; GitHub reports zero releases and tags. | Adopt and authorize a distribution channel only when a supported artifact is ready. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No package registry entry or published artifact exists; Cargo publication is disabled. | Reassess after an owner-approved package/release channel is chosen. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and tags; no release notes are published. | Publish a release only after the owner approves a stable version and artifact. |
+| G4 | Install parity | 2 | 0 | No published release artifact exists to compare with the source installation instructions. | — |
+| H1 | Own-network cross-links | 3 | 1.5 | Published README links to the private `installation_scripts` framework. The parent's authenticated `DEPENDENCIES.md` mentions this repo in code formatting, not as a clickable backlink; other related repos do not all link here. | Add reciprocal links only where safe and useful; do not expose this private repository from public projects. |
 | H2 | Directories and lists | 3 | N/A | Listing a private repository in public directories would disclose it. | — |
 | H3 | Canonical write-up | 2 | N/A | A public write-up would disclose a private repository. | — |
 | H4 | Profile surfaces | 2 | N/A | Public profile promotion would disclose a private repository. | — |
-| I1 | Activity | 2 | 2 | Captured the published `origin/main` graph below. GitHub's API and fetched ref both identify HEAD `5afaaa8` (2026-10-21, “Merge Codex source installation documentation”); GitHub reports `pushedAt` 2026-10-21T13:20:11Z and the default branch has 90 commits dated within the last 30 days. | — |
-| I2 | Release cadence | 1 | 0 | No releases or tags exist, and the README does not state that the software is stable and complete. | Add a release or stability statement only when the owner considers the install surface complete. |
+| I1 | Activity | 2 | 2 | GitHub API and fetched `origin/main` match HEAD `6e5315f` (2026-10-21, “Merge branch 'docs/linux_codex_claude_code_setup_seo-optimization-2026-10-21'”); the branch has 92 commits since 2026-09-21 and no stale “coming soon” or WIP claim was found. `pushedAt` is 2026-10-21T14:23:22Z. | — |
+| I2 | Release cadence | 1 | 0 | GitHub reports zero releases/tags, and the README does not claim that the software is stable and complete. | Reassess after the owner confirms a stable supported release. |
 | I3 | Triage | 1 | 1 | `gh issue list --state open` and `gh pr list --state open` both returned zero results. | — |
-| I4 | Entry point | 1 | 0 | GitHub reports issues enabled but Discussions disabled; there is no pinned quick-start issue. | Create and pin a quick-start issue only if the owner wants issue-based support for this private project. |
+| I4 | Entry point | 1 | 0 | Issues are enabled, Discussions are disabled, and there are no open issues to pin as a quick-start entry point. | Add and pin a quick-start issue only if the owner wants issue-based support for this private project. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Captured from `origin/main` after fetching `refs/heads/main`; the GitHub API SHA and local remote-tracking ref both matched `5afaaa8a1d17bd0d0989ee4b51e99f30f0b49803`.
+Captured from `origin/main` after fetching `refs/heads/main`; the GitHub API SHA and local remote-tracking ref both matched `6e5315f4ea0711e25e9879aeafbd216294226928`. The four later commits in local target `main` are not part of this published graph.
 
 Command:
 
@@ -75,6 +75,10 @@ git log --graph --oneline --date=short --no-decorate \
 Output:
 
 ```text
+*   6e5315f 2026-10-21 Merge branch 'docs/linux_codex_claude_code_setup_seo-optimization-2026-10-21'
+|\
+| * 4346670 2026-10-21 docs(seo): improve Linux CLI setup discovery
+|/
 *   5afaaa8 2026-10-21 Merge Codex source installation documentation
 |\
 | * e935cf2 2026-10-21 docs: document Codex npm and fork installation
@@ -119,9 +123,14 @@ Output:
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Upload a project-specific social preview | GitHub exposes only the account avatar; the owner must choose the repository preview image in settings. | Repository Settings → General → Social preview → Upload a 1280×640 image. |
+| Publish the locally refreshed target README | The target `main` is four commits ahead of GitHub; the activity badge and clearer headings are local only. Push requires owner authorization, and uncommitted installer/test/README changes will not be included. | `git -C /home/mk/projects/linux_codex_claude_code_setup push origin main` |
+| Set the project-specific social preview | GitHub still exposes the account avatar; the owner must choose the repository preview image in settings. | Upload `/home/mk/projects/linux_codex_claude_code_setup/docs/social-card.png` (1280×640) under Repository Settings → General → Social preview. |
+| Verify the full install quick start | The full installer and version checks were not run in the user's environment. B5/C4 need a clean Ubuntu VM with build prerequisites and isolated disk/home state. | In the documented clean Ubuntu test VM, run `bash scripts/verify_vm.sh`. |
+| Choose a supported release channel and stability status | Cargo publishing is disabled and no release exists. A release or registry page could also supply the homepage, but it would publish an install artifact. | Owner decision draft: “I approve [GitHub Release or crates.io] for version [version] with [artifact and notes], and confirm whether the install surface is stable and complete.” |
+| Approve a pinned support entry point | Issues are enabled but the repo has no support issue or discussion; creating and pinning one is an external write. | Draft title: “Quick start: install Codex and Claude Code on Linux”. Draft body: “Start with `bash install.sh --barebones --select codex_cli,claude_code`; use the README FAQ for account, source, and plugin choices.” |
 
 ## Round history
 | Round | Date | Score | What changed |
 | --- | --- | --- | --- |
 | 1 | 2026-10-21 | 33.8/100 | Added the explicitly requested private repository to continuous review and measured its published `main` baseline. |
+| 2 | 2026-10-21 | 68.9/100 | Updated About/topics, README definition, badges, diagram, navigation, FAQ, license and manifest metadata. GitHub serves the SEO README commit at `6e5315f`; the refreshed 92-count badge and clearer headings remain in four local commits pending owner push. |
