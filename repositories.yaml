@@ -9,6 +9,7 @@ active_public_repositories:
   - programming_prompts
   - FluxImageGenerationAgentSystem
   - linux_taskbar_window_count
+  - linux_automatic_window_tiling
   - coding_tools
   - prompt_engineering_for_software_development
   - luna_prompts_contest_solutions
@@ -18,7 +19,6 @@ active_public_repositories:
 
 active_private_repositories:
   - scripts
-  - linux_automatic_window_tiling
   - linux_codex_claude_code_setup
 
 repositories:
@@ -73,7 +73,7 @@ repositories:
   - id: R_kgDOSyUGBQ
     name: linux_automatic_window_tiling
     full_name: mikaeltorni/linux_automatic_window_tiling
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
