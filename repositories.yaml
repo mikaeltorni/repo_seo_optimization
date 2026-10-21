@@ -20,6 +20,7 @@ active_public_repositories:
 active_private_repositories:
   - scripts
   - linux_codex_claude_code_setup
+  - linux_codex_claude_code_tts_announcements
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -91,6 +92,18 @@ repositories:
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/linux_codex_claude_code_setup
     scorecard: scorecards/linux_codex_claude_code_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS_lGWA
+    name: linux_codex_claude_code_tts_announcements
+    full_name: mikaeltorni/linux_codex_claude_code_tts_announcements
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements
+    scorecard: scorecards/linux_codex_claude_code_tts_announcements.md
     continuous_seo_review: true
     rename_history: []
 
