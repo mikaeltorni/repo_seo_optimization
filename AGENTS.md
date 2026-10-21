@@ -76,6 +76,7 @@ owner request. It was checked against GitHub on 2026-10-21.
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
 | `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
+| `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 
 ## Inactive repositories retained for history
 
