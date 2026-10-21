@@ -58,6 +58,7 @@ changes.
 | `programming_prompts` | `master` | `scorecards/programming_prompts.md` |
 | `FluxImageGenerationAgentSystem` | `master` | `scorecards/FluxImageGenerationAgentSystem.md` |
 | `linux_taskbar_window_count` | `master` | `scorecards/linux_taskbar_window_count.md` |
+| `linux_automatic_window_tiling` | `master` | `scorecards/linux_automatic_window_tiling.md` |
 | `coding_tools` | `master` | `scorecards/coding_tools.md` |
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
 | `luna_prompts_contest_solutions` | `master` | `scorecards/luna_prompts_contest_solutions.md` |
@@ -74,7 +75,6 @@ owner request. It was checked against GitHub on 2026-10-21.
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
-| `linux_automatic_window_tiling` | `master` | `scorecards/linux_automatic_window_tiling.md` |
 | `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
 
 ## Inactive repositories retained for history
