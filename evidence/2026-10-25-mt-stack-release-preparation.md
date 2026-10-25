@@ -70,3 +70,83 @@ This is a release gate, not evidence that owner installation passed this round.
 - Do not enroll the hub or additional private repositories in continuous SEO
   review implicitly. No CI, site, profile, topics, About or visibility writes
   were made in this maintenance refresh.
+
+
+## Installer lifecycle follow-up — local delivery complete
+
+This section supersedes the earlier implementation status above. The subsequent
+owner request authorized the legal/installer/menu repairs. It did not authorize
+publishing, repository extraction or a scored SEO audit. The fresh measurements
+and exact local commit hashes are saved in
+[mt-stack-installer-parity.json](2026-10-25-mt-stack-installer-parity.json).
+
+Re-ran the required public inventory command and `gh repo view` for every public
+result, comparing all immutable IDs, names, full names, URLs, branches, archive
+states and fork flags with the existing registry. All ten public entries match;
+no additions, renames, deactivations or reactivations. Rechecked twenty private
+candidate/framework identities plus the private hub. The five active hub links
+remain public. The roadmap now includes the CPU-only Whisper owner and names
+all twenty private candidate/framework projects without active private links.
+Continuous-review membership and scorecard scores/histories are unchanged.
+
+Delivered changes are committed and merged locally in 24 application/setup
+owners, the shared framework and the hub. The hub restores shared aggregate
+multi-selection and nested configuration, with matching CLI installation,
+reconfiguration, detection, export and removal. Qualified component assignments
+preserve exact per-owner selections. Whole-plan validation precedes mutation.
+The original `installation_scripts` component/manifest integration remains
+compatible (43 retained checks passed).
+
+Nineteen private candidate installers and four public shared-support owners use
+the licensed, content-addressed generated subset. Window Count retains its
+compatible native adapter. A fresh support bootstrap needs no private download,
+sibling or prefilled cache; development overrides remain available. This is an
+installer-library distribution repair; owner-specific runtime, model, provider
+and desktop dependencies still need their own release review.
+
+Phrase Automation retains the full MIT grant and a separate compatible
+DISCLAIMER.md, with its private visibility preserved. No user Notes data was
+changed. Other installer repairs are backed by saved public regressions:
+
+| Demonstrated failure | Delivered correction and verification |
+| --- | --- |
+| Unknown selections reached core setup | Complete parser and shared converted-ID validation before core effects. |
+| Strict Bash cancellation exited unsuccessfully | Guarded terminal return capture; real PTY cancellation/install/removal checks. |
+| Phrase captured menu output as IDs | Shared ready-array plan; accepted menu actions match the CLI. |
+| Log pipes hid TTY menus and allowed defaults to run | Plan before piping output; cancellation skips deployment and power intent. |
+| Export truncated redirected caller output | Existing-stream export; preserved-prefix JSON regression. |
+| Detector diagnostics polluted JSON/state protocol | Detector stderr routing with preserved exit status. |
+| Status previews built helpers during discovery | Existing-binary query paths; fresh-home tool traps prove no build effects. |
+| Native adapters accepted conflicting selectors or drifted in state spelling | Complete grammar/installed-absent contract, state-preservation and CLI/menu parity fixtures. |
+
+The framework retained suite passed 215 tests. The hub's eight-check runner,
+focused owner suites, public terminal fixtures and generated-file provenance
+checks passed. Every root README now documents its public forms, useful inputs,
+framework resolution, empty/core-only behavior and removal limits. Receipt-only
+removal is documented where an owner has no reversible callback. Two unrelated
+live README drafts were retained and their original bytes archived in their
+task checkouts; their contents were not committed as this work.
+
+The hub parser returns a selector and converted argument tuple; public dispatch
+forwards it unchanged. Shared operations own validation/action execution. The
+framework parser returns converted mode/config/auth and ready ID arrays; the
+selection planner emits install/remove/cancel with ready apply/uninstall arrays.
+Equivalent membership validation, selection planning and execution are shared
+by menu and CLI paths. Native adapters preserve their own configuration owners.
+
+This is isolated installer verification, not a fresh full OS/desktop VM audit.
+LUKS checks were static; no real power helper or live extension-code reload ran.
+The full Codex build was mocked. The focused Phrase installer suite passed;
+four earlier unrelated Notes architecture assertions are not claimed repaired.
+No model/evaluation prompt changes were made. Earlier VM results remain bound
+to the earlier revisions described above.
+
+GitHub's current private-hub default head was read again and is recorded in the
+JSON. Its remote default branch differs from local `master`; this task did not
+change either setting. The existing private-snapshot history blocker remains.
+All new implementation/documentation commits remain local. No push, publication,
+visibility change, history rewrite, profile/About/topic write, directory
+submission, CI/site addition or enrollment was performed. No new SEO score is
+claimed. Once a reviewed safe release is authorized and published, remeasure
+its actual published README, metadata and default-branch graph under the full
+SEO workflow.
