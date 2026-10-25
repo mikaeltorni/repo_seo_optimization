@@ -1,0 +1,858 @@
+{
+  "checked_on": "2026-10-25",
+  "scope": "private local installer maintenance evidence; no scored SEO round",
+  "inventory_reconciliation": {
+    "additions": [],
+    "renames": [],
+    "deactivations": [],
+    "reactivations": []
+  },
+  "verified_public_inventory": [
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "GNOME Shell extension that shows per-app window counts on taskbar icons for the current workspace and each icon's monitor.",
+      "id": "R_kgDOS32qVA",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "linux_taskbar_window_count",
+      "nameWithOwner": "mikaeltorni/linux_taskbar_window_count",
+      "url": "https://github.com/mikaeltorni/linux_taskbar_window_count"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "Linux Automatic Window Tiling is a GNOME Shell extension for shortcut-driven tiling of same-application windows or all eligible windows.",
+      "id": "R_kgDOSyUGBQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "linux_automatic_window_tiling",
+      "nameWithOwner": "mikaeltorni/linux_automatic_window_tiling",
+      "url": "https://github.com/mikaeltorni/linux_automatic_window_tiling"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "Linux Taskbar Monitor is a standalone Ubuntu 24.04 taskbar system monitor for GNOME Shell 46.",
+      "id": "R_kgDOStN3Ow",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "linux_taskbar_monitor",
+      "nameWithOwner": "mikaeltorni/linux_taskbar_monitor",
+      "url": "https://github.com/mikaeltorni/linux_taskbar_monitor"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "Programming Prompts is a prompt library that provides reusable AI coding-agent prompts and engineering guidance for Codex and Claude Code users.",
+      "id": "R_kgDOOL21WQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "programming_prompts",
+      "nameWithOwner": "mikaeltorni/programming_prompts",
+      "url": "https://github.com/mikaeltorni/programming_prompts"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "description": "Personal fork of OpenAI Codex CLI, a locally running terminal coding agent for software developers.",
+      "id": "R_kgDOUma1Iw",
+      "isArchived": false,
+      "isFork": true,
+      "isPrivate": false,
+      "name": "codex",
+      "nameWithOwner": "mikaeltorni/codex",
+      "url": "https://github.com/mikaeltorni/codex"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "prompt_challenge_generator is a Python CLI that generates prompt engineering challenges with injection-resistant test cases and promptfoo assets for prompt engineers.",
+      "id": "R_kgDOQLCOog",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "prompt_challenge_generator",
+      "nameWithOwner": "mikaeltorni/prompt_challenge_generator",
+      "url": "https://github.com/mikaeltorni/prompt_challenge_generator"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "coding_tools is a local AI git commit message generator that writes conventional commits from diffs for developers.",
+      "id": "R_kgDOOLbY0A",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "coding_tools",
+      "nameWithOwner": "mikaeltorni/coding_tools",
+      "url": "https://github.com/mikaeltorni/coding_tools"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "description": "Prompt Engineering for Software Development is a research repository that evaluates prompt engineering for software development with a multi-agent LLM system for software teams.",
+      "id": "R_kgDONyJUHA",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "prompt_engineering_for_software_development",
+      "nameWithOwner": "mikaeltorni/prompt_engineering_for_software_development",
+      "url": "https://github.com/mikaeltorni/prompt_engineering_for_software_development"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "luna_prompts_contest_solutions is a prompt reference that documents LunaPrompts contest solutions for people learning prompt engineering.",
+      "id": "R_kgDOQLUEAw",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "luna_prompts_contest_solutions",
+      "nameWithOwner": "mikaeltorni/luna_prompts_contest_solutions",
+      "url": "https://github.com/mikaeltorni/luna_prompts_contest_solutions"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "FluxImageGenerationAgentSystem is a Python FLUX.1 text-to-image agent that orchestrates local diffusion generation for developers with NVIDIA GPUs.",
+      "id": "R_kgDOPDlhWQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": false,
+      "name": "FluxImageGenerationAgentSystem",
+      "nameWithOwner": "mikaeltorni/FluxImageGenerationAgentSystem",
+      "url": "https://github.com/mikaeltorni/FluxImageGenerationAgentSystem"
+    }
+  ],
+  "verified_private_candidates_and_framework": [
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOSwWM-A",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_installations_setup",
+      "nameWithOwner": "mikaeltorni/linux_installations_setup",
+      "url": "https://github.com/mikaeltorni/linux_installations_setup"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOSwWN8A",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_configuration_setup",
+      "nameWithOwner": "mikaeltorni/linux_configuration_setup",
+      "url": "https://github.com/mikaeltorni/linux_configuration_setup"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOS_kBhQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_hotkey_window_tools",
+      "nameWithOwner": "mikaeltorni/linux_hotkey_window_tools",
+      "url": "https://github.com/mikaeltorni/linux_hotkey_window_tools"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "feat/super-up-only-tile"
+      },
+      "description": "",
+      "id": "R_kgDOTaSqkw",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_monitor_window_hotkeys",
+      "nameWithOwner": "mikaeltorni/linux_monitor_window_hotkeys",
+      "url": "https://github.com/mikaeltorni/linux_monitor_window_hotkeys"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOSuZUkQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_hotkey_setup",
+      "nameWithOwner": "mikaeltorni/linux_hotkey_setup",
+      "url": "https://github.com/mikaeltorni/linux_hotkey_setup"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "description": "",
+      "id": "R_kgDOS9TFRg",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_workspaces_setup",
+      "nameWithOwner": "mikaeltorni/linux_workspaces_setup",
+      "url": "https://github.com/mikaeltorni/linux_workspaces_setup"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "description": "",
+      "id": "R_kgDOU-z5AQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_task_workspaces",
+      "nameWithOwner": "mikaeltorni/linux_task_workspaces",
+      "url": "https://github.com/mikaeltorni/linux_task_workspaces"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOTApu4g",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_lmstudio_local_agents",
+      "nameWithOwner": "mikaeltorni/linux_lmstudio_local_agents",
+      "url": "https://github.com/mikaeltorni/linux_lmstudio_local_agents"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOSv7CLw",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_programming_setup",
+      "nameWithOwner": "mikaeltorni/linux_programming_setup",
+      "url": "https://github.com/mikaeltorni/linux_programming_setup"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOS26I2A",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "claude_code_status_bar",
+      "nameWithOwner": "mikaeltorni/claude_code_status_bar",
+      "url": "https://github.com/mikaeltorni/claude_code_status_bar"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOTMf8nw",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_taskbar_agentic_coding_cli_status_bar",
+      "nameWithOwner": "mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar",
+      "url": "https://github.com/mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "description": "Linux Codex and Claude Code Setup is a Linux CLI installer for developers who need isolated accounts, selectable Codex sources, and programming-prompts plugins.",
+      "id": "R_kgDOTAr_kw",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_codex_claude_code_setup",
+      "nameWithOwner": "mikaeltorni/linux_codex_claude_code_setup",
+      "url": "https://github.com/mikaeltorni/linux_codex_claude_code_setup"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOS_hlpQ",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_kitty_terminal_description",
+      "nameWithOwner": "mikaeltorni/linux_kitty_terminal_description",
+      "url": "https://github.com/mikaeltorni/linux_kitty_terminal_description"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents.",
+      "id": "R_kgDOS_lGWA",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_codex_claude_code_tts_announcements",
+      "nameWithOwner": "mikaeltorni/linux_codex_claude_code_tts_announcements",
+      "url": "https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "Lightweight GNOME Shell focused-window outline",
+      "id": "R_kgDOUks40g",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_window_selection_indicator",
+      "nameWithOwner": "mikaeltorni/linux_window_selection_indicator",
+      "url": "https://github.com/mikaeltorni/linux_window_selection_indicator"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOTIZmKw",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_luks_configuration",
+      "nameWithOwner": "mikaeltorni/linux_luks_configuration",
+      "url": "https://github.com/mikaeltorni/linux_luks_configuration"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOSlSPLA",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "agent_command_center",
+      "nameWithOwner": "mikaeltorni/agent_command_center",
+      "url": "https://github.com/mikaeltorni/agent_command_center"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOQly0aA",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "phrase_automation",
+      "nameWithOwner": "mikaeltorni/phrase_automation",
+      "url": "https://github.com/mikaeltorni/phrase_automation"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOTDUITg",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_whisper_speech_to_text",
+      "nameWithOwner": "mikaeltorni/linux_whisper_speech_to_text",
+      "url": "https://github.com/mikaeltorni/linux_whisper_speech_to_text"
+    },
+    {
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "description": "",
+      "id": "R_kgDOS_sumg",
+      "isArchived": false,
+      "isFork": false,
+      "isPrivate": true,
+      "name": "linux_installation_scripts_functions",
+      "nameWithOwner": "mikaeltorni/linux_installation_scripts_functions",
+      "url": "https://github.com/mikaeltorni/linux_installation_scripts_functions"
+    }
+  ],
+  "hub": {
+    "defaultBranchRef": {
+      "name": "feat/mt_stack_public-linux-stack"
+    },
+    "description": "",
+    "id": "R_kgDOVTyryw",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": true,
+    "name": "mt_stack",
+    "nameWithOwner": "mikaeltorni/mt_stack",
+    "url": "https://github.com/mikaeltorni/mt_stack"
+  },
+  "published_hub_head": {
+    "sha": "00c0c157c4e4a0e86aadde8450f4d150e5e133e5",
+    "date": "2026-10-22T16:37:41Z",
+    "subject": "docs: document stack usage and Codex fork differences"
+  },
+  "local_deliveries": [
+    {
+      "name": "linux_installations_setup",
+      "hash": "46b73952ce6be6988ab57d85d75fc5b781f16cec",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "46b73952ce6be6988ab57d85d75fc5b781f16cec",
+      "current_live_tip": "7ee025c16f08370811cddce8a9f484072862516b"
+    },
+    {
+      "name": "linux_configuration_setup",
+      "hash": "143311edc9fcd2075f68995e02877a0d6afd0790",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "143311edc9fcd2075f68995e02877a0d6afd0790",
+      "current_live_tip": "a92210369359a2ff60b0fdc2de8ef87fdffb787e"
+    },
+    {
+      "name": "linux_hotkey_window_tools",
+      "hash": "bd318a0b8d9c1ae536a79c6be4256e54ba8d1de8",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "bd318a0b8d9c1ae536a79c6be4256e54ba8d1de8",
+      "current_live_tip": "d66abec61c29a6f85caa51194c262d560c89a022"
+    },
+    {
+      "name": "linux_monitor_window_hotkeys",
+      "hash": "478ec4f547c138f673224a23e3a095a7e80eb0e5",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "06f8c649b2c13c9e832e6719897db8661930a5a6",
+      "current_live_tip": "25862d824e35dd1019ebbb52765adb7236ce0edb"
+    },
+    {
+      "name": "linux_hotkey_setup",
+      "hash": "b093d9d6af6c073915b89f8fc5ada94fed9a35dc",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "b093d9d6af6c073915b89f8fc5ada94fed9a35dc",
+      "current_live_tip": "c81034ef007e1d7352d2bee9ffcde8d9f07b3e67"
+    },
+    {
+      "name": "linux_workspaces_setup",
+      "hash": "3d5805916be9c94313a678529a255b6237724bab",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "3d5805916be9c94313a678529a255b6237724bab",
+      "current_live_tip": "d4f95e1356b53572302ba66967d79363ba7f107a"
+    },
+    {
+      "name": "linux_task_workspaces",
+      "hash": "bfb78ea710687d0d986988ac0a38f927fbf0c1d0",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "bfb78ea710687d0d986988ac0a38f927fbf0c1d0",
+      "current_live_tip": "7bd76c7e7c3b0187581e69805491305f0919916c"
+    },
+    {
+      "name": "linux_lmstudio_local_agents",
+      "hash": "0944f8e494440ec7c873c23de1bae6dc3a2d6a56",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "0944f8e494440ec7c873c23de1bae6dc3a2d6a56",
+      "current_live_tip": "21c3995662237e6d7470f2cce114e15303333aa4"
+    },
+    {
+      "name": "linux_programming_setup",
+      "hash": "5e6a604e94d8ea05c59dbc9f8b1458c709d7dc47",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "5e6a604e94d8ea05c59dbc9f8b1458c709d7dc47",
+      "current_live_tip": "c5d7a6ee78ecff9b30aac114a1adecbe89ee9b98"
+    },
+    {
+      "name": "claude_code_status_bar",
+      "hash": "95de341cbb437e1340d7ea454d349bf251fde604",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "95de341cbb437e1340d7ea454d349bf251fde604",
+      "current_live_tip": "ba6e64396a11e9dd69ad6b44065a261a04a300ce"
+    },
+    {
+      "name": "linux_taskbar_agentic_coding_cli_status_bar",
+      "hash": "396239f73fa5d2b88ab59fd4d4e5fc50bec74c6c",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "396239f73fa5d2b88ab59fd4d4e5fc50bec74c6c",
+      "current_live_tip": "d155018d07ab8d7897f950ea843bc46c9f15b05d"
+    },
+    {
+      "name": "linux_codex_claude_code_setup",
+      "hash": "1bf933e4ea3bbfd25abbc9a377bb170eaa6477aa",
+      "status": "delivered",
+      "user_draft_preserved": true,
+      "current_task_tip": "1bf933e4ea3bbfd25abbc9a377bb170eaa6477aa",
+      "current_live_tip": "cb9cf79a884b026521ddd01b09ba671a87410ab6"
+    },
+    {
+      "name": "linux_kitty_terminal_description",
+      "hash": "411d1ba13a8455e0b821a23a56500a219e60d7e9",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "411d1ba13a8455e0b821a23a56500a219e60d7e9",
+      "current_live_tip": "e2604f1688692da876ec47954179495e888405ba"
+    },
+    {
+      "name": "linux_codex_claude_code_tts_announcements",
+      "hash": "a258a1fdaae384cd91bee9b230ca6c5694de1ad0",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "a258a1fdaae384cd91bee9b230ca6c5694de1ad0",
+      "current_live_tip": "c931815780b8357bf02c2cf683e6d5145ca5839c"
+    },
+    {
+      "name": "linux_window_selection_indicator",
+      "hash": "c93f3c6f3daf3f013406ddbffbe6d1f7a48a5e85",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "c93f3c6f3daf3f013406ddbffbe6d1f7a48a5e85",
+      "current_live_tip": "d91e47797d8a8608cde7b033870bb69ed22cbd33"
+    },
+    {
+      "name": "linux_luks_configuration",
+      "hash": "ccf84472d29a6b5ec331447eba0b6d14059ca793",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "ccf84472d29a6b5ec331447eba0b6d14059ca793",
+      "current_live_tip": "2b3477ed25a2e4339e19bb2745019380c5d26808"
+    },
+    {
+      "name": "agent_command_center",
+      "hash": "a7e752850dee0adf46088ce96d7f49b1f4ee2cb8",
+      "status": "delivered",
+      "user_draft_preserved": true,
+      "current_task_tip": "a7e752850dee0adf46088ce96d7f49b1f4ee2cb8",
+      "current_live_tip": "0b5fb099e3ddc400212638ebd28cc7c767c41692"
+    },
+    {
+      "name": "phrase_automation",
+      "hash": "6f9dbc2953dc8f9f26705124809d2b745f73ae01",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "6f9dbc2953dc8f9f26705124809d2b745f73ae01",
+      "current_live_tip": "4f723c529b7ca3a9b09c09d0034ad2b226e01b2b"
+    },
+    {
+      "name": "linux_whisper_speech_to_text",
+      "hash": "0e86995f9ca1f9e7ee1aa99843d169aa7c5f7e94",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "0e86995f9ca1f9e7ee1aa99843d169aa7c5f7e94",
+      "current_live_tip": "a99c212034a081f72136f2203ccc36b265f57dd9"
+    },
+    {
+      "name": "programming_prompts",
+      "hash": "dd93c7ffb8859c0cb8a8a1a81eff3ab0eeff1c6d",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "dd93c7ffb8859c0cb8a8a1a81eff3ab0eeff1c6d",
+      "current_live_tip": "b789bc29c75ef7b64355dbed830c4cf95a72418c"
+    },
+    {
+      "name": "codex",
+      "hash": "3db4a579c69f7f78031e080b2f7a3dd6ddfb008f",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "3db4a579c69f7f78031e080b2f7a3dd6ddfb008f",
+      "current_live_tip": "8d665dc99b14a15b182aa1e1a2bde1649442dc30"
+    },
+    {
+      "name": "linux_automatic_window_tiling",
+      "hash": "0834341504a7965ffc0dc57832fa09c3d6320471",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "0834341504a7965ffc0dc57832fa09c3d6320471",
+      "current_live_tip": "4fa994a48bfe56f78ee9c5327caa418085425d42"
+    },
+    {
+      "name": "linux_taskbar_window_count",
+      "hash": "22de0613db368a6bdd2fda0e56a812e82e8bce16",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "22de0613db368a6bdd2fda0e56a812e82e8bce16",
+      "current_live_tip": "5b2e7e341a245a9ee8b27426447ed042a820b8bf"
+    },
+    {
+      "name": "linux_taskbar_monitor",
+      "hash": "d99e4f81a19b77733eb8698e0eca3f2c15c66823",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "d99e4f81a19b77733eb8698e0eca3f2c15c66823",
+      "current_live_tip": "df7be93117524cbdb8baad9d34123cba95563bec"
+    },
+    {
+      "name": "linux_installation_scripts_functions",
+      "hash": "fef884167c6b5ccb8853ce415b6c21af80f4faf5",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "fef884167c6b5ccb8853ce415b6c21af80f4faf5",
+      "current_live_tip": "890a236c5c0f16abc14a4fd010d63172e88db7c5"
+    },
+    {
+      "name": "mt_stack",
+      "hash": "499142600d8f01729859400f43112220085b5bb3",
+      "status": "delivered",
+      "user_draft_preserved": false,
+      "current_task_tip": "499142600d8f01729859400f43112220085b5bb3",
+      "current_live_tip": "f34a89f48bf472168fb52edc6be5a2067ad562d1"
+    }
+  ],
+  "support_deliveries": [
+    {
+      "name": "linux_installations_setup",
+      "status": "delivered",
+      "hash": "9f4e25ef8ae73f00426b68a82238d87f4f2b9bbf",
+      "wt": "/home/mk/projects/.worktrees/linux_installations_setup/linux_installations_setup_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_installations_setup"
+    },
+    {
+      "name": "linux_configuration_setup",
+      "status": "delivered",
+      "hash": "645c12139bdfd25220eb673dc252d869f9b474a2",
+      "wt": "/home/mk/projects/.worktrees/linux_configuration_setup/linux_configuration_setup_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_configuration_setup"
+    },
+    {
+      "name": "linux_hotkey_window_tools",
+      "status": "delivered",
+      "hash": "f61c5841acb44dbf7c47fed5a566ecbc64761029",
+      "wt": "/home/mk/projects/.worktrees/linux_hotkey_window_tools/linux_hotkey_window_tools_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_hotkey_window_tools"
+    },
+    {
+      "name": "linux_monitor_window_hotkeys",
+      "status": "delivered",
+      "hash": "577e7b1b8f082252e207a9332c6267d2acf675a0",
+      "wt": "/home/mk/projects/.worktrees/linux_monitor_window_hotkeys/linux_monitor_window_hotkeys_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_monitor_window_hotkeys"
+    },
+    {
+      "name": "linux_hotkey_setup",
+      "status": "delivered",
+      "hash": "7cafb180f83f5928a714f6783f22e09b1251a5f3",
+      "wt": "/home/mk/projects/.worktrees/linux_hotkey_setup/linux_hotkey_setup_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_hotkey_setup"
+    },
+    {
+      "name": "linux_workspaces_setup",
+      "status": "delivered",
+      "hash": "24d02fcb64d286c6103e245e1c8f9427da7e5a95",
+      "wt": "/home/mk/projects/.worktrees/linux_workspaces_setup/linux_workspaces_setup_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_workspaces_setup"
+    },
+    {
+      "name": "linux_task_workspaces",
+      "status": "delivered",
+      "hash": "28d16f0523e4ce1f673c5383fdd29164c60f279e",
+      "wt": "/home/mk/projects/.worktrees/linux_task_workspaces/linux_task_workspaces_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_task_workspaces"
+    },
+    {
+      "name": "linux_lmstudio_local_agents",
+      "status": "delivered",
+      "hash": "d1da92d258afd8dc3247c2f2e5d014b5af33e406",
+      "wt": "/home/mk/projects/.worktrees/linux_lmstudio_local_agents/linux_lmstudio_local_agents_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_lmstudio_local_agents"
+    },
+    {
+      "name": "linux_programming_setup",
+      "status": "delivered",
+      "hash": "fadf655de936d07a42081215ef126be23dc71bdc",
+      "wt": "/home/mk/projects/.worktrees/linux_programming_setup/linux_programming_setup_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_programming_setup"
+    },
+    {
+      "name": "claude_code_status_bar",
+      "status": "delivered",
+      "hash": "3b6b29724baad780bd8ff121d9fa1d5b43bfb7da",
+      "wt": "/home/mk/projects/.worktrees/claude_code_status_bar/claude_code_status_bar_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/claude_code_status_bar"
+    },
+    {
+      "name": "linux_taskbar_agentic_coding_cli_status_bar",
+      "status": "delivered",
+      "hash": "80391159e63da7ed428036ab35461631852fdc02",
+      "wt": "/home/mk/projects/.worktrees/linux_taskbar_agentic_coding_cli_status_bar/linux_taskbar_agentic_coding_cli_status_bar_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_taskbar_agentic_coding_cli_status_bar"
+    },
+    {
+      "name": "linux_codex_claude_code_setup",
+      "status": "delivered",
+      "hash": "5a4a4c7c9e786e10b9f78d144696aaaa42650b02",
+      "wt": "/home/mk/projects/.worktrees/linux_codex_claude_code_setup/linux_codex_claude_code_setup_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_codex_claude_code_setup"
+    },
+    {
+      "name": "linux_kitty_terminal_description",
+      "status": "delivered",
+      "hash": "9140d1894f3279e787ac58d60509c52bf214fdc6",
+      "wt": "/home/mk/projects/.worktrees/linux_kitty_terminal_description/linux_kitty_terminal_description_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_kitty_terminal_description"
+    },
+    {
+      "name": "linux_codex_claude_code_tts_announcements",
+      "status": "delivered",
+      "hash": "ab80f559e82a32dd0256dc3695f1b0e69ecb7e13",
+      "wt": "/home/mk/projects/.worktrees/linux_codex_claude_code_tts_announcements/linux_codex_claude_code_tts_announcements_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_codex_claude_code_tts_announcements"
+    },
+    {
+      "name": "linux_window_selection_indicator",
+      "status": "delivered",
+      "hash": "c9af04f1c52645f999ee8d92f5f798209dca618b",
+      "wt": "/home/mk/projects/.worktrees/linux_window_selection_indicator/linux_window_selection_indicator_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_window_selection_indicator"
+    },
+    {
+      "name": "linux_luks_configuration",
+      "status": "delivered",
+      "hash": "39db474996db8897af0ff2661a386a43540fea40",
+      "wt": "/home/mk/projects/.worktrees/linux_luks_configuration/linux_luks_configuration_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_luks_configuration"
+    },
+    {
+      "name": "agent_command_center",
+      "status": "delivered",
+      "hash": "5404132ec2cd86a7c575a79d0f93f37f8923b6d3",
+      "wt": "/home/mk/projects/.worktrees/agent_command_center/agent_command_center_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/agent_command_center"
+    },
+    {
+      "name": "phrase_automation",
+      "status": "delivered",
+      "hash": "8255ac82d9ab617ab155dd2e62d5d75bff52a737",
+      "wt": "/home/mk/projects/.worktrees/phrase_automation/phrase_automation_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/phrase_automation"
+    },
+    {
+      "name": "linux_whisper_speech_to_text",
+      "status": "delivered",
+      "hash": "52c7cdc33cac9d836777d2e9b701c91c646dada1",
+      "wt": "/home/mk/projects/.worktrees/linux_whisper_speech_to_text/linux_whisper_speech_to_text_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_whisper_speech_to_text"
+    },
+    {
+      "name": "programming_prompts",
+      "status": "delivered",
+      "hash": "88682226bf90e05c22df730571ded374d485b953",
+      "wt": "/home/mk/projects/.worktrees/programming_prompts/programming_prompts_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/programming_prompts"
+    },
+    {
+      "name": "codex",
+      "status": "delivered",
+      "hash": "db7656cd8e9ac9246e8c5e8c5b8f2ddbdfdcd554",
+      "wt": "/home/mk/projects/.worktrees/codex/codex_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/codex"
+    },
+    {
+      "name": "linux_automatic_window_tiling",
+      "status": "delivered",
+      "hash": "ebea443c925c5cb98ae1cbfdcf2001bb8144f89b",
+      "wt": "/home/mk/projects/.worktrees/linux_automatic_window_tiling/linux_automatic_window_tiling_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_automatic_window_tiling"
+    },
+    {
+      "name": "linux_taskbar_monitor",
+      "status": "delivered",
+      "hash": "1486a5932214fed9b6ff27f7158e216a356905a3",
+      "wt": "/home/mk/projects/.worktrees/linux_taskbar_monitor/linux_taskbar_monitor_fix-standalone-installer-parity",
+      "live": "/home/mk/projects/linux_taskbar_monitor"
+    }
+  ],
+  "wrapper_followups": [
+    {
+      "name": "linux_installations_setup",
+      "hash": "c1dd72a74c46b431fdf6e790789c1d499ff8a607",
+      "status": "delivered"
+    },
+    {
+      "name": "linux_configuration_setup",
+      "hash": "38ab5af1e71dfd6d23db8beff81e8d24487c1a79",
+      "status": "delivered"
+    }
+  ],
+  "checks": {
+    "framework": {
+      "command": "python3 -m pytest -q",
+      "passed": 215,
+      "additional": [
+        "python3 tests/check_lifecycle_contract.py",
+        "python3 tests/check_menu_lifecycle.py",
+        "python3 tests/check_export_stream.py",
+        "python3 tests/check_support_export.py"
+      ]
+    },
+    "hub": {
+      "command": "bash tests/run_tests.sh",
+      "result": "all eight checks pass (fixture, syntax, admission, real terminal parity and lifecycle runners)"
+    },
+    "old_setup_chain": {
+      "command": "python3 -m pytest tests/test_component_detection.py tests/test_repository_manifest.py -q",
+      "passed": 43
+    },
+    "owner_regressions": {
+      "commands": [
+        "python3 tests/check_standalone_support.py",
+        "python3 tests/check_selection_export_stream.py",
+        "python3 tests/check_owner_menu.py where present",
+        "python3 tests/check_component_contract.py for public shared owners",
+        "python3 scripts/install/check_component_contract.py for Codex",
+        "python3 scripts/install/check_install_fork.py",
+        "python3 tests/check_installer_lifecycle.py for Task Workspaces",
+        "python3 tests/check_menu_cli_parity.py for Window Count"
+      ],
+      "result": "saved isolated regressions and affected retained suites pass; LUKS owner uses static checks only"
+    },
+    "status_bar": {
+      "commands": [
+        "cargo test --locked --test deploy",
+        "bash tests/test_install.sh"
+      ],
+      "result": "18 Rust deployment checks and 101 isolated installer assertions pass"
+    },
+    "documentation": {
+      "command": "python3 tmp/verify_final_docs.py (retained hub task checkout)",
+      "result": "24 owner READMEs plus framework/hub interface, legal and publication boundaries pass"
+    }
+  },
+  "limitations": [
+    "No new full OS/desktop VM run; LUKS static only",
+    "Native Codex build mocked; existing separate Tiling/TWS/Window Count native helper builds recorded in task logs",
+    "No live extension-code deployment or host power helper invocation",
+    "Four previously observed Phrase Notes architecture failures are outside the focused installer suite; full application suite is not claimed green",
+    "No remote writes, visibility changes, history cleanup, model calls or continuous-review enrollment"
+  ]
+}
