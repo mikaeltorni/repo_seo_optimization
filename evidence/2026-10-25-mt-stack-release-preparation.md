@@ -150,3 +150,39 @@ submission, CI/site addition or enrollment was performed. No new SEO score is
 claimed. Once a reviewed safe release is authorized and published, remeasure
 its actual published README, metadata and default-branch graph under the full
 SEO workflow.
+
+
+### Final original-chain discovery repair
+
+The final audit found that the original orchestrator's source probe recognized
+only the literal `component_main` name. Owners using the complete shared early
+router were therefore treated as atomic, even though they exposed the same safe
+component commands. Saved `tests/check_router_discovery.py` first reproduced the
+wrong public `cs_discover_and_select` result for routed and delegated wrappers.
+The focused validator repair (`2913687`) recognizes `isc_route_readonly_args`
+alongside the legacy entrypoint; docs (`1658a38`) explain the compatibility
+boundary. Both commits are merged into local `installation_scripts/master`.
+
+The same public regression now preserves exact IDs/default selections for routed,
+delegated and legacy fixtures and proves atomic installers are never probed.
+All 43 retained component/manifest tests passed again (8.54s). All nineteen real
+private owner wrappers are recognized by a separate static discovery check;
+none of those installers, including LUKS, was executed. The original README
+draft remains byte-for-byte intact ahead of the new section; unrelated dependency
+and manifest drafts remain uncommitted. Hub migration commit `cdf0d25` records
+this final integration evidence.
+
+Final verification after the interruption/resume completed successfully: the
+framework retained suite passed 215 tests (13.70s), the hub terminal/lifecycle
+runner passed, and the original-chain checks above passed. The completion audit
+inspected 27 delivered project/framework/hub/orchestrator task tips, 24 exact
+support packages, root READMEs, legal text and preserved user drafts. Its results
+and current commit hashes are embedded in the private JSON evidence. No full
+OS/desktop VM or LUKS execution is implied by these isolated checks.
+
+The mandatory inventory query and every public `gh repo view` were repeated
+before this supplementary maintenance commit. All ten public identities and
+registry fields still match: zero additions, renames, deactivations or
+reactivations. The hub and Phrase Automation remain private. Scores, round
+histories and continuous-review membership remain unchanged. This refresh does
+not publish, enroll, or score the hub.
