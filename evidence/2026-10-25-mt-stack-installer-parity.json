@@ -578,7 +578,7 @@
       "status": "delivered",
       "user_draft_preserved": false,
       "current_task_tip": "dd93c7ffb8859c0cb8a8a1a81eff3ab0eeff1c6d",
-      "current_live_tip": "b789bc29c75ef7b64355dbed830c4cf95a72418c"
+      "current_live_tip": "fabe97f8683046749d53ab3fd7de346694eff9e7"
     },
     {
       "name": "codex",
@@ -625,8 +625,8 @@
       "hash": "499142600d8f01729859400f43112220085b5bb3",
       "status": "delivered",
       "user_draft_preserved": false,
-      "current_task_tip": "499142600d8f01729859400f43112220085b5bb3",
-      "current_live_tip": "f34a89f48bf472168fb52edc6be5a2067ad562d1"
+      "current_task_tip": "cdf0d258259e18272804a359b20aef398d8237b9",
+      "current_live_tip": "c384cb725a71f33c5d7f70cdf326f05c8245fcd6"
     }
   ],
   "support_deliveries": [
@@ -854,5 +854,293 @@
     "No live extension-code deployment or host power helper invocation",
     "Four previously observed Phrase Notes architecture failures are outside the focused installer suite; full application suite is not claimed green",
     "No remote writes, visibility changes, history cleanup, model calls or continuous-review enrollment"
-  ]
+  ],
+  "phrase_visibility": {
+    "defaultBranchRef": {
+      "name": "master"
+    },
+    "description": "",
+    "id": "R_kgDOQly0aA",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": true,
+    "name": "phrase_automation",
+    "nameWithOwner": "mikaeltorni/phrase_automation",
+    "url": "https://github.com/mikaeltorni/phrase_automation"
+  },
+  "original_orchestrator_followup": {
+    "source_commit": "2913687",
+    "documentation_commit": "1658a38",
+    "task_tip": "1658a38bda1d1f17cf851247964cc57396d46490",
+    "live_tip": "b66cd0e668058896ddf59587f2ac233069dc9656",
+    "baseline": "public cs_discover_and_select classified router and delegated-router owners as atomic; legacy fixture remained aware",
+    "regression_command": "python3 tests/check_router_discovery.py",
+    "result": "pass: component IDs/default selections retained for router/delegated/legacy fixtures; no atomic installer probe; no child effects",
+    "retained_command": "python3 -m pytest tests/test_component_detection.py tests/test_repository_manifest.py -q",
+    "retained_result": "43 passed in 8.54s",
+    "actual_owner_static_discovery": {
+      "linux_installations_setup": true,
+      "linux_configuration_setup": true,
+      "linux_hotkey_window_tools": true,
+      "linux_monitor_window_hotkeys": true,
+      "linux_hotkey_setup": true,
+      "linux_workspaces_setup": true,
+      "linux_task_workspaces": true,
+      "linux_lmstudio_local_agents": true,
+      "linux_programming_setup": true,
+      "claude_code_status_bar": true,
+      "linux_taskbar_agentic_coding_cli_status_bar": true,
+      "linux_codex_claude_code_setup": true,
+      "linux_kitty_terminal_description": true,
+      "linux_codex_claude_code_tts_announcements": true,
+      "linux_window_selection_indicator": true,
+      "linux_luks_configuration": true,
+      "agent_command_center": true,
+      "phrase_automation": true,
+      "linux_whisper_speech_to_text": true
+    },
+    "user_draft": "Original live README draft preserved byte-for-byte before the new documentation section; unrelated dependency/manifest drafts remain uncommitted"
+  },
+  "completion_audit": {
+    "requirements": {
+      "phrase_mit_and_disclaimer": "full grant and saved legal-text check pass; visibility separately verified private",
+      "private_framework_bootstrap": "24 exact packages (19 private owners, four public owners and hub) verified against framework exporter; native Window Count adapter retained",
+      "hub_admission_policy": "AGENTS.md contract present",
+      "shared_multiselection_and_cli_parity": "hub real-PTY and stateful lifecycle checks pass; same owner ID/action executor",
+      "uniform_install_and_removal": "24 owner lifecycle interfaces, native adapters and retained owner regressions delivered",
+      "original_setup_chain": "public aggregate router/delegated/legacy fixture and 43 retained checks pass; all 19 real owner wrappers statically recognized",
+      "documentation": "27 root READMEs plus hub MIGRATION delivered; original drafts preserved",
+      "local_delivery": "27 task tips delivered; monitor actual default also contains its task tip",
+      "publication": "no publication authorized; hub/private candidates remain excluded; historical snapshot blocker retained"
+    },
+    "delivered": [
+      {
+        "name": "linux_installations_setup",
+        "task_tip": "46b73952ce6be6988ab57d85d75fc5b781f16cec",
+        "live_tip": "7ee025c16f08370811cddce8a9f484072862516b",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_configuration_setup",
+        "task_tip": "143311edc9fcd2075f68995e02877a0d6afd0790",
+        "live_tip": "a92210369359a2ff60b0fdc2de8ef87fdffb787e",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_hotkey_window_tools",
+        "task_tip": "bd318a0b8d9c1ae536a79c6be4256e54ba8d1de8",
+        "live_tip": "d66abec61c29a6f85caa51194c262d560c89a022",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_monitor_window_hotkeys",
+        "task_tip": "06f8c649b2c13c9e832e6719897db8661930a5a6",
+        "live_tip": "25862d824e35dd1019ebbb52765adb7236ce0edb",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_hotkey_setup",
+        "task_tip": "b093d9d6af6c073915b89f8fc5ada94fed9a35dc",
+        "live_tip": "c81034ef007e1d7352d2bee9ffcde8d9f07b3e67",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_workspaces_setup",
+        "task_tip": "3d5805916be9c94313a678529a255b6237724bab",
+        "live_tip": "d4f95e1356b53572302ba66967d79363ba7f107a",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_task_workspaces",
+        "task_tip": "bfb78ea710687d0d986988ac0a38f927fbf0c1d0",
+        "live_tip": "7bd76c7e7c3b0187581e69805491305f0919916c",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_lmstudio_local_agents",
+        "task_tip": "0944f8e494440ec7c873c23de1bae6dc3a2d6a56",
+        "live_tip": "21c3995662237e6d7470f2cce114e15303333aa4",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_programming_setup",
+        "task_tip": "5e6a604e94d8ea05c59dbc9f8b1458c709d7dc47",
+        "live_tip": "c5d7a6ee78ecff9b30aac114a1adecbe89ee9b98",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "claude_code_status_bar",
+        "task_tip": "95de341cbb437e1340d7ea454d349bf251fde604",
+        "live_tip": "ba6e64396a11e9dd69ad6b44065a261a04a300ce",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_taskbar_agentic_coding_cli_status_bar",
+        "task_tip": "396239f73fa5d2b88ab59fd4d4e5fc50bec74c6c",
+        "live_tip": "d155018d07ab8d7897f950ea843bc46c9f15b05d",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_codex_claude_code_setup",
+        "task_tip": "1bf933e4ea3bbfd25abbc9a377bb170eaa6477aa",
+        "live_tip": "cb9cf79a884b026521ddd01b09ba671a87410ab6",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_kitty_terminal_description",
+        "task_tip": "411d1ba13a8455e0b821a23a56500a219e60d7e9",
+        "live_tip": "e2604f1688692da876ec47954179495e888405ba",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_codex_claude_code_tts_announcements",
+        "task_tip": "a258a1fdaae384cd91bee9b230ca6c5694de1ad0",
+        "live_tip": "c931815780b8357bf02c2cf683e6d5145ca5839c",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_window_selection_indicator",
+        "task_tip": "c93f3c6f3daf3f013406ddbffbe6d1f7a48a5e85",
+        "live_tip": "d91e47797d8a8608cde7b033870bb69ed22cbd33",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_luks_configuration",
+        "task_tip": "ccf84472d29a6b5ec331447eba0b6d14059ca793",
+        "live_tip": "2b3477ed25a2e4339e19bb2745019380c5d26808",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "agent_command_center",
+        "task_tip": "a7e752850dee0adf46088ce96d7f49b1f4ee2cb8",
+        "live_tip": "0b5fb099e3ddc400212638ebd28cc7c767c41692",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "phrase_automation",
+        "task_tip": "6f9dbc2953dc8f9f26705124809d2b745f73ae01",
+        "live_tip": "4f723c529b7ca3a9b09c09d0034ad2b226e01b2b",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_whisper_speech_to_text",
+        "task_tip": "0e86995f9ca1f9e7ee1aa99843d169aa7c5f7e94",
+        "live_tip": "a99c212034a081f72136f2203ccc36b265f57dd9",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "programming_prompts",
+        "task_tip": "dd93c7ffb8859c0cb8a8a1a81eff3ab0eeff1c6d",
+        "live_tip": "fabe97f8683046749d53ab3fd7de346694eff9e7",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "codex",
+        "task_tip": "3db4a579c69f7f78031e080b2f7a3dd6ddfb008f",
+        "live_tip": "8d665dc99b14a15b182aa1e1a2bde1649442dc30",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_automatic_window_tiling",
+        "task_tip": "0834341504a7965ffc0dc57832fa09c3d6320471",
+        "live_tip": "4fa994a48bfe56f78ee9c5327caa418085425d42",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_taskbar_window_count",
+        "task_tip": "22de0613db368a6bdd2fda0e56a812e82e8bce16",
+        "live_tip": "5b2e7e341a245a9ee8b27426447ed042a820b8bf",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": false
+      },
+      {
+        "name": "linux_taskbar_monitor",
+        "task_tip": "d99e4f81a19b77733eb8698e0eca3f2c15c66823",
+        "live_tip": "df7be93117524cbdb8baad9d34123cba95563bec",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "mt_stack",
+        "task_tip": "cdf0d258259e18272804a359b20aef398d8237b9",
+        "live_tip": "c384cb725a71f33c5d7f70cdf326f05c8245fcd6",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": true
+      },
+      {
+        "name": "linux_installation_scripts_functions",
+        "task_tip": "fef884167c6b5ccb8853ce415b6c21af80f4faf5",
+        "live_tip": "890a236c5c0f16abc14a4fd010d63172e88db7c5",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": false
+      },
+      {
+        "name": "installation_scripts",
+        "task_tip": "1658a38bda1d1f17cf851247964cc57396d46490",
+        "live_tip": "b66cd0e668058896ddf59587f2ac233069dc9656",
+        "source_clean": true,
+        "readme_delivered": true,
+        "support_verified": false
+      }
+    ],
+    "final_runs": {
+      "hub": "/home/mk/projects/.worktrees/mt_stack/mt_stack_fix-standalone-installer-parity/tmp/completion-hub-suite.log",
+      "framework": "/home/mk/projects/.worktrees/linux_installation_scripts_functions/linux_installation_scripts_functions_fix-standalone-installer-parity/tmp/completion-framework-suite.log",
+      "original_setup_chain": "/home/mk/projects/.worktrees/installation_scripts/installation_scripts_fix-standalone-installer-parity/tmp/completion-original-chain-suite.log"
+    },
+    "limitations": [
+      "LUKS static checks only; no fresh full OS/desktop VM install",
+      "Full native Codex build mocked; no claim of full application test coverage for unrelated Phrase Notes architecture failures",
+      "No live desktop mutation or power-helper execution; no repository publication/history cleanup"
+    ],
+    "private_seo_refresh": "This supplementary evidence update records the completed refresh; checker run recorded separately."
+  }
 }
