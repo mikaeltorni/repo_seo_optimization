@@ -207,3 +207,14 @@ owner passed the standalone installer lifecycle. A second isolated fixture
 served that owner from a local Git source and passed hub clone/reuse, component
 selection, detection, reconfiguration and removal. The hub fixture suite
 `bash tests/run_tests.sh` passed. These are local preparation checks.
+
+## Private Git folder counts publication on 2026-11-19
+
+The user authorized private publication of the standalone
+`mikaeltorni/linux_git_folder_counts` owner. GitHub reports private visibility,
+immutable ID `R_kgDOVznghw`, and default branch `master`. The verified initial
+push was `b218cb4`. The hub documents this status in `3096eaf`.
+
+Reconciled all ten public repository identities, branches, visibility, URLs,
+and archive and fork states. The public inventory and active review membership
+are unchanged.
