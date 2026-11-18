@@ -186,3 +186,24 @@ registry fields still match: zero additions, renames, deactivations or
 reactivations. The hub and Phrase Automation remain private. Scores, round
 histories and continuous-review membership remain unchanged. This refresh does
 not publish, enroll, or score the hub.
+
+## Git folder counts preparation on 2026-11-18
+
+Reconciled all 10 public repositories by immutable ID and verified visibility,
+default branch, archive/fork state and canonical URL. Continuous-review
+membership and scorecards are unchanged. The hub's GitHub repository still
+reports private visibility and remote default branch
+`feat/mt_stack_public-linux-stack`.
+
+The hub delivered its MIT/disclaimer initialization rule in `db09872` and
+documented the local `linux_git_folder_counts` owner in `914de4e`. Its GitHub
+endpoint returned HTTP 404 under the owner's authenticated account. The
+active registry continues to require an actual public repository ID.
+
+The owner passes `make check` with GTK 3/4 widgets under Xvfb, the GTK libraries
+bundled with the GitKraken Classic Snap, GNOME Files list and grid rows, Git-ref
+refresh, and installer lifecycle checks. A credential-free clone of the local
+owner passed the standalone installer lifecycle. A second isolated fixture
+served that owner from a local Git source and passed hub clone/reuse, component
+selection, detection, reconfiguration and removal. The hub fixture suite
+`bash tests/run_tests.sh` passed. These are local preparation checks.
