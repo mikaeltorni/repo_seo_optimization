@@ -22,3 +22,9 @@ install, and the hub's historical snapshot review remain pending.
 
 No public SEO scorecard round was performed. The published inventory and
 scorecard scores remain unchanged.
+
+A follow-up local checkpoint at hub docs commit `3c9c48e` records the
+Configuration Setup delegation delivered as `181bfb6`. The owner regression
+confirmed dispatch to a sibling Active Monitor Placement checkout and its
+77-check legacy suite passed with that checkout unavailable. The public
+inventory was rechecked and remained the same.
