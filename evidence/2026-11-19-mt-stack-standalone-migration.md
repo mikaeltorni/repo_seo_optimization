@@ -28,3 +28,11 @@ Configuration Setup delegation delivered as `181bfb6`. The owner regression
 confirmed dispatch to a sibling Active Monitor Placement checkout and its
 77-check legacy suite passed with that checkout unavailable. The public
 inventory was rechecked and remained the same.
+
+A subsequent disposable Ubuntu 24.04 QEMU/KVM check found that the LUKS
+owner formatted its blank 192 MiB fixture disk despite a missing format
+acknowledgement. The owner repaired the callback in `defa34f`. The VM
+regression passed missing-consent and wrong-device rejection, explicit
+installation, detection, reconfiguration, and receipt removal with data
+preserved. Local MT Stack docs commit `737da0e` records the evidence.
+The public inventory remained the same, and candidate registration is pending.
