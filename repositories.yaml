@@ -26,6 +26,7 @@ active_private_repositories:
   - linux_task_workspaces
   - linux_active_monitor_placement
   - linux_monitor_window_hotkeys
+  - linux_hotkey_setup
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -267,5 +268,17 @@ repositories:
     default_branch: feat/super-up-only-tile
     canonical_url: https://github.com/mikaeltorni/linux_monitor_window_hotkeys
     scorecard: scorecards/linux_monitor_window_hotkeys.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSuZUkQ
+    name: linux_hotkey_setup
+    full_name: mikaeltorni/linux_hotkey_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_hotkey_setup
+    scorecard: scorecards/linux_hotkey_setup.md
     continuous_seo_review: true
     rename_history: []
