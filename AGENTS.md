@@ -49,7 +49,7 @@ the public inventory by being reviewed.
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-10-21 and must be
+continuous SEO review. It was checked against GitHub on 2026-11-25 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -70,13 +70,23 @@ changes.
 
 This table mirrors `active_private_repositories` in `repositories.yaml`.
 Private repositories receive continuous SEO review only after an explicit
-owner request. It was checked against GitHub on 2026-10-21.
+owner request. It was checked against GitHub on 2026-11-25.
 
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
 | `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
 | `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
+| `linux_installations_setup` | `master` | `scorecards/linux_installations_setup.md` |
+| `linux_configuration_setup` | `master` | `scorecards/linux_configuration_setup.md` |
+| `linux_task_workspaces` | `main` | `scorecards/linux_task_workspaces.md` |
+| `linux_active_monitor_placement` | `feat/linux_active_monitor_placement_standalone-placement` | `scorecards/linux_active_monitor_placement.md` |
+| `linux_monitor_window_hotkeys` | `feat/super-up-only-tile` | `scorecards/linux_monitor_window_hotkeys.md` |
+| `linux_hotkey_setup` | `master` | `scorecards/linux_hotkey_setup.md` |
+| `linux_workspaces_setup` | `main` | `scorecards/linux_workspaces_setup.md` |
+| `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
+| `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
+| `linux_window_selection_indicator` | `master` | `scorecards/linux_window_selection_indicator.md` |
 
 ## Inactive repositories retained for history
 

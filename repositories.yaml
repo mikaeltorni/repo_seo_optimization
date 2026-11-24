@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-11-19
+inventory_checked_on: 2026-11-25
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -21,6 +21,16 @@ active_private_repositories:
   - scripts
   - linux_codex_claude_code_setup
   - linux_codex_claude_code_tts_announcements
+  - linux_installations_setup
+  - linux_configuration_setup
+  - linux_task_workspaces
+  - linux_active_monitor_placement
+  - linux_monitor_window_hotkeys
+  - linux_hotkey_setup
+  - linux_workspaces_setup
+  - linux_hotkey_window_tools
+  - linux_programming_setup
+  - linux_window_selection_indicator
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -202,5 +212,125 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_taskbar_monitor
     scorecard: scorecards/linux_taskbar_monitor.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSwWM-A
+    name: linux_installations_setup
+    full_name: mikaeltorni/linux_installations_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_installations_setup
+    scorecard: scorecards/linux_installations_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSwWN8A
+    name: linux_configuration_setup
+    full_name: mikaeltorni/linux_configuration_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_configuration_setup
+    scorecard: scorecards/linux_configuration_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOU-z5AQ
+    name: linux_task_workspaces
+    full_name: mikaeltorni/linux_task_workspaces
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/linux_task_workspaces
+    scorecard: scorecards/linux_task_workspaces.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOV0UyUg
+    name: linux_active_monitor_placement
+    full_name: mikaeltorni/linux_active_monitor_placement
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: feat/linux_active_monitor_placement_standalone-placement
+    canonical_url: https://github.com/mikaeltorni/linux_active_monitor_placement
+    scorecard: scorecards/linux_active_monitor_placement.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOTaSqkw
+    name: linux_monitor_window_hotkeys
+    full_name: mikaeltorni/linux_monitor_window_hotkeys
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: feat/super-up-only-tile
+    canonical_url: https://github.com/mikaeltorni/linux_monitor_window_hotkeys
+    scorecard: scorecards/linux_monitor_window_hotkeys.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSuZUkQ
+    name: linux_hotkey_setup
+    full_name: mikaeltorni/linux_hotkey_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_hotkey_setup
+    scorecard: scorecards/linux_hotkey_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS9TFRg
+    name: linux_workspaces_setup
+    full_name: mikaeltorni/linux_workspaces_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/linux_workspaces_setup
+    scorecard: scorecards/linux_workspaces_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS_kBhQ
+    name: linux_hotkey_window_tools
+    full_name: mikaeltorni/linux_hotkey_window_tools
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_hotkey_window_tools
+    scorecard: scorecards/linux_hotkey_window_tools.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSv7CLw
+    name: linux_programming_setup
+    full_name: mikaeltorni/linux_programming_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_programming_setup
+    scorecard: scorecards/linux_programming_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOUks40g
+    name: linux_window_selection_indicator
+    full_name: mikaeltorni/linux_window_selection_indicator
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_window_selection_indicator
+    scorecard: scorecards/linux_window_selection_indicator.md
     continuous_seo_review: true
     rename_history: []
