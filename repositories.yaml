@@ -30,6 +30,7 @@ active_private_repositories:
   - linux_workspaces_setup
   - linux_hotkey_window_tools
   - linux_programming_setup
+  - linux_window_selection_indicator
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -319,5 +320,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_programming_setup
     scorecard: scorecards/linux_programming_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOUks40g
+    name: linux_window_selection_indicator
+    full_name: mikaeltorni/linux_window_selection_indicator
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_window_selection_indicator
+    scorecard: scorecards/linux_window_selection_indicator.md
     continuous_seo_review: true
     rename_history: []
