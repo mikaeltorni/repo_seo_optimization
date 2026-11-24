@@ -79,6 +79,7 @@ owner request. It was checked against GitHub on 2026-11-25.
 | `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `linux_installations_setup` | `master` | `scorecards/linux_installations_setup.md` |
 | `linux_configuration_setup` | `master` | `scorecards/linux_configuration_setup.md` |
+| `linux_task_workspaces` | `main` | `scorecards/linux_task_workspaces.md` |
 
 ## Inactive repositories retained for history
 
