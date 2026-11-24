@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-11-19
+inventory_checked_on: 2026-11-25
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -21,6 +21,7 @@ active_private_repositories:
   - scripts
   - linux_codex_claude_code_setup
   - linux_codex_claude_code_tts_announcements
+  - linux_installations_setup
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -202,5 +203,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_taskbar_monitor
     scorecard: scorecards/linux_taskbar_monitor.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSwWM-A
+    name: linux_installations_setup
+    full_name: mikaeltorni/linux_installations_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_installations_setup
+    scorecard: scorecards/linux_installations_setup.md
     continuous_seo_review: true
     rename_history: []
