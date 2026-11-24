@@ -22,6 +22,7 @@ active_private_repositories:
   - linux_codex_claude_code_setup
   - linux_codex_claude_code_tts_announcements
   - linux_installations_setup
+  - linux_configuration_setup
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -215,5 +216,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_installations_setup
     scorecard: scorecards/linux_installations_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSwWN8A
+    name: linux_configuration_setup
+    full_name: mikaeltorni/linux_configuration_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_configuration_setup
+    scorecard: scorecards/linux_configuration_setup.md
     continuous_seo_review: true
     rename_history: []
