@@ -28,6 +28,7 @@ active_private_repositories:
   - linux_monitor_window_hotkeys
   - linux_hotkey_setup
   - linux_workspaces_setup
+  - linux_hotkey_window_tools
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -293,5 +294,17 @@ repositories:
     default_branch: main
     canonical_url: https://github.com/mikaeltorni/linux_workspaces_setup
     scorecard: scorecards/linux_workspaces_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS_kBhQ
+    name: linux_hotkey_window_tools
+    full_name: mikaeltorni/linux_hotkey_window_tools
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_hotkey_window_tools
+    scorecard: scorecards/linux_hotkey_window_tools.md
     continuous_seo_review: true
     rename_history: []
