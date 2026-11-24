@@ -83,6 +83,7 @@ owner request. It was checked against GitHub on 2026-11-25.
 | `linux_active_monitor_placement` | `feat/linux_active_monitor_placement_standalone-placement` | `scorecards/linux_active_monitor_placement.md` |
 | `linux_monitor_window_hotkeys` | `feat/super-up-only-tile` | `scorecards/linux_monitor_window_hotkeys.md` |
 | `linux_hotkey_setup` | `master` | `scorecards/linux_hotkey_setup.md` |
+| `linux_workspaces_setup` | `main` | `scorecards/linux_workspaces_setup.md` |
 
 ## Inactive repositories retained for history
 
