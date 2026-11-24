@@ -85,6 +85,7 @@ owner request. It was checked against GitHub on 2026-11-25.
 | `linux_hotkey_setup` | `master` | `scorecards/linux_hotkey_setup.md` |
 | `linux_workspaces_setup` | `main` | `scorecards/linux_workspaces_setup.md` |
 | `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
+| `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
 
 ## Inactive repositories retained for history
 

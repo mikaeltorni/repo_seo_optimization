@@ -29,6 +29,7 @@ active_private_repositories:
   - linux_hotkey_setup
   - linux_workspaces_setup
   - linux_hotkey_window_tools
+  - linux_programming_setup
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -306,5 +307,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_hotkey_window_tools
     scorecard: scorecards/linux_hotkey_window_tools.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSv7CLw
+    name: linux_programming_setup
+    full_name: mikaeltorni/linux_programming_setup
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_programming_setup
+    scorecard: scorecards/linux_programming_setup.md
     continuous_seo_review: true
     rename_history: []
