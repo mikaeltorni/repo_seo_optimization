@@ -25,6 +25,7 @@ active_private_repositories:
   - linux_configuration_setup
   - linux_task_workspaces
   - linux_active_monitor_placement
+  - linux_monitor_window_hotkeys
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -254,5 +255,17 @@ repositories:
     default_branch: feat/linux_active_monitor_placement_standalone-placement
     canonical_url: https://github.com/mikaeltorni/linux_active_monitor_placement
     scorecard: scorecards/linux_active_monitor_placement.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOTaSqkw
+    name: linux_monitor_window_hotkeys
+    full_name: mikaeltorni/linux_monitor_window_hotkeys
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: feat/super-up-only-tile
+    canonical_url: https://github.com/mikaeltorni/linux_monitor_window_hotkeys
+    scorecard: scorecards/linux_monitor_window_hotkeys.md
     continuous_seo_review: true
     rename_history: []
