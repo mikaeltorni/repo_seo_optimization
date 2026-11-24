@@ -8,12 +8,11 @@ software, prompts, research, or examples.
 
 ## Current inventory
 
-`repositories.yaml` is the machine-readable source of truth for continuous
-review. The public inventory was checked against GitHub on 2026-09-25 and
-contains eight active, non-archived public repositories. The private `scripts`
-repository is also active by explicit owner request. `pxpipe` and
-`ARC-AGI-3-Agents` retain their scorecards and history outside continuous
-review. Private repository content remains private.
+`repositories.yaml` records the current public inventory, the date it was
+checked against GitHub, and the private repositories the owner has opted into
+continuous review. The Linux workstation release review added ten private
+repositories and refreshed the existing CLI Setup scorecard. `pxpipe` and
+`ARC-AGI-3-Agents` retain their scorecards and history outside continuous review.
 
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
@@ -54,10 +53,9 @@ Evaluate AI answers with the same exact-query and cited-URL record. Improve
 the README, About description, topics, and truthful links when a result is
 unclear; do not invent activity or keyword-stuff to chase a score.
 
-Private repository content is unavailable to anonymous visitors and public
-search crawlers. The four active private repositories can be made clear to
-people who have access, but their private READMEs cannot appear as public search
-results while they remain private. Visibility changes belong to the owner.
+Private audits measure the GitHub branch using authenticated access. A
+scorecard records the measured commit and any local release work so maintainers
+can tell which changes GitHub serves. Visibility changes belong to the owner.
 
 Sources: [GitHub topic visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics),
 [Google indexing requirements](https://developers.google.com/search/docs/essentials/technical),
