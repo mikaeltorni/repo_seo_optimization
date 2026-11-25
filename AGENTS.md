@@ -60,6 +60,7 @@ changes.
 | `linux_taskbar_window_count` | `master` | `scorecards/linux_taskbar_window_count.md` |
 | `linux_automatic_window_tiling` | `master` | `scorecards/linux_automatic_window_tiling.md` |
 | `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
+| `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `coding_tools` | `master` | `scorecards/coding_tools.md` |
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
 | `luna_prompts_contest_solutions` | `master` | `scorecards/luna_prompts_contest_solutions.md` |
@@ -76,7 +77,13 @@ changes.
 | `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
 | `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
 | `linux_window_selection_indicator` | `master` | `scorecards/linux_window_selection_indicator.md` |
+| `linux_installation_scripts_functions` | `master` | `scorecards/linux_installation_scripts_functions.md` |
 | `mt_stack` | `master` | `scorecards/mt_stack.md` |
+| `linux_taskbar_agentic_coding_cli_status_bar` | `master` | `scorecards/linux_taskbar_agentic_coding_cli_status_bar.md` |
+| `linux_lmstudio_local_agents` | `master` | `scorecards/linux_lmstudio_local_agents.md` |
+| `linux_luks_configuration` | `master` | `scorecards/linux_luks_configuration.md` |
+| `linux_kitty_terminal_description` | `master` | `scorecards/linux_kitty_terminal_description.md` |
+| `claude_code_status_bar` | `master` | `scorecards/claude_code_status_bar.md` |
 
 ## Active private repositories by explicit request
 
@@ -87,9 +94,7 @@ owner request. It was checked against GitHub on 2026-11-25.
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
-| `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `agent_command_center` | `master` | `scorecards/agent_command_center.md` |
-| `linux_installation_scripts_functions` | `master` | `scorecards/linux_installation_scripts_functions.md` |
 
 ## Inactive repositories retained for history
 

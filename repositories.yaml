@@ -11,6 +11,7 @@ active_public_repositories:
   - linux_taskbar_window_count
   - linux_automatic_window_tiling
   - linux_codex_claude_code_setup
+  - linux_codex_claude_code_tts_announcements
   - coding_tools
   - prompt_engineering_for_software_development
   - luna_prompts_contest_solutions
@@ -27,13 +28,17 @@ active_public_repositories:
   - linux_hotkey_window_tools
   - linux_programming_setup
   - linux_window_selection_indicator
+  - linux_installation_scripts_functions
   - mt_stack
+  - linux_taskbar_agentic_coding_cli_status_bar
+  - linux_lmstudio_local_agents
+  - linux_luks_configuration
+  - linux_kitty_terminal_description
+  - claude_code_status_bar
 
 active_private_repositories:
   - scripts
-  - linux_codex_claude_code_tts_announcements
   - agent_command_center
-  - linux_installation_scripts_functions
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -111,7 +116,7 @@ repositories:
   - id: R_kgDOS_lGWA
     name: linux_codex_claude_code_tts_announcements
     full_name: mikaeltorni/linux_codex_claude_code_tts_announcements
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -366,7 +371,7 @@ repositories:
   - id: R_kgDOS_sumg
     name: linux_installation_scripts_functions
     full_name: mikaeltorni/linux_installation_scripts_functions
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -384,5 +389,65 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/mt_stack
     scorecard: scorecards/mt_stack.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOTMf8nw
+    name: linux_taskbar_agentic_coding_cli_status_bar
+    full_name: mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar
+    scorecard: scorecards/linux_taskbar_agentic_coding_cli_status_bar.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOTApu4g
+    name: linux_lmstudio_local_agents
+    full_name: mikaeltorni/linux_lmstudio_local_agents
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_lmstudio_local_agents
+    scorecard: scorecards/linux_lmstudio_local_agents.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOTIZmKw
+    name: linux_luks_configuration
+    full_name: mikaeltorni/linux_luks_configuration
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_luks_configuration
+    scorecard: scorecards/linux_luks_configuration.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS_hlpQ
+    name: linux_kitty_terminal_description
+    full_name: mikaeltorni/linux_kitty_terminal_description
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_kitty_terminal_description
+    scorecard: scorecards/linux_kitty_terminal_description.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS26I2A
+    name: claude_code_status_bar
+    full_name: mikaeltorni/claude_code_status_bar
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/claude_code_status_bar
+    scorecard: scorecards/claude_code_status_bar.md
     continuous_seo_review: true
     rename_history: []
