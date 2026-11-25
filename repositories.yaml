@@ -31,6 +31,7 @@ active_public_repositories:
 active_private_repositories:
   - scripts
   - linux_codex_claude_code_tts_announcements
+  - mt_stack
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -332,5 +333,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_window_selection_indicator
     scorecard: scorecards/linux_window_selection_indicator.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOVTyryw
+    name: mt_stack
+    full_name: mikaeltorni/mt_stack
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: feat/mt_stack_public-linux-stack
+    canonical_url: https://github.com/mikaeltorni/mt_stack
+    scorecard: scorecards/mt_stack.md
     continuous_seo_review: true
     rename_history: []
