@@ -10,9 +10,10 @@ software, prompts, research, or examples.
 
 `repositories.yaml` records the current public inventory, the date it was
 checked against GitHub, and the private repositories the owner has opted into
-continuous review. The Linux workstation release review added ten private
-repositories and refreshed the existing CLI Setup scorecard. `pxpipe` and
-`ARC-AGI-3-Agents` retain their scorecards and history outside continuous review.
+continuous review. The seven-owner MT Stack release added five scorecards and
+carried the installer framework and TTS announcement histories into the public
+inventory. `pxpipe` and `ARC-AGI-3-Agents` retain their scorecards and history
+outside continuous review.
 
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
@@ -57,6 +58,11 @@ Private audits measure the GitHub branch using authenticated access. A
 scorecard records the measured commit and any local release work so maintainers
 can tell which changes GitHub serves. Visibility changes belong to the owner.
 
+Public audits measure content at the published default-branch commit and
+check GitHub About, topics, and homepage fields directly. A local README
+commit can document verified improvements while the public score still
+reflects the version GitHub serves.
+
 Sources: [GitHub topic visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics),
 [Google indexing requirements](https://developers.google.com/search/docs/essentials/technical),
 [Google AI search eligibility](https://developers.google.com/search/docs/appearance/ai-features),
@@ -80,7 +86,7 @@ round is never committed on an unverified number. It checks that
 
 ```bash
 python3 scripts/check_scorecards.py    # exits non-zero and lists every problem
-python3 -m unittest discover -s tests  # 15 tests covering each failure class
+python3 -m unittest discover -s tests  # Registry and scorecard validation tests
 ```
 
 Diagnostics go to stderr; stdout carries only the report. Set
