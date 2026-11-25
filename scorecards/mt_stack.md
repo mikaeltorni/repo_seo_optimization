@@ -1,9 +1,9 @@
 # SEO Scorecard — mt_stack
 
 - Canonical URL: <https://github.com/mikaeltorni/mt_stack>
-- Round: 1   Date: 2026-11-25   Score: 57.4/100 (46.5/81 raw, 0 penalty)
+- Round: 2   Date: 2026-11-25   Score: 61.1/100 (49.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `7f4c2421d6560733abff71f1413d58a5ff295bc6`. GitHub repository ID `R_kgDOV7XcKg`; visibility public.
+- GitHub default branch: `master` at `2b77523ecc9985b195900873953161fcb1e6e897`. GitHub repository ID `R_kgDOV7XcKg`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,15 +23,15 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
 | B1 | H1 | 3 | 3 | Rendered H1s (1): MT Stack — Ubuntu GNOME Workstation Installer. | — |
 | B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 0 | Published README has all three activity badge kinds. | Use the verified Last commit, Commit activity, and Issues block. |
+| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
 | B4 | Visual proof | 3 | 3 | Published opening shows the selection-to-owner-checkout diagram with descriptive alt text. | — |
-| B5 | Instant start | 2 | 1 | Anonymous hub clone and outline component query passed. The default workstation install is documented; the current round repeats discovery and previews. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 2 | README has 413 lines and 4 rendered section links. | — |
+| B5 | Instant start | 2 | 1 | Ran the opening’s anonymous clone and preview from the final public revision. The preview produced 27 command lines and did not write the owner directory. Fetch-and-list validated the outline component. | Add a short verified setup example near the top. |
+| B6 | Navigation | 2 | 2 | README has 419 lines and 4 rendered section links. | — |
 | C1 | Required sections | 3 | 3 | Rendered sections include Ubuntu GNOME workstation quickstart, Start, Linked public projects, Install the workstation profile, Related Linux setup projects, Select components centrally or use an owner directly. | — |
 | C2 | Heading semantics | 3 | 3 | Rendered headings: 20 including 1 H1 and 11 H2. | — |
 | C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'Ubuntu GNOME workstation installer'. Rendered H1: MT Stack — Ubuntu GNOME Workstation Installer. | Use the phrase naturally in the project introduction and relevant guides. |
-| C4 | Runnable examples | 2 | 1 | 12 rendered fenced blocks, 0 untagged. The exact seeded GitHub checkout passed the hub installer suite. Workstation discovery and dry runs were verified. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 1 | The public README’s dated last-commit badge still points to the original private branch name. The other 23 destinations resolve. | Switch the three activity badges to live public URLs for master. |
+| C4 | Runnable examples | 2 | 1 | 13 rendered fenced blocks, 0 untagged. The exact published source and docs passed the complete hub suite. Anonymous profile preview, catalog and targeted outline query passed. | Keep candidate commands runnable and document their prerequisites. |
+| C5 | Accessible references | 2 | 2 | 24 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
 | C6 | Positioning | 2 | 2 | README explains what the hub owns, separate profile selection, supported Ubuntu environment and external checkouts. | — |
 | D1 | Question-shaped FAQ | 3 | 3 | 6 question headings rendered in the README. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
 | H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
 | H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD 7f4c242 (2026-11-25, chore: publish MT Stack source snapshot) matches origin/master; pushedAt=2026-11-25T09:17:28Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | HEAD 2b77523 (2026-11-25, Merge branch 'docs/mt_stack_public_public-discovery') matches origin/master; pushedAt=2026-11-25T09:22:39Z. See graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
 | I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
 | I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
@@ -69,12 +69,16 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 ```
 
 ```text
+*   2b77523 2026-11-25 Merge branch 'docs/mt_stack_public_public-discovery'
+|\
+| * faa7152 2026-11-25 docs: finalize the public MT Stack quickstart
+|/
 * 7f4c242 2026-11-25 chore: publish MT Stack source snapshot
 ```
 
 ### Verified local changes
 
-Authenticated private seed validation and anonymous public clone matched the reviewed root. Legacy SHA checks fail on the distinct new public identity. The original eight refs remain private.
+Published master `2b77523ec` descends exclusively from the reviewed clean root. Verified anonymous checkout, 13 public workstation dependencies, 53 configured component IDs, and all 24 rendered README destinations. The legacy linked profile requires the older prepared Programming Prompts checkout.
 
 ## Not applicable
 | ID | Reason |
@@ -97,9 +101,11 @@ Authenticated private seed validation and anonymous public clone matched the rev
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Set GitHub social preview | A verified 1280×640 preview is tracked. | Upload `docs/social-card.png` in repository Settings if desired. |
+| Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
+| Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
 ## Round history
 | Round | Date | Score | What changed |
 | --- | --- | --- | --- |
 | 1 | 2026-11-25 | 57.4/100 | Published a reviewed clean history at the canonical URL and measured its first public README, metadata, diagram, license and installer evidence. |
+| 2 | 2026-11-25 | 61.1/100 | Published a credential-free workstation quickstart and live activity badges. Verified the public tree, installer tests and 24 README destinations. |
