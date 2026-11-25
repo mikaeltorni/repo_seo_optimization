@@ -123,7 +123,7 @@ Verified commit `38d99df5` in local `feat/super-up-only-tile` at `bd8bb20c`. The
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified README changes | GitHub still serves the independently measured revision. | `git -C /home/mk/projects/linux_monitor_window_hotkeys push origin feat/super-up-only-tile` |
+| Publish the verified documentation commit | GitHub still serves `fdb053f36`. This candidate contains only the checked README and required documentation assets. | `git -C /home/mk/.local/state/mt-stack-public-seo.kwXNHpGZ/public-docs-candidates.2qqqImg5/linux_monitor_window_hotkeys/checkout push https://github.com/mikaeltorni/linux_monitor_window_hotkeys.git dd39668c225b247381a0a2ca70638e422f92b196:refs/heads/feat/super-up-only-tile` |
 | Set the project’s custom social preview | GitHub reports usesCustomOpenGraphImage=False. | Upload the reviewed `docs/social-card.png` using repository settings. |
 | Review packaging and promotion | Separate public releases, directory submissions and profile changes require a supported milestone or an explicit approval. | Confirm the artifact channel, a maintained version, and whether a public support entry point is wanted. |
 
