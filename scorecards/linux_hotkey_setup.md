@@ -1,69 +1,68 @@
 # SEO Scorecard — linux_hotkey_setup
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_hotkey_setup>
-- Round: 1   Date: 2026-11-25   Score: 43.2/100 (32/74 raw, 0 penalty)
+- Round: 2   Date: 2026-11-25   Score: 40.7/100 (35/81 raw, 2 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `da875ffc103aa4384084bacc6edfe5570ea48f11`. Private via authenticated API (immutable ID `R_kgDOSuZUkQ`).
-- Scope: authenticated GitHub evidence at the recorded default-branch commit. Local improvements are recorded separately.
+- GitHub default branch: `master` at `da875ffc103aa4384084bacc6edfe5570ea48f11`. GitHub repository ID `R_kgDOSuZUkQ`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
 | --- | --- | --- |
-| Primary | Configurable GNOME keyboard shortcuts | Ubuntu Hotkeys Setup is a configurable GNOME keyboard shortcuts installer for users who want custom screenshot, numbered workspace, and window placement bindings. |
-| Secondary | ubuntu, gnome, bash, rust, keyboard-shortcuts | Platform, implementation, and setup terminology reflected in the installer or its dependencies. |
-| Long-tail | gsettings, workspace-switching, window-tiling, evdev; install screenshot; configure Configurable GNOME keyboard shortcuts; verify Configurable GNOME keyboard shortcuts | Covers concrete setup, configuration and verification requests. |
-| Confusable with | [GNOME keyboard shortcuts](https://help.gnome.org/gnome-help/keyboard-shortcuts-set.html) | Use the precise project role and command from its README. |
+| Primary | configurable GNOME keyboard shortcuts | Ubuntu Hotkeys Setup is a configurable GNOME keyboard shortcuts installer for users who want custom screenshot, numbered workspace, and window placement bindings. |
+| Secondary | ubuntu, gnome, bash, rust, keyboard-shortcuts | Established concepts supported by the documented interface. |
+| Long-tail | configure configurable GNOME keyboard shortcuts, discover screenshot, install a selected component, verify installed state, check the selection JSON | Concrete setup queries answered by the docs. |
+| Confusable with | [GNOME keyboard shortcuts](https://help.gnome.org/gnome-help/keyboard-shortcuts-set.html) | Distinguish the project using the command and scope from the README. |
 
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 0 | GitHub About returned '' (0 characters). | Match the proposed README definition in GitHub About. |
-| A2 | Topics | 4 | 2 | GitHub returned 5 topics: gnome, gnome-shell-extension, hotkeys, keyboard-shortcuts, ubuntu. | Add the relevant topics drafted below. |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage is empty. | Use a supported release or other in-scope primary start page when available. |
-| A4 | Name fit | 3 | 1.5 | `linux_hotkey_setup` is descriptive; the installation entry point is `bash install.sh`. | Retain the repository name and expose the actual entry point in the README. |
-| A5 | Social preview | 3 | 1.5 | GitHub GraphQL usesCustomOpenGraphImage=false. A verified 1280×640 project card is tracked as docs/social-card.png. | Set the prepared project-specific social preview in repository settings. |
-| B1 | H1 | 3 | 3 | Published main heading: Ubuntu Hotkeys Setup — Configurable GNOME keyboard shortcuts. H1 count: 1. | — |
-| B2 | Value proposition | 3 | 3 | Published README at `da875ff` opens with a project definition. | — |
-| B3 | Badges | 2 | 1 | The README has three tracked activity badges with dated values. The branch count changed after the badge snapshot. | Refresh the snapshot during the next measured update. |
-| B4 | Visual proof | 3 | 0 | No above-the-fold workflow image or diagram in the published README. | Use a real screenshot or an explanatory workflow diagram if it adds useful context. |
-| B5 | Instant start | 2 | 1 | The published opening includes an install command, with partial first-result or documented runtime verification. | Put component discovery and a scoped installation check near the top. |
-| B6 | Navigation | 2 | 2 | Published README: 278 lines; compact navigation exists. | — |
-| C1 | Required sections | 3 | 1.5 | Published topics include `Quick start`, `Repository dependencies`, `Technology Stack`, `Installation`. | Keep installation, usage, settings, troubleshooting and the license discoverable. |
-| C2 | Heading semantics | 3 | 1.5 | Published README has 16 headings; examples: `Quick start`, `Repository dependencies`, `Technology Stack`, `Installation`. | Use specific headings and preserve working anchors. |
-| C3 | Keyword coverage | 3 | 1.5 | Published title: Ubuntu Hotkeys Setup — Configurable GNOME keyboard shortcuts. The target phrase is 'Configurable GNOME keyboard shortcuts'. | Use project-specific terminology where it helps people find a command. |
-| C4 | Runnable examples | 2 | 1 | markdown-it rendered 9 fenced examples (0 without a language); this audit covers component metadata and relevant fixtures rather than every optional or privileged example. | Keep examples concrete and bound verification claims to the performed checks. |
-| C5 | Accessible references | 2 | 2 | Rendered README: 13 distinct references, 0 confirmed missing, 0 unresolved. | — |
-| C6 | Positioning | 2 | 1 | README documents the intended application and installer scope. | Describe the project in terms of the specific problem it solves. |
-| D1 | Question-shaped FAQ | 3 | 0 | 0 published question headings. | Use question headings for documented setup problems where they help navigation. |
-| D2 | `llms.txt` | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 0 | Proposed definition and published About differ. | Reuse the opening sentence as the About description. |
-| D4 | Disambiguation | 2 | 1 | Related public result: [GNOME keyboard shortcuts](https://help.gnome.org/gnome-help/keyboard-shortcuts-set.html). Published heading: Ubuntu Hotkeys Setup — Configurable GNOME keyboard shortcuts. | Lead with the project-specific role and audience. |
-| D5 | Machine-readable metadata | 1 | 0 | `Cargo.toml` does not provide a descriptor aligned with the proposed About text. | Match metadata when a public distribution is introduced. |
-| E1 | License | 3 | 3 | GitHub GraphQL licenseInfo.spdxId=MIT. Published `LICENSE.md` included; MIT acknowledgement in README: True. | — |
-| E2 | Community files | 2 | N/A | Owner-only review and owner policy exclude public community files. | — |
-| E3 | Templates | 2 | N/A | Owner-only review and owner policy exclude public community files. | — |
-| E4 | Community Standards | 3 | N/A | Owner-only review and owner policy exclude public community files. | — |
-| F1 | Published site | 2 | N/A | Owner policy excludes static docs sites. | — |
-| F2 | Titles and descriptions | 2 | N/A | Owner policy excludes static docs sites. | — |
-| F3 | Share cards | 2 | N/A | Owner policy excludes static docs sites. | — |
-| F4 | Crawlability | 2 | N/A | Owner policy excludes static docs sites. | — |
-| F5 | Structured data | 2 | N/A | Owner policy excludes static docs sites. | — |
-| G1 | Published artifact | 3 | 0 | Authenticated GitHub APIs report 0 tags and 0 releases. | Choose an approved release channel when a stable artifact is ready. |
-| G2 | Registry metadata | 3 | 0 | No published GitHub artifact to compare with About or README metadata. | Record metadata with the approved artifact. |
-| G3 | Releases | 2 | 0 | Authenticated GitHub APIs report 0 tags and 0 releases. | Publish versioned release notes once packaging and visibility are approved. |
-| G4 | Install parity | 2 | 0 | No published release artifact to compare with installation examples. | Run the release-artifact smoke check after packaging. |
-| H1 | Own-network cross-links | 3 | 1.5 | MT Stack local workstation profile names this owner. The published owner README records some related projects. | Keep private references inside the authorized network. |
-| H2 | Directories and lists | 3 | N/A | Public promotion would disclose the private repository. | — |
-| H3 | Canonical write-up | 2 | N/A | Public promotion would disclose the private repository. | — |
-| H4 | Profile surfaces | 2 | N/A | Public promotion would disclose the private repository. | — |
-| I1 | Activity | 2 | 2 | API and fetched origin/master HEAD `da875ff` on 2026-11-25: Merge branch 'docs/linux_hotkey_setup_release-readiness'. `pushedAt` 2026-11-24T22:31:22Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | Authenticated GitHub APIs report 0 tags and 0 releases. | Reassess once a supported release is adopted. |
-| I3 | Triage | 1 | 1 | Authenticated open issue/PR lists returned 0/0. | — |
-| I4 | Entry point | 1 | 0 | GitHub Issues enabled=True; Discussions enabled=False; no pinned issue in the empty open list. | A pinned quickstart is a separate GitHub write. |
+| A1 | About description | 3 | 3 | GitHub About: Ubuntu Hotkeys Setup is a configurable GNOME keyboard shortcuts installer for users who want custom screenshot, numbered workspace, and window placement bindings. | — |
+| A2 | Topics | 4 | 4 | GitHub returned 11 topics: gnome, gnome-shell-extension, hotkeys, keyboard-shortcuts, ubuntu, bash, evdev, gsettings, rust, window-tiling, workspace-switching. | — |
+| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
+| A4 | Name fit | 3 | 1.5 | `linux_hotkey_setup` describes configurable GNOME keyboard shortcuts. | Keep the descriptive repository name and README entrypoint. |
+| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
+| B1 | H1 | 3 | 3 | Rendered H1s (1): Ubuntu Hotkeys Setup — Configurable GNOME keyboard shortcuts. | — |
+| B2 | Value proposition | 3 | 3 | README opening is present. | — |
+| B3 | Badges | 2 | 1 | Published README has all three activity badge kinds. | Use the verified Last commit, Commit activity, and Issues block. |
+| B4 | Visual proof | 3 | 0 | No observed above-the-fold project visual. | Use a real screenshot or documented use-case diagram. |
+| B5 | Instant start | 2 | 1 | The component query and JSON selection export passed in an isolated home at the candidate. Earlier installed-state coverage is recorded separately. | Add a short verified setup example near the top. |
+| B6 | Navigation | 2 | 2 | README has 278 lines and 4 rendered section links. | — |
+| C1 | Required sections | 3 | 1.5 | Rendered sections include Quick start, Repository dependencies, Technology Stack, Installation, Development Workflow, Project Structure. | Keep features, installation, usage, settings, troubleshooting, contributing and licensing findable. |
+| C2 | Heading semantics | 3 | 1.5 | Rendered headings: 16 including 1 H1 and 15 H2. | Fix unclear headings and preserve existing anchors. |
+| C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'configurable GNOME keyboard shortcuts'. Rendered H1: Ubuntu Hotkeys Setup — Configurable GNOME keyboard shortcuts. | Use the phrase naturally in the project introduction and relevant guides. |
+| C4 | Runnable examples | 2 | 1 | 9 rendered fenced blocks, 0 untagged. The current check ran the public component list and selection export in an isolated home. | Keep candidate commands runnable and document their prerequisites. |
+| C5 | Accessible references | 2 | 1 | 13 rendered links. Confirmed inaccessible to the intended reader: https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md. Inconclusive: none. | Repair dead destinations and keep descriptive links and visual alt text. |
+| C6 | Positioning | 2 | 1 | Project scope is described in the README. | Describe the intended use and interaction with other tools. |
+| D1 | Question-shaped FAQ | 3 | 0 | 0 question headings rendered in the README. | Document recurring support questions in plain language. |
+| D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
+| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
+| D4 | Disambiguation | 2 | 1 | GitHub slug and metadata identify configurable GNOME keyboard shortcuts. | Keep positioning specific to the supported platform and behavior. |
+| D5 | Machine-readable metadata | 1 | 0 | No confirmed published package or citation metadata aligned to About. | Align project metadata where the package or manifest supports it. |
+| E1 | License | 3 | 1.5 | GitHub SPDX MIT. Tracked root legal files: LICENSE.md. | Expose the existing license and keep it consistent with source metadata. |
+| E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
+| E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
+| F1 | Published site | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
+| F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
+| F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
+| F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
+| F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
+| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
+| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
+| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
+| H1 | Own-network cross-links | 3 | 0 | No public reciprocal owner-project link was independently verified. | Link genuinely related public owners where the guides complement each other. |
+| H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
+| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
+| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
+| I1 | Activity | 2 | 2 | HEAD da875ff (2026-11-25, Merge branch 'docs/linux_hotkey_setup_release-readiness') matches origin/master; pushedAt=2026-11-24T22:31:22Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
+| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
+| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-GitHub commits API and the fetched tracking ref both resolve to `da875ffc103aa4384084bacc6edfe5570ea48f11`. The branch contained 4 commits in the 30 days to 2026-11-25.
+Matched the authenticated GitHub API commit and fetched origin/master.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
@@ -91,45 +90,37 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 | * 88dc4a7 2026-10-25 fix: apply validated shared installer lifecycle requests
 ```
 
-### Local release preparation
+### Verified local changes
 
-Documentation commit `ac48e6c` is included in local `master` at `da875ff`. Test repair: `f5fb913`. Added a scoped quickstart, component and license navigation, three dated activity badges, and a 1280×640 project preview.
-
-The candidate README rendered successfully. All 13 rendered links and image references resolved. An isolated home verified component listing, detection, and JSON selection export.
-
-Changed test fixtures to use bundled helper and runtime modules. Corrected the project identity in AGENTS.md. All 27 Python checks and the standalone/export checks passed.
-
-The opening audit scored `41410f7` at 31.8/100. GitHub now serves the documented release changes on this private branch.
+Verified commit `f1cf3a48` in local `master` at `85758ff0`. The README now links the live Shields badges and relevant public owners. Its component listing and JSON selection export passed in an isolated home. The published score uses the GitHub default branch.
 
 ## Not applicable
 | ID | Reason |
 | --- | --- |
-| D2 | Owner policy excludes llms.txt. |
-| E2 | Owner-only review and owner policy exclude public community files. |
-| E3 | Owner-only review and owner policy exclude public community files. |
-| E4 | Owner-only review and owner policy exclude public community files. |
-| F1 | Owner policy excludes static docs sites. |
-| F2 | Owner policy excludes static docs sites. |
-| F3 | Owner policy excludes static docs sites. |
-| F4 | Owner policy excludes static docs sites. |
-| F5 | Owner policy excludes static docs sites. |
-| H2 | Public promotion would disclose the private repository. |
-| H3 | Public promotion would disclose the private repository. |
-| H4 | Public promotion would disclose the private repository. |
+| D2 | Central owner policy excludes llms.txt. |
+| E2 | Owner policy excludes public community and contribution files. |
+| E3 | Owner policy excludes public community and contribution files. |
+| E4 | Owner policy excludes public community and contribution files. |
+| F1 | Central owner policy excludes independent documentation websites. |
+| F2 | Central owner policy excludes independent documentation websites. |
+| F3 | Central owner policy excludes independent documentation websites. |
+| F4 | Central owner policy excludes independent documentation websites. |
+| F5 | Central owner policy excludes independent documentation websites. |
 
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | This run found no confirmed penalty instances. Unresolved link checks are listed under C5. |
+| P6 | Inaccessible public README link | 2 | https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md |
 
 ## Pending user actions
-| Action | Why it needs the user | Exact command / draft |
+| Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Apply prepared GitHub metadata | This changes the live private repository metadata. | `gh repo edit mikaeltorni/linux_hotkey_setup --description 'Ubuntu Hotkeys Setup is a configurable GNOME keyboard shortcuts installer for users who want custom screenshot, numbered workspace, and window placement bindings.' --add-topic bash --add-topic rust --add-topic gsettings --add-topic workspace-switching --add-topic window-tiling --add-topic evdev` |
-| Social preview | Setting the preview is a GitHub repository setting. | Upload `/home/mk/projects/linux_hotkey_setup/docs/social-card.png` in Settings → General → Social preview. |
-| Release and support surfaces | A published artifact or pinned quickstart needs an explicit release or support decision. | Confirm the stable version and artifact channel. Quickstart draft: “Start with `bash install.sh --list-components` and follow the README.” |
+| Publish the verified README changes | GitHub still serves the independently measured revision. | `git -C /home/mk/projects/linux_hotkey_setup push origin master` |
+| Set the project’s custom social preview | GitHub reports usesCustomOpenGraphImage=False. | Upload the reviewed `docs/social-card.png` using repository settings. |
+| Review packaging and promotion | Separate public releases, directory submissions and profile changes require a supported milestone or an explicit approval. | Confirm the artifact channel, a maintained version, and whether a public support entry point is wanted. |
 
 ## Round history
 | Round | Date | Score | What changed |
 | --- | --- | --- | --- |
 | 1 | 2026-11-25 | 43.2/100 | Measured authenticated GitHub default branch `da875ff` and verified local release documentation at `ac48e6c`. |
+| 2 | 2026-11-25 | 40.7/100 | Reconfirmed public branch, live About and 11 topics, rendered README links, and the local public-discovery update `f1cf3a48`. |
