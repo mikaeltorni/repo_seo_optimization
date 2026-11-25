@@ -59,24 +59,13 @@ changes.
 | `FluxImageGenerationAgentSystem` | `master` | `scorecards/FluxImageGenerationAgentSystem.md` |
 | `linux_taskbar_window_count` | `master` | `scorecards/linux_taskbar_window_count.md` |
 | `linux_automatic_window_tiling` | `master` | `scorecards/linux_automatic_window_tiling.md` |
+| `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
 | `coding_tools` | `master` | `scorecards/coding_tools.md` |
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
 | `luna_prompts_contest_solutions` | `master` | `scorecards/luna_prompts_contest_solutions.md` |
 | `prompt_challenge_generator` | `master` | `scorecards/prompt_challenge_generator.md` |
 | `codex` | `main` | `scorecards/codex.md` |
 | `linux_taskbar_monitor` | `master` | `scorecards/linux_taskbar_monitor.md` |
-
-## Active private repositories by explicit request
-
-This table mirrors `active_private_repositories` in `repositories.yaml`.
-Private repositories receive continuous SEO review only after an explicit
-owner request. It was checked against GitHub on 2026-11-25.
-
-| Repository | Default branch | Scorecard |
-| --- | --- | --- |
-| `scripts` | `master` | `scorecards/scripts.md` |
-| `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
-| `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `linux_installations_setup` | `master` | `scorecards/linux_installations_setup.md` |
 | `linux_configuration_setup` | `master` | `scorecards/linux_configuration_setup.md` |
 | `linux_task_workspaces` | `main` | `scorecards/linux_task_workspaces.md` |
@@ -87,6 +76,17 @@ owner request. It was checked against GitHub on 2026-11-25.
 | `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
 | `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
 | `linux_window_selection_indicator` | `master` | `scorecards/linux_window_selection_indicator.md` |
+
+## Active private repositories by explicit request
+
+This table mirrors `active_private_repositories` in `repositories.yaml`.
+Private repositories receive continuous SEO review only after an explicit
+owner request. It was checked against GitHub on 2026-11-25.
+
+| Repository | Default branch | Scorecard |
+| --- | --- | --- |
+| `scripts` | `master` | `scorecards/scripts.md` |
+| `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 
 ## Inactive repositories retained for history
 
