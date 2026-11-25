@@ -1,9 +1,9 @@
 # SEO Scorecard — programming_prompts
 
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
-- Round: 10   Date: 2026-09-24   Score: 73.5/100 (59.5/81 raw, 0 penalty)
-- Verdict: in progress; directory visibility is verified, while homepage, registry, and profile surfaces remain open.
-- Public remote status: GitHub reports `master` pushed at 2026-09-24T12:53:08Z. The local default branch is two eval-only commits ahead of `origin/master`; this SEO round makes no target-repository changes.
+- Round: 11   Date: 2026-11-25   Score: 69.8/100 (56.5/81 raw, 0 penalty)
+- Verdict: in progress
+- Public remote status: `master` at `53a7f18d190d18b3f2935e97e36b76fb05b950be`. Audited before the current documentation improvement.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,73 +16,110 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | gh repo view mikaeltorni/programming_prompts --json description → exact definitional About sentence is present | — |
-| A2 | Topics | 4 | 4 | gh repo view mikaeltorni/programming_prompts --json repositoryTopics → 14 descriptive topics, including ai-coding-agents, claude-code-plugins, codex-skills, and coding-agent-prompts | — |
-| A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/programming_prompts --json homepageUrl → empty | User-owned: set a truthful project homepage or published docs URL. |
-| A4 | Name fit | 3 | 2 | README.md:1 and repository name → descriptor-bearing H1 aligns the project name with its primary purpose | Repository name is serviceable but generic; keep the descriptor-bearing README/About positioning. |
-| A5 | Social preview | 3 | 1.5 | `file docs/social-card.png` → PNG, 1280 × 640; visual inspection shows the project name and a concise purpose statement; `gh repo view mikaeltorni/programming_prompts --json usesCustomOpenGraphImage` → false | Half: a suitable image asset exists, but GitHub has no custom social preview set. Upload it through Settings → General → Social preview. |
-| B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
-| B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
-| B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
-| B4 | Visual proof | 3 | 3 | README.md:9 and docs/content-flow.svg → accessible 1280×640 content-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
-| B5 | Instant start | 2 | 2 | README.md:35-43 → clone plus sed quickstart produces the first useful skill output | — |
-| B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
-| C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
-| C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
-| C3 | Keyword coverage | 3 | 3 | README.md H1/first paragraph plus multiple H2 headings → primary phrase is used naturally in useful sections | — |
-| C4 | Runnable examples | 2 | 2 | README.md fenced command blocks → language-tagged, copy-pasteable quickstart commands checked against the local tree | — |
-| C5 | Accessible references | 2 | 2 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | — |
-| C6 | Positioning | 2 | 2 | README.md FAQ, scope, and limitations → project purpose and non-goals are explicit | — |
-| D1 | Question-shaped FAQ | 3 | 3 | README.md → five or more question-shaped FAQ headings with explanatory answers | — |
-| D2 | llms.txt | 2 | N/A | owner policy: no `llms.txt` in any repository — the machine-readable definition is carried by the README and the About text | — |
-| D3 | Definitional sentence | 2 | 2 | README.md and About → the same exact Name-is-category-for-audience sentence is repeated | — |
-| D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
-| D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
-| E1 | License | 3 | 3 | LICENSE.md and gh community profile → MIT License recognized remotely | — |
-| E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
-| E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
-| E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
-| F1 | Published site | 2 | N/A | owner policy: no static docs site — the repository is read on GitHub itself and GitHub Pages stays disabled | — |
-| F2 | Titles and descriptions | 2 | N/A | owner policy: no site pages, so no titles or meta descriptions | — |
-| F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
-| F4 | Crawlability | 2 | N/A | owner policy: no `robots.txt` or `sitemap.xml`, because there is no published site to crawl | — |
-| F5 | Structured data | 2 | N/A | owner policy: no site pages to carry JSON-LD structured data | — |
-| G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
-| G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
-| G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
-| H1 | Own-network cross-links | 3 | 3 | README.md:38-45 → descriptive links to prompt_engineering_for_software_development, prompt_challenge_generator, and coding_tools; each has a reciprocal link back in its README | — |
-| H2 | Directories and lists | 3 | 3 | Fetched listings: [ClaudeAtlas setup-repository-guidelines](https://www.claudeatlas.com/skills/mikaeltorni/setup-repository-guidelines/) and [Awesome Claude Skills source catalog](https://chat2anyllm.github.io/awesome-claude-skills/) both list `mikaeltorni/programming_prompts` | — |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
-| H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/programming_prompts --json pushedAt` → 2026-09-24T12:53:08Z; within the 90-day activity window | — |
-| I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
-| I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
-| I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
+| A1 | About description | 3 | 3 | Live About exactly matches README.md:7 (144 characters). | — |
+| A2 | Topics | 4 | 4 | GitHub returns 14 descriptive topics including codex-skills, claude-code-plugins, coding-agent-prompts, and developer-tools. | — |
+| A3 | Homepage URL | 2 | 0 | GitHub About homepage is empty. | Set the homepage when an in-scope artifact or registry page is available. |
+| A4 | Name fit | 3 | 1.5 | The slug identifies prompt content. README.md:1 scopes it to AI coding agents. | Keep the descriptor in the opening. |
+| A5 | Social preview | 3 | 1.5 | GitHub reports usesCustomOpenGraphImage=false. Published docs/social-card.png is 1280 × 640. | Set the prepared image in GitHub settings. |
+| B1 | H1 | 3 | 3 | README.md:1 has one H1 with the project name and AI Coding-Agent Prompts. | — |
+| B2 | Value proposition | 3 | 3 | README.md:7 tells Codex and Claude Code users what the library provides. | — |
+| B3 | Badges | 2 | 2 | Published README.md:3–5 uses three live Shields badge URLs and checked GitHub destinations. | — |
+| B4 | Visual proof | 3 | 3 | README.md:9 embeds the source-to-skill flow diagram with descriptive alt text. | — |
+| B5 | Instant start | 2 | 1 | The documented fresh clone and sed produce the testing skill. Quickstart begins at README.md:52. | Move the verified quickstart to the opening. |
+| B6 | Navigation | 2 | 2 | README.md:20–29 links the longer guide's major sections. | — |
+| C1 | Required sections | 3 | 3 | README.md includes features, installation and usage, configuration, FAQ, contributing, and license. | — |
+| C2 | Heading semantics | 3 | 3 | Rendered heading tree contains 1 H1, 18 H2s, 19 H3s and no skipped level. | — |
+| C3 | Keyword coverage | 3 | 3 | Primary wording appears in the H1, definition, features heading and installation heading. Related headings cover plugins, direct skills, and dispatch skills. | — |
+| C4 | Runnable examples | 2 | 1 | Twelve rendered fenced examples include one untagged block. Fresh clone and first skill inspection ran successfully. | Identify the untagged example and preserve its content. |
+| C5 | Accessible references | 2 | 2 | All 39 rendered links and image references resolved. The flow diagram has descriptive alt text. | — |
+| C6 | Positioning | 2 | 2 | README.md FAQ distinguishes source skills and plugins from the installer-owned marketplace. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Six rendered FAQ question headings address discovery, packaging, audits, and CLI validation. | — |
+| D2 | llms.txt | 2 | N/A | Owner policy excludes llms.txt. | — |
+| D3 | Definitional sentence | 2 | 2 | GitHub About, README.md:7 and CITATION.cff abstract carry the same definition. | — |
+| D4 | Disambiguation | 2 | 2 | GitHub About and topics distinguish an AI coding-agent prompt library. README.md describes Codex and Claude Code workflows and the separate installer ownership. | — |
+| D5 | Machine-readable metadata | 1 | 1 | Published CITATION.cff provides a matching abstract and repository URL, with version 1.2.0 and MIT. | — |
+| E1 | License | 3 | 3 | GitHub reports SPDX MIT; LICENSE.md, README License, and CITATION.cff agree. | — |
+| E2 | Community files | 2 | N/A | Central owner policy excludes the community files and checklist. | — |
+| E3 | Templates | 2 | N/A | Central owner policy excludes the community files and checklist. | — |
+| E4 | Community Standards | 3 | N/A | Central owner policy excludes the community files and checklist. | — |
+| F1 | Published site | 2 | N/A | Central owner policy excludes an independent docs site. | — |
+| F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes an independent docs site. | — |
+| F3 | Share cards | 2 | N/A | Central owner policy excludes an independent docs site. | — |
+| F4 | Crawlability | 2 | N/A | Central owner policy excludes an independent docs site. | — |
+| F5 | Structured data | 2 | N/A | Central owner policy excludes an independent docs site. | — |
+| G1 | Published artifact | 3 | 0 | GitHub lists zero releases/tags. The project supplies per-plugin source manifests. | Choose a supported distributable milestone with the owner. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | Per-plugin manifests are tracked. No GitHub release or external registry page describes the whole library. | Check metadata parity once a release artifact exists. |
+| G3 | Releases | 2 | 0 | Authenticated GitHub release and tag lists are both empty. | Draft versioned release notes when a suitable milestone exists. |
+| G4 | Install parity | 2 | 0 | The native skill files are available from a fresh clone. No release artifact was available to verify. | Verify the install path against any future release artifact. |
+| H1 | Own-network cross-links | 3 | 1.5 | Verified reciprocal README links with the prompt engineering thesis, Prompt Challenge Generator, and Coding Tools. CLI Setup also links to this source. | Link to the public CLI Setup install section from this source. |
+| H2 | Directories and lists | 3 | 3 | ClaudeAtlas and Awesome Claude Skills both returned pages linking to mikaeltorni/programming_prompts. | — |
+| H3 | Canonical write-up | 2 | 0 | Current README and profile show no standalone canonical write-up or pinned discussion. | Prepare a technical note only when there is a distinct audience and approved placement. |
+| H4 | Profile surfaces | 2 | 0 | Project profile pin and profile README placement have not been verified. | Verify profile placement if this project is selected as a flagship. |
+| I1 | Activity | 2 | 2 | GitHub HEAD 53a7f18 (2026-11-24, Merge branch 'fix/programming_prompts_separate-policy-backfills') matches origin/master. pushedAt=2026-11-24T17:04:27Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | Zero releases, and README describes the library as a work in progress. | Record a stable milestone when ready. |
+| I3 | Triage | 1 | 1 | The combined open GitHub issues and PR endpoint returned zero records. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues. | Record a quickstart entry point if owner authorizes an issue or discussion. |
+
+### Recent default-branch commit graph (I1 evidence)
+
+GitHub API and fetched `origin/master` resolve to `53a7f18d190d18b3f2935e97e36b76fb05b950be`.
+
+```bash
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+```
+
+```text
+*   53a7f18 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
+|\
+| * 03c7afa 2026-11-24 fix: align shared workflow installation metadata
+* | 1f9a75a 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
+|\|
+| * 6aa4927 2026-11-24 docs: explain policy backfill delivery
+* | 87bca0c 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
+|\|
+| * 62fef87 2026-11-24 fix: defer delivery of policy backfills
+* | 19dee41 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
+|\|
+| * 80b7346 2026-11-24 fix: commit policy backfills separately
+|/
+*   5349c50 2026-11-24 Merge external workflow documentation
+|\
+| * 46d9d44 2026-11-24 docs: explain where workflow plans are stored
+* | 011ca88 2026-11-24 Merge external workflow plan guidance
+|\|
+| * 2582d76 2026-11-24 fix: require external workflow plans
+|/
+```
+
+### Verified local README update
+
+Commit `790b363` is merged into local `master` at `e1dd05d`. The verified skill example opens the README, the new CLI Setup link resolves to the documented installation section, and all rendered fenced blocks declare a language. The measured GitHub branch still serves `53a7f18`.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
-| D2 | llms.txt out of scope by owner policy |
-| E2 | community and contribution files are out of scope by owner policy |
-| E3 | community and contribution files are out of scope by owner policy |
-| E4 | community and contribution files are out of scope by owner policy |
-| F1 | static docs site out of scope by owner policy |
-| F2 | static docs site out of scope by owner policy |
-| F3 | static docs site out of scope by owner policy |
-| F4 | static docs site out of scope by owner policy |
-| F5 | static docs site out of scope by owner policy |
+| D2 | Owner policy excludes llms.txt. |
+| E2 | Central owner policy excludes the community files and checklist. |
+| E3 | Central owner policy excludes the community files and checklist. |
+| E4 | Central owner policy excludes the community files and checklist. |
+| F1 | Central owner policy excludes an independent docs site. |
+| F2 | Central owner policy excludes an independent docs site. |
+| F3 | Central owner policy excludes an independent docs site. |
+| F4 | Central owner policy excludes an independent docs site. |
+| F5 | Central owner policy excludes an independent docs site. |
 
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site exists by owner policy. |
+| None | None | 0 | No broken links or other confirmed penalty instances in the measured README. |
 
 ## Pending user actions
-| Action | Why it needs the user | Exact command / draft |
+| Action | Reason | Exact command or draft |
 | --- | --- | --- |
-| Set a truthful non-site About homepage, if one is selected | Repository metadata is a user-owned surface; GitHub Pages is out of scope by owner policy. | gh repo edit mikaeltorni/programming_prompts --homepage <stable-start-url> |
-| Upload docs/social-card.png as the repository social preview | The social preview image can only be set through GitHub settings. | Settings -> General -> Social preview -> Upload docs/social-card.png (already 1280x640) |
-| Publish a canonical write-up or pin the project on the owner profile, if desired | These public profile and publication changes require owner action. | Add a descriptive link to the project in the profile README, or publish a write-up linking to this repository. |
+| Set social preview | The card is ready and GitHub shows its generated preview. | Upload `docs/social-card.png` in Settings → General → Social preview. |
+| Review publication milestones | A release, pinned issue and profile changes require an owner decision. | Prepare the first release around the independently verified skill source bundle. |
+
+| Publish the verified README | GitHub still serves the measured earlier README. | `git -C /home/mk/projects/programming_prompts push origin master` |
 
 ## Round history
 | Round | Date | Score | What changed |
@@ -97,3 +134,4 @@
 | 8 | 2026-09-19 | 69.8/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
 | 9 | 2026-09-19 | 69.8/100 | Fresh re-audit after routing SEO scorecards through the private `seo_optimization` repository; the score is unchanged and this round's documentation correction remains pending push. |
 | 10 | 2026-09-24 | 73.5/100 | Fresh audit corrected the directory-listing evidence from two live catalogs and refreshed the social-preview and activity evidence; no target-repository files changed. |
+| 11 | 2026-11-25 | 69.8/100 | Rechecked public metadata, exact default-branch graph, rendered links, directory entries, and quickstart. Verified local README improvement at `790b363`. |
