@@ -89,6 +89,7 @@ owner request. It was checked against GitHub on 2026-11-25.
 | `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `mt_stack` | `feat/mt_stack_public-linux-stack` | `scorecards/mt_stack.md` |
 | `agent_command_center` | `master` | `scorecards/agent_command_center.md` |
+| `linux_installation_scripts_functions` | `master` | `scorecards/linux_installation_scripts_functions.md` |
 
 ## Inactive repositories retained for history
 

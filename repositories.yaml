@@ -33,6 +33,7 @@ active_private_repositories:
   - linux_codex_claude_code_tts_announcements
   - mt_stack
   - agent_command_center
+  - linux_installation_scripts_functions
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -358,5 +359,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/agent_command_center
     scorecard: scorecards/agent_command_center.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOS_sumg
+    name: linux_installation_scripts_functions
+    full_name: mikaeltorni/linux_installation_scripts_functions
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_installation_scripts_functions
+    scorecard: scorecards/linux_installation_scripts_functions.md
     continuous_seo_review: true
     rename_history: []
