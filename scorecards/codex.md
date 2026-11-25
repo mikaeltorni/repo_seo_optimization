@@ -119,7 +119,7 @@ Commit `754e644cca` is merged in local `main` at `1d36659df4`. Verified render i
 | --- | --- | --- |
 | Fork packaging | The verified release flow is source-based and upstream bundles are managed independently. | Decide whether to maintain a signed, fork-specific install package. |
 
-| Publish the verified Codex fork overview | GitHub still serves the earlier default-branch README. | `git -C /home/mk/projects/codex push origin main` |
+| Publish the verified documentation commit | GitHub still serves `0b03ab5d7`. This candidate contains only the checked README and required documentation assets. | `git -C /home/mk/.local/state/mt-stack-public-seo.kwXNHpGZ/public-docs-candidates.2qqqImg5/codex/checkout push https://github.com/mikaeltorni/codex.git b87b9262cc1eef8c1ae978c471d3737b71805294:refs/heads/main` |
 
 ## Round history
 | Round | Date | Score | What changed |
