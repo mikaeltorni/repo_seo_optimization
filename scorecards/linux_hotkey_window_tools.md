@@ -115,7 +115,7 @@ Verified commit `6cf301eb` in local `master` at `fccb4800`. The README now links
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified README changes | GitHub still serves the independently measured revision. | `git -C /home/mk/projects/linux_hotkey_window_tools push origin master` |
+| Publish the verified documentation commit | GitHub still serves `b852127e4`. This candidate contains only the checked README and required documentation assets. | `git -C /home/mk/.local/state/mt-stack-public-seo.kwXNHpGZ/public-docs-candidates.2qqqImg5/linux_hotkey_window_tools/checkout push https://github.com/mikaeltorni/linux_hotkey_window_tools.git 6f81ee1a727fd8e63ddafb4ef5b70c0bc8643d56:refs/heads/master` |
 | Set the project’s custom social preview | GitHub reports usesCustomOpenGraphImage=False. | Upload the reviewed `docs/social-card.png` using repository settings. |
 | Review packaging and promotion | Separate public releases, directory submissions and profile changes require a supported milestone or an explicit approval. | Confirm the artifact channel, a maintained version, and whether a public support entry point is wanted. |
 
