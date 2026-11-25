@@ -10,17 +10,13 @@ active_public_repositories:
   - FluxImageGenerationAgentSystem
   - linux_taskbar_window_count
   - linux_automatic_window_tiling
+  - linux_codex_claude_code_setup
   - coding_tools
   - prompt_engineering_for_software_development
   - luna_prompts_contest_solutions
   - prompt_challenge_generator
   - codex
   - linux_taskbar_monitor
-
-active_private_repositories:
-  - scripts
-  - linux_codex_claude_code_setup
-  - linux_codex_claude_code_tts_announcements
   - linux_installations_setup
   - linux_configuration_setup
   - linux_task_workspaces
@@ -31,6 +27,10 @@ active_private_repositories:
   - linux_hotkey_window_tools
   - linux_programming_setup
   - linux_window_selection_indicator
+
+active_private_repositories:
+  - scripts
+  - linux_codex_claude_code_tts_announcements
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -96,7 +96,7 @@ repositories:
   - id: R_kgDOTAr_kw
     name: linux_codex_claude_code_setup
     full_name: mikaeltorni/linux_codex_claude_code_setup
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: main
@@ -218,7 +218,7 @@ repositories:
   - id: R_kgDOSwWM-A
     name: linux_installations_setup
     full_name: mikaeltorni/linux_installations_setup
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -230,7 +230,7 @@ repositories:
   - id: R_kgDOSwWN8A
     name: linux_configuration_setup
     full_name: mikaeltorni/linux_configuration_setup
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -242,7 +242,7 @@ repositories:
   - id: R_kgDOU-z5AQ
     name: linux_task_workspaces
     full_name: mikaeltorni/linux_task_workspaces
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: main
@@ -254,7 +254,7 @@ repositories:
   - id: R_kgDOV0UyUg
     name: linux_active_monitor_placement
     full_name: mikaeltorni/linux_active_monitor_placement
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: feat/linux_active_monitor_placement_standalone-placement
@@ -266,7 +266,7 @@ repositories:
   - id: R_kgDOTaSqkw
     name: linux_monitor_window_hotkeys
     full_name: mikaeltorni/linux_monitor_window_hotkeys
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: feat/super-up-only-tile
@@ -278,7 +278,7 @@ repositories:
   - id: R_kgDOSuZUkQ
     name: linux_hotkey_setup
     full_name: mikaeltorni/linux_hotkey_setup
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -290,7 +290,7 @@ repositories:
   - id: R_kgDOS9TFRg
     name: linux_workspaces_setup
     full_name: mikaeltorni/linux_workspaces_setup
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: main
@@ -302,7 +302,7 @@ repositories:
   - id: R_kgDOS_kBhQ
     name: linux_hotkey_window_tools
     full_name: mikaeltorni/linux_hotkey_window_tools
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -314,7 +314,7 @@ repositories:
   - id: R_kgDOSv7CLw
     name: linux_programming_setup
     full_name: mikaeltorni/linux_programming_setup
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
@@ -326,7 +326,7 @@ repositories:
   - id: R_kgDOUks40g
     name: linux_window_selection_indicator
     full_name: mikaeltorni/linux_window_selection_indicator
-    visibility: private
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
