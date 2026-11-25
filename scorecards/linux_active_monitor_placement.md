@@ -98,7 +98,7 @@ Verified commit `045600a5` in local `feat/linux_active_monitor_placement_standal
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified README changes | GitHub still serves the independently measured revision. | `git -C /home/mk/projects/linux_active_monitor_placement push origin feat/linux_active_monitor_placement_standalone-placement` |
+| Publish the verified documentation commit | GitHub still serves `2722e48e7`. This candidate contains only the checked README and required documentation assets. | `git -C /home/mk/.local/state/mt-stack-public-seo.kwXNHpGZ/public-docs-candidates.2qqqImg5/linux_active_monitor_placement/checkout push https://github.com/mikaeltorni/linux_active_monitor_placement.git b414b3d7c78499aca39f2ccff8217dbf21afe1d2:refs/heads/feat/linux_active_monitor_placement_standalone-placement` |
 | Set the project’s custom social preview | GitHub reports usesCustomOpenGraphImage=False. | Upload the reviewed `docs/social-card.png` using repository settings. |
 | Review packaging and promotion | Separate public releases, directory submissions and profile changes require a supported milestone or an explicit approval. | Confirm the artifact channel, a maintained version, and whether a public support entry point is wanted. |
 
