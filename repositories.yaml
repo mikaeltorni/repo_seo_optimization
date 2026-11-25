@@ -27,11 +27,11 @@ active_public_repositories:
   - linux_hotkey_window_tools
   - linux_programming_setup
   - linux_window_selection_indicator
+  - mt_stack
 
 active_private_repositories:
   - scripts
   - linux_codex_claude_code_tts_announcements
-  - mt_stack
   - agent_command_center
   - linux_installation_scripts_functions
 
@@ -339,16 +339,17 @@ repositories:
     rename_history: []
 
   - id: R_kgDOVTyryw
-    name: mt_stack
-    full_name: mikaeltorni/mt_stack
+    name: mt_stack_private_archive
+    full_name: mikaeltorni/mt_stack_private_archive
     visibility: private
     archived: false
     is_fork: false
     default_branch: feat/mt_stack_public-linux-stack
-    canonical_url: https://github.com/mikaeltorni/mt_stack
-    scorecard: scorecards/mt_stack.md
-    continuous_seo_review: true
-    rename_history: []
+    canonical_url: https://github.com/mikaeltorni/mt_stack_private_archive
+    scorecard: scorecards/mt_stack_private_archive.md
+    continuous_seo_review: false
+    inactive_reason: retains the former private history under its approved archive name
+    rename_history: [mt_stack]
 
   - id: R_kgDOSlSPLA
     name: agent_command_center
@@ -371,5 +372,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_installation_scripts_functions
     scorecard: scorecards/linux_installation_scripts_functions.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOV7XcKg
+    name: mt_stack
+    full_name: mikaeltorni/mt_stack
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/mt_stack
+    scorecard: scorecards/mt_stack.md
     continuous_seo_review: true
     rename_history: []

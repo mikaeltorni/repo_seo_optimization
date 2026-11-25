@@ -76,6 +76,7 @@ changes.
 | `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
 | `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
 | `linux_window_selection_indicator` | `master` | `scorecards/linux_window_selection_indicator.md` |
+| `mt_stack` | `master` | `scorecards/mt_stack.md` |
 
 ## Active private repositories by explicit request
 
@@ -87,7 +88,6 @@ owner request. It was checked against GitHub on 2026-11-25.
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
 | `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
-| `mt_stack` | `feat/mt_stack_public-linux-stack` | `scorecards/mt_stack.md` |
 | `agent_command_center` | `master` | `scorecards/agent_command_center.md` |
 | `linux_installation_scripts_functions` | `master` | `scorecards/linux_installation_scripts_functions.md` |
 
@@ -100,6 +100,7 @@ are excluded from continuous SEO review by owner request.
 | --- | --- | --- |
 | `pxpipe` | Removed from continuous private review by owner request | `scorecards/pxpipe.md` |
 | `ARC-AGI-3-Agents` | Removed from continuous private review by owner request | `scorecards/ARC-AGI-3-Agents.md` |
+| `mt_stack_private_archive` | Preserves the private history of the former hub identity | `scorecards/mt_stack_private_archive.md` |
 
 ## Scorecard ownership and layout
 
