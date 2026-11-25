@@ -119,7 +119,7 @@ Commit `790b363` is merged into local `master` at `e1dd05d`. The verified skill 
 | Set social preview | The card is ready and GitHub shows its generated preview. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review publication milestones | A release, pinned issue and profile changes require an owner decision. | Prepare the first release around the independently verified skill source bundle. |
 
-| Publish the verified README | GitHub still serves the measured earlier README. | `git -C /home/mk/projects/programming_prompts push origin master` |
+| Publish the verified documentation commit | GitHub still serves `53a7f18d1`. This candidate contains only the checked README and required documentation assets. | `git -C /home/mk/.local/state/mt-stack-public-seo.kwXNHpGZ/public-docs-candidates.2qqqImg5/programming_prompts/checkout push https://github.com/mikaeltorni/programming_prompts.git 9cd7adf7aee4188f4e3d6a47dfdd8e20e8f238e1:refs/heads/master` |
 
 ## Round history
 | Round | Date | Score | What changed |
