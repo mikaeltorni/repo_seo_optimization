@@ -1,9 +1,9 @@
 # SEO Scorecard — agent_command_center
 
 - Canonical URL: <https://github.com/mikaeltorni/agent_command_center>
-- Round: 1   Date: 2026-11-25   Score: 48.6/100 (36/74 raw, 0 penalty)
+- Round: 2   Date: 2026-11-25   Score: 48.6/100 (36/74 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `fe95638fa587229103590f4d20c38ca97c6034f4`. GitHub repository ID `R_kgDOSlSPLA`; visibility private.
+- GitHub default branch: `master` at `cbf86e7428a6b4d273524cbb8b0e11a04d0112ce`. GitHub repository ID `R_kgDOSlSPLA`; visibility private.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -26,7 +26,7 @@
 | B3 | Badges | 2 | 1 | Published README has all three activity badge kinds. | Use the verified Last commit, Commit activity, and Issues block. |
 | B4 | Visual proof | 3 | 0 | No observed above-the-fold project visual. | Use a real screenshot or documented use-case diagram. |
 | B5 | Instant start | 2 | 1 | The README lists the verified component query from an isolated home. Exported selection parses as JSON. A full installation was not required for this audit. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 2 | README has 2806 lines and 4 rendered section links. | — |
+| B6 | Navigation | 2 | 2 | README has 2811 lines and 4 rendered section links. | — |
 | C1 | Required sections | 3 | 1.5 | Rendered sections include Inspect the coding-agent installer, Repository dependencies, Technology Stack, Project Structure, Installation, Usage. | Keep features, installation, usage, settings, troubleshooting, contributing and licensing findable. |
 | C2 | Heading semantics | 3 | 1.5 | Rendered headings: 35 including 1 H1 and 18 H2. | Fix unclear headings and preserve existing anchors. |
 | C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'Linux coding-agent workspace'. Rendered H1: Agent Command Center — Linux coding-agent workspace. | Use the phrase naturally in the project introduction and relevant guides. |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | N/A | Public promotion would disclose a private repository. | — |
 | H3 | Canonical write-up | 2 | N/A | Public promotion would disclose a private repository. | — |
 | H4 | Profile surfaces | 2 | N/A | Public promotion would disclose a private repository. | — |
-| I1 | Activity | 2 | 2 | HEAD fe95638 (2026-11-25, Merge branch 'docs/agent_command_center_mt-stack-seo') matches origin/master; pushedAt=2026-11-25T04:48:29Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | HEAD cbf86e7 (2026-11-25, Merge branch 'fix/agent_command_center_repository-task-descriptions') matches origin/master; pushedAt=2026-11-25T09:18:34Z. See graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
 | I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
 | I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
@@ -69,6 +69,13 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 ```
 
 ```text
+*   cbf86e7 2026-11-25 Merge branch 'fix/agent_command_center_repository-task-descriptions'
+|\
+| * 0e94f54 2026-11-25 docs(workflow): describe repository-scoped task labels
+* | 7f1727a 2026-11-25 Merge branch 'fix/agent_command_center_repository-task-descriptions'
+|\|
+| * 647e745 2026-11-25 fix(workflow): show repository edit scopes
+|/
 *   fe95638 2026-11-25 Merge branch 'docs/agent_command_center_mt-stack-seo'
 |\
 | * 37f8521 2026-11-25 docs: clarify coding-agent workspace setup
@@ -83,13 +90,11 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 *   52f5ea7 2026-11-24 Merge branch 'fix/agent_command_center_vibe-global-workflow'
 |\
 | * baf986d 2026-11-24 docs(vibe): document workflow startup and prompt reload
-* |   241e127 2026-11-24 Merge branch 'feat/agent_command_center_collapse-workflow-details'
-|\ \
-| * | f4f16f2 2026-11-24 docs: describe the completed workflow box toggle
-* | | e9e7662 2026-11-24 Merge branch 'feat/agent_command_center_collapse-workflow-details'
-|\| |
-| * | 4ae8251 2026-11-24 feat: make the completed workflow box collapsible
 ```
+
+### Verified local changes
+
+Verified the current private GitHub revision and exact README link set under authenticated access. Isolated catalog returns 18 components and the selection export is valid JSON.
 
 ## Not applicable
 | ID | Reason |
@@ -121,3 +126,4 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 | Round | Date | Score | What changed |
 | --- | --- | --- | --- |
 | 1 | 2026-11-25 | 48.6/100 | Verified authenticated source, full branch graph, 18 components, selection JSON, local documentation, and nine GitHub topics. |
+| 2 | 2026-11-25 | 48.6/100 | Reverified the current private default following its workflow-outline documentation update. Isolated component listing and JSON export passed. |
