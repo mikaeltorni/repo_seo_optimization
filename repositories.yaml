@@ -32,6 +32,7 @@ active_private_repositories:
   - scripts
   - linux_codex_claude_code_tts_announcements
   - mt_stack
+  - agent_command_center
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -345,5 +346,17 @@ repositories:
     default_branch: feat/mt_stack_public-linux-stack
     canonical_url: https://github.com/mikaeltorni/mt_stack
     scorecard: scorecards/mt_stack.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOSlSPLA
+    name: agent_command_center
+    full_name: mikaeltorni/agent_command_center
+    visibility: private
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/agent_command_center
+    scorecard: scorecards/agent_command_center.md
     continuous_seo_review: true
     rename_history: []
