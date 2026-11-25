@@ -116,7 +116,7 @@ Verified commit `2a1b0861` in local `master` at `7675d72d`. The README now links
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified README changes | GitHub still serves the independently measured revision. | `git -C /home/mk/projects/linux_installations_setup push origin master` |
+| Publish the verified documentation commit | GitHub still serves `47ac1e0c4`. This candidate contains only the checked README and required documentation assets. | `git -C /home/mk/.local/state/mt-stack-public-seo.kwXNHpGZ/public-docs-candidates.2qqqImg5/linux_installations_setup/checkout push https://github.com/mikaeltorni/linux_installations_setup.git 92ef780da5a2dc2e99314d73f38035e7a4fc5036:refs/heads/master` |
 | Set the project’s custom social preview | GitHub reports usesCustomOpenGraphImage=False. | Upload the reviewed `docs/social-card.png` using repository settings. |
 | Review packaging and promotion | Separate public releases, directory submissions and profile changes require a supported milestone or an explicit approval. | Confirm the artifact channel, a maintained version, and whether a public support entry point is wanted. |
 
