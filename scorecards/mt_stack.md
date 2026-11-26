@@ -94,8 +94,11 @@ Local `master` `ad2eca9` contains the separate CLI Setup linked default,
 cold query previews, LUKS privilege routing, custom sibling checkout paths,
 runner updates and clearer component diagnostics. The Ubuntu VM detected all
 53 workstation defaults with a simulated Back-button mouse. Local tests
-exercised both full preview plans and 210 invalid selections. Native Codex,
-Code Mode IPC and remaining desktop runtime checks on a fresh VM are pending.
+exercised both full preview plans and 210 invalid selections. A subsequent
+fresh VM run exercised native Codex, Code Mode IPC and the desktop runtime.
+Local master `65df4f1` adds the default bottom taskbar and documents a further
+54/54 component check on Ubuntu 24.04.5 with GNOME 46 on X11. The panel
+runner checked eight workspaces and rejected a simulated top reservation.
 The published score reflects GitHub's revision above.
 
 ## Not applicable
