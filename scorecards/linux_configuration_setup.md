@@ -95,6 +95,13 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `675d846ca` matches the verified published README and branch graph. Link audit passed all 16 distinct destinations, including activity badges.
 
+Local commit `4894b9f` fixes the bottom Dash-to-Panel settings and reports
+failed downloads through the installer exit status. The GNOME desktop
+suite passed 43 checks. On Ubuntu 24.04.5 and GNOME 46 X11, an MT Stack
+reconfigure cleared a deliberate top-panel override, and the login reapply
+service completed with the taskbar active at the bottom. The local README
+`ffa3136` documents the tested commands. The published score reflects the GitHub revision above.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
