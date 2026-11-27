@@ -102,6 +102,13 @@ reconfigure cleared a deliberate top-panel override, and the login reapply
 service completed with the taskbar active at the bottom. The local README
 `ffa3136` documents the tested commands. The published score reflects the GitHub revision above.
 
+Local commit `3d11593` applies the default-on dock favorites and detects
+missing pins. The clean Ubuntu VM rendered all eight default favorites,
+preserved seven existing pins and opened Nautilus from the Files favorite.
+The public installer fixture checked missing and reordered pins, a failed
+write, reconfigure and removal. Local README commit `0c5262f` documents
+those commands.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |

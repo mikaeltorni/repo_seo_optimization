@@ -99,6 +99,10 @@ fresh VM run exercised native Codex, Code Mode IPC and the desktop runtime.
 Local master `65df4f1` adds the default bottom taskbar and documents a further
 54/54 component check on Ubuntu 24.04.5 with GNOME 46 on X11. The panel
 runner checked eight workspaces and rejected a simulated top reservation.
+Local master `c6a1d10` records the fresh Ubuntu 24.04.5 X11 run with
+55 workstation defaults, eight visible favorites, five configured Cursor
+extensions and all three linked skill components. The new live runner rejects
+a missing Cursor pin. Both profile catalogs and 210 invalid selections passed.
 The published score reflects GitHub's revision above.
 
 ## Not applicable
