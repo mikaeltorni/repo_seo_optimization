@@ -83,6 +83,21 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 * 7f4c242 2026-11-25 chore: publish MT Stack source snapshot
 ```
 
+### Membership backlink evidence (2026-12-01; supplemental, not a new scored round)
+
+GitHub API reports public hub `master` at `7f77f9488ad3c6ada83d43103bfbbc90731dc638`.
+Its published registry lists 12 owners. Fetching each owner's published default-branch
+README found a link to the hub in three: `linux_automatic_window_tiling`,
+`linux_taskbar_window_count`, and `linux_taskbar_monitor`. The other nine did not
+contain the hub URL. This is a new observation, not a recalculation of the older
+round 3 H1 score; a complete fresh round remains necessary before rescoring.
+
+The local registries and published registry together identify 13 owners. All 13
+local default checkouts now put the same linked Mt_stack membership sentence
+immediately below the README title. These local documentation commits have not
+been published, so they do not establish the corresponding GitHub content.
+Both local hub instruction files require the same sentence for newly linked owners.
+
 ### Published quickstart and local verification
 
 Published `master` at `7f77f94` passed an anonymous fresh clone,
