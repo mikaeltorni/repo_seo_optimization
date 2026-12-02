@@ -117,6 +117,22 @@ absent, then both CLIs and Phrase Automation's generated service unit in a secon
 home. Native provider and GNOME actions used fixtures. Both owner READMEs now
 link to this hub. The scored evidence still reflects the published revision.
 
+### Component prerequisite evidence (2026-12-02)
+
+The public repository inventory matched all 29 tracked public identities.
+GitHub still serves public `master` at `7f77f948ad3c6ada83d43103bfbbc90731dc638`,
+which matches the fetched remote-tracking ref. The local public hub contains
+`3ed1d97` and `e24dfb9` for component dependency planning and `b168bc9` and
+`6c9a73f` for the installer guide. The local archive contains `d58ab18`,
+`7d4fb68`, and `bd0420a` for its corresponding profile changes.
+
+Both hub suites passed using isolated checkouts and terminal fixtures. An
+isolated TTS checkout delegated the missing Codex CLI once, then reused it on
+reconfigure. The owner suite passed 252 tests. Fourteen affected owner
+READMEs place the dependency note directly after Mt_stack attribution. These
+are local results, and the published evidence and score above remain tied
+to the measured GitHub revision.
+
 ### Published quickstart and local verification
 
 Published `master` at `7f77f94` passed an anonymous fresh clone,
