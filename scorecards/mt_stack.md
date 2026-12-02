@@ -122,16 +122,18 @@ link to this hub. The scored evidence still reflects the published revision.
 The public repository inventory matched all 29 tracked public identities.
 GitHub still serves public `master` at `7f77f948ad3c6ada83d43103bfbbc90731dc638`,
 which matches the fetched remote-tracking ref. The local public hub contains
-`3ed1d97` and `e24dfb9` for component dependency planning and `b168bc9` and
-`6c9a73f` for the installer guide. The local archive contains `d58ab18`,
-`7d4fb68`, and `bd0420a` for its corresponding profile changes.
+`3ed1d97`, `e24dfb9`, and `88f49b9` for component dependency planning and
+`b168bc9`, `6c9a73f`, and `1bea20b` for the installer guide. The local archive
+contains `d58ab18`, `7d4fb68`, `bd0420a`, and `a8fc99d` for its profile changes.
 
-Both hub suites passed using isolated checkouts and terminal fixtures. An
-isolated TTS checkout delegated the missing Codex CLI once, then reused it on
-reconfigure. The owner suite passed 252 tests. Fourteen affected owner
-READMEs place the dependency note directly after Mt_stack attribution. These
-are local results, and the published evidence and score above remain tied
-to the measured GitHub revision.
+Both hub suites passed using isolated checkouts and terminal fixtures, including
+single-owner configuration. An isolated TTS checkout delegated the missing
+Codex CLI once, then reused it on reconfigure. The TTS owner suite passed 252
+tests, and the original setup chain passed 55 compatibility tests. Live owner
+catalogs confirmed 44 dependency entries across four profiles. Fourteen affected
+owner READMEs place the dependency note directly after Mt_stack attribution.
+These are local results. The published evidence and score above remain tied to
+the measured GitHub revision.
 
 ### Published quickstart and local verification
 
