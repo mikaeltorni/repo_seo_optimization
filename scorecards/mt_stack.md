@@ -98,6 +98,25 @@ immediately below the README title. These local documentation commits have not
 been published, so they do not establish the corresponding GitHub content.
 Both local hub instruction files require the same sentence for newly linked owners.
 
+### Private workstation integration evidence (2026-12-02)
+
+GitHub reports the hub's public master at `7f77f9488ad3c6ada83d43103bfbbc90731dc638`.
+Its published public registry excludes Agent Command Center and Phrase
+Automation. Its published workstation profile predates the Phrase Automation
+entry. GitHub reports both owner repositories as private.
+
+Local clean-history master `4e5388b` adds Phrase Automation to the optional
+workstation profile. Agent Command Center can be selected independently. The
+CLI and interactive menu install ACC before Phrase Automation when needed and
+reuse the installed API on a repeat installation. The public linked registry
+is unchanged by this integration.
+
+Both local hub suites passed. Clean-home probes ran the real owner installers
+and verified the installed ACC help and session list with Phrase Automation
+absent, then both CLIs and Phrase Automation's generated service unit in a second
+home. Native provider and GNOME actions used fixtures. Both owner READMEs now
+link to this hub. The scored evidence still reflects the published revision.
+
 ### Published quickstart and local verification
 
 Published `master` at `7f77f94` passed an anonymous fresh clone,
