@@ -3,7 +3,7 @@
 - Canonical URL: <https://github.com/mikaeltorni/agent_command_center>
 - Round: 6   Date: 2026-12-05   Score: 66.2/100 (49/74 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `35a2560ade2d204da07a97478a76d447c79caa9d`. GitHub repository ID `R_kgDOSlSPLA`. Visibility private.
+- GitHub default branch: `master` at `544370bf0ea11f6d3af4efd3613d3bba9dad77dd`. GitHub repository ID `R_kgDOSlSPLA`. Visibility private.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -55,7 +55,7 @@
 | H2 | Directories and lists | 3 | N/A | Public promotion would disclose a private repository. | — |
 | H3 | Canonical write-up | 2 | N/A | Public promotion would disclose a private repository. | — |
 | H4 | Profile surfaces | 2 | N/A | Public promotion would disclose a private repository. | — |
-| I1 | Activity | 2 | 2 | HEAD 35a2560 (2026-12-05, Merge branch chore/agent_command_center_release-readiness) matches origin/master. GitHub pushedAt=2026-12-05T16:33:17Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | HEAD 544370b (2026-12-05, Merge branch chore/agent_command_center_release-readiness) matches origin/master. GitHub pushedAt=2026-12-05T16:45:13Z. See graph below. | — |
 | I2 | Release cadence | 1 | 0 | Zero GitHub release records. | Date the first release when authorized. |
 | I3 | Triage | 1 | 1 | Authenticated GraphQL reports zero open issues and pull requests; Issues enabled. | — |
 | I4 | Entry point | 1 | 0 | Authenticated GraphQL reports zero pinned issues and Discussions disabled. | Pin a quickstart when public publishing is authorized. |
@@ -69,6 +69,10 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 ```
 
 ```text
+*   544370b 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
+|\
+| * 5d390a0 2026-12-05 test: await X11 help overlay window state
+|/
 *   35a2560 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
 |\
 | * b2fee46 2026-12-05 docs: document native ACC workstation prerequisites
@@ -86,14 +90,11 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 *   5b7f69f 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
 |\
 | * 6a0ed61 2026-12-05 docs: explain ACC checkout discovery with Mt_stack
-* | 78de4a8 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
-|\|
-| * c3e9613 2026-12-05 fix: discover ACC dependencies beside its checkout
 ```
 
 ### Verified local changes
 
-All 29 public GitHub repository IDs and their metadata matched the owner registry. Authenticated GitHub served the README from `35a2560`. It matches the final candidate README. ACC's About text and 11 topics remain in place. The MIT license API response, three badge files and zero tags and releases were checked again.
+All 29 public GitHub repository IDs and their metadata matched the owner registry. Authenticated GitHub served the README from `35a2560`. The current GitHub default `544370bf` differs only in the X11 help-overlay test, so the final candidate README is identical. ACC's About text and 11 topics remain in place. The MIT license API response, three badge files and zero tags and releases were checked again.
 
 `uv lock --check` and `uv build` passed from local ACC release candidate `544370bf0ea11f6d3af4efd3613d3bba9dad77dd`. The source tarball SHA-256 is `7e48a54518f440577773b36950dd2601ec62c329ecdf3cd02d406deb6704c4b3`. It contains the bundled installer framework, README, change log, smoke test, MIT license and a disclaimer identical to the published Mt_stack disclaimer. The built wheel metadata names MIT and lists both legal files.
 
