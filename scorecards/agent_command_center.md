@@ -1,9 +1,9 @@
 # SEO Scorecard — agent_command_center
 
 - Canonical URL: <https://github.com/mikaeltorni/agent_command_center>
-- Round: 4   Date: 2026-12-05   Score: 66.2/100 (49/74 raw, 0 penalty)
+- Round: 5   Date: 2026-12-05   Score: 66.2/100 (49/74 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `e0080b151ee3152d2c28b0b1f601609a95deb41e`. GitHub repository ID `R_kgDOSlSPLA`. Visibility private.
+- GitHub default branch: `master` at `5b7f69fce189cf39404dc3657a38186142e304d8`. GitHub repository ID `R_kgDOSlSPLA`. Visibility private.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -25,8 +25,8 @@
 | B2 | Value proposition | 3 | 3 | The standalone definition appears immediately after the stack attribution, before badges and the feature list. | — |
 | B3 | Badges | 2 | 2 | All three linked badge sources are served from private HEAD. The December 5 snapshot shows last commit 2026-12-05, 1011 commits in 30 days at 67af4b1 and zero open issues at measurement. | Refresh the dated snapshot in a future maintenance round. |
 | B4 | Visual proof | 3 | 3 | GitHub HTML contains the above-the-fold Mermaid session lifecycle with a title and description. It shows launch, tracking and reopening in three steps. | — |
-| B5 | Instant start | 2 | 1 | README links installation and shows the verified component discovery form. A complete default desktop/provider setup was outside the fixture smoke. | Rerun the standalone and workstation default install on a fresh supported desktop for release parity. |
-| B6 | Navigation | 2 | 2 | The 3292-line README begins with working links to installation, usage, configuration, FAQ and the legal files. | — |
+| B5 | Instant start | 2 | 1 | README links installation and shows the verified component discovery form. Both hub revisions pass selected setup with prepared checkouts. Full default desktop and native-provider installation remains unmeasured. | Rerun the standalone and workstation default install on a fresh supported desktop for release parity. |
+| B6 | Navigation | 2 | 2 | The 3295-line README begins with working links to installation, usage, configuration, FAQ and the legal files. | — |
 | C1 | Required sections | 3 | 3 | GitHub headings now include the Linux coding-agent workspace feature overview, installation prerequisites, Usage, Configuration, Troubleshooting, Contributing and linked license. | — |
 | C2 | Heading semantics | 3 | 3 | GitHub HTML contains 46 headings including one H1. Source parsing found no skipped levels. | — |
 | C3 | Keyword coverage | 3 | 1.5 | The exact primary phrase is in the H1, first product paragraph and one H2. Natural terms cover tmux sessions, Codex CLI, provider setup, session listing and tracking. | Use the primary term where it clarifies a section. |
@@ -50,12 +50,12 @@
 | G1 | Published artifact | 3 | 0 | Authenticated GitHub lists zero releases and no published artifact. uv build produced local source and wheel distributions only. | Use the local source candidate for owner review before publishing. |
 | G2 | Registry metadata mirrors the repo | 3 | 0 | No published registry or release metadata to compare. The built source candidate metadata agrees with GitHub About. | Check the release page once the source candidate is authorized. |
 | G3 | Releases | 2 | 1 | CHANGELOG.md contains the initial unreleased notes. GitHub serves zero tags and releases. | Set a release version and tag after the owner approves. |
-| G4 | Install parity | 2 | 0 | The local 0.1.0 source archive passed the Ubuntu 24.04 integration test with real ACC and local mt_stack installers and fixture native providers. No released artifact exists to test. | Verify a published archive on a fresh Ubuntu GNOME desktop with native providers. |
-| H1 | Own-network cross-links | 3 | 0 | Authenticated private ACC links to public mt_stack. Published mt_stack 7f77f94 mentions ACC and shows the workstation command, but ACC is private and the latest stack staging code is local. | Verify admission and reciprocal links after visibility approval and after the hub changes are released. |
+| G4 | Install parity | 2 | 0 | The 0.1.0 source archive passed Ubuntu 24.04 integration using both published and local mt_stack installers and fixture native providers. No released artifact exists to test. | Verify a published archive on a fresh Ubuntu GNOME desktop with native providers. |
+| H1 | Own-network cross-links | 3 | 0 | Authenticated private ACC links to public mt_stack. Published mt_stack 7f77f94 mentions ACC and shows the workstation command, but ACC is private and automatic dependency staging is in the local hub. | Verify admission and reciprocal links after visibility approval and after the hub changes are released. |
 | H2 | Directories and lists | 3 | N/A | Public promotion would disclose a private repository. | — |
 | H3 | Canonical write-up | 2 | N/A | Public promotion would disclose a private repository. | — |
 | H4 | Profile surfaces | 2 | N/A | Public promotion would disclose a private repository. | — |
-| I1 | Activity | 2 | 2 | HEAD e0080b1 (2026-12-05, Merge branch chore/agent_command_center_release-readiness) matches fetched origin/master. GitHub pushedAt=2026-12-05T13:38:51Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | HEAD 5b7f69f (2026-12-05, Merge branch chore/agent_command_center_release-readiness) matches fetched origin/master. GitHub pushedAt=2026-12-05T13:46:05Z. See graph below. | — |
 | I2 | Release cadence | 1 | 0 | Zero GitHub release records. | Date the first release when authorized. |
 | I3 | Triage | 1 | 1 | Authenticated GraphQL reports zero open issues and pull requests; Issues enabled. | — |
 | I4 | Entry point | 1 | 0 | Authenticated GraphQL reports zero pinned issues and Discussions disabled. | Pin a quickstart when public publishing is authorized. |
@@ -69,8 +69,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 ```
 
 ```text
-*   e0080b1 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
+*   5b7f69f 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
 |\
+| * 6a0ed61 2026-12-05 docs: explain ACC checkout discovery with Mt_stack
+* | 78de4a8 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
+|\|
+| * c3e9613 2026-12-05 fix: discover ACC dependencies beside its checkout
+* | e0080b1 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
+|\|
 | * d64b99a 2026-12-05 docs: prepare ACC for release discovery
 | *   7d39289 2026-12-05 Sync current ACC master before release discovery updates
 | |\
@@ -87,23 +93,17 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 | |/ /
 |/| /
 | |/
-| * 72534a7 2026-12-05 test: isolate AFK launcher interpreter selection
-* | 1e17767 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
-|\|
-| * 763016d 2026-12-05 docs: document ACC release setup and workstation verification
-| *   9c7943f 2026-12-05 Merge current ACC master into release preparation
-| |\
-| |/
-|/|
 ```
 
 ### Verified local changes
 
 The owner inventory contained 29 public repositories. All immutable IDs and current metadata matched the registry. GitHub private About and topics were updated from their round 3 baseline while ACC retained private visibility. Authenticated GitHub served the updated README and three stored badge images.
 
-`uv lock --check` and `uv build` passed. The local `agent_command_center-0.1.0.tar.gz` includes the shared framework, installer, README, change log, license, disclaimer and smoke test. Its SHA-256 is `b9d02bc0c117e0284b51a9c398e314915516cf5fee978c18d8704065c6c31961`. Ubuntu 24.04 with network disabled passed `bash tests/check_mt_stack_install.sh /stack /prompts` from the extracted archive and the local public hub at `6b746e8`. The real hub and ACC ran with fixture native-provider and focus-indicator actions. This verified dry run, selected install, reconfiguration, installed help and session listing. The Ubuntu 24.04 system Python 3.12 suite passed with 3493 tests, 8 skipped and 7 passing subtests. Installed ACC help matched the requested environment options and the tracker service was active after refresh.
+`uv lock --check` and `uv build` passed. The local `agent_command_center-0.1.0.tar.gz` was built from exact default commit `5b7f69fc`, with SHA-256 `5a686703c7edd49f543804993f9bddb17c0ffede0637df9e40da1fee5b6a5945`. It contains the bundled framework, installer, README, change log, license, disclaimer and smoke test. The candidate scan returned the same test-only correlation key.
 
-The local hub's suite passed. Running the same archive smoke against GitHub hub revision `7f77f94` reproduced exit 1 during dependency resolution. That revision did not pass the custom checkout paths to ACC, so ACC looked for the outline owner under the fixture home. The redacted Gitleaks review of all 247 GitHub branch heads at the start of this work found seven generic matches, six LM Studio model identifier occurrences and one test-only correlation key.
+Ubuntu 24.04 with network disabled passed `bash tests/check_mt_stack_install.sh /stack /prompts` from the exact archive against published `7f77f94` and local `6b746e8`. The real hub and ACC ran with fixture native-provider and focus-indicator actions. Both runs verified dry run, selected install, reconfiguration, installed help and session listing with staged owner checkouts under a custom parent. The earlier published-hub test exited 1 when ACC looked for the outline owner under the fixture home. The candidate reuses prepared adjacent checkouts. The local hub also passed its separate fresh-fetch and dependency routing suite.
+
+The final Ubuntu 24.04 Python 3.12 suite passed 3493 tests, with 8 skipped and 7 passing subtests. The installer update passed 109 focused tests. Isolated packaged discovery returned 18 components with valid selection JSON and no runtime deployment. The installed tracker service is active. The redacted Gitleaks review of all 247 GitHub branch heads at the start of this work found seven generic matches, six LM Studio model identifier occurrences and one test-only correlation key.
 
 ## Not applicable
 | ID | Reason |
@@ -130,7 +130,7 @@ The local hub's suite passed. Running the same archive smoke against GitHub hub 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
 | Release authorization | ACC is private and GitHub serves zero tags or releases. Selecting a source snapshot and changing visibility are owner decisions. | Suggested first release title: Agent Command Center 0.1.0. Use the Unreleased section in CHANGELOG.md as the release notes after the checkout and desktop verification. |
-| Public hub publication | The local public hub contains staging and dependency routing that the current GitHub hub does not serve. | Review the pending mt_stack history and publish the verified workstation update when authorized. |
+| Public hub publication | The local public hub contains automatic checkout staging and prerequisite ordering. The published hub works with pre-staged checkouts. | Keep the documented manual staging steps until the owner releases the local workstation update. |
 | Social preview and pinned entry point | GitHub has no custom social image or pinned quickstart. | Social preview caption: Agent Command Center, a Linux coding-agent workspace. Quickstart draft: Preview the installer components, choose standalone or Mt_stack installation, then run acc sessions list. |
 | Public reach | The published artifact, reciprocal links, and public indexing need a public ACC release. | Verify the public release URL, publish the reciprocal link, and measure discoverability after anonymous access works. |
 
@@ -141,3 +141,4 @@ The local hub's suite passed. Running the same archive smoke against GitHub hub 
 | 2 | 2026-11-25 | 48.6/100 | Reverified the current private default following its workflow-outline documentation update. Isolated component listing and JSON export passed. |
 | 3 | 2026-12-05 | 39.9/100 | Reaudited the private GitHub default after installer, legal and workstation changes. Verified the authenticated metadata, commit graph, README, badge sources and release records. |
 | 4 | 2026-12-05 | 66.2/100 | Verified private GitHub metadata and rendered README, source package and legal metadata, clean archive smoke and current GitHub release state. |
+| 5 | 2026-12-05 | 66.2/100 | Checked the current private GitHub revision and verified the source archive on both mt_stack revisions after adding adjacent-checkout discovery. The remote release and public visibility are still pending. |
