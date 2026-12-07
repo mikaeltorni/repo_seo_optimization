@@ -1,6 +1,6 @@
 # SEO Optimization Repository Instructions
 
-These instructions govern the local `seo_optimization` repository and every
+These instructions govern the local `repo_seo_optimization` repository and every
 SEO/documentation maintenance run it coordinates.
 
 ## Mandatory initialization reconciliation
@@ -77,13 +77,14 @@ changes.
 | `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
 | `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
 | `linux_window_selection_indicator` | `master` | `scorecards/linux_window_selection_indicator.md` |
+| `linux_agent_command_center` | `master` | `scorecards/linux_agent_command_center.md` |
 | `linux_installation_scripts_functions` | `master` | `scorecards/linux_installation_scripts_functions.md` |
 | `mt_stack` | `master` | `scorecards/mt_stack.md` |
 | `linux_taskbar_agentic_coding_cli_status_bar` | `master` | `scorecards/linux_taskbar_agentic_coding_cli_status_bar.md` |
 | `linux_lmstudio_local_agents` | `master` | `scorecards/linux_lmstudio_local_agents.md` |
 | `linux_luks_configuration` | `master` | `scorecards/linux_luks_configuration.md` |
 | `linux_kitty_terminal_description` | `master` | `scorecards/linux_kitty_terminal_description.md` |
-| `claude_code_status_bar` | `master` | `scorecards/claude_code_status_bar.md` |
+| `linux_coding_agents_status_bar` | `master` | `scorecards/linux_coding_agents_status_bar.md` |
 
 ## Active private repositories by explicit request
 
@@ -94,7 +95,6 @@ owner request. It was checked against GitHub on 2026-11-25.
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
 | `scripts` | `master` | `scorecards/scripts.md` |
-| `agent_command_center` | `master` | `scorecards/agent_command_center.md` |
 
 ## Inactive repositories retained for history
 
@@ -234,7 +234,7 @@ not a site — keep them.
 
 ## Central ownership of this policy
 
-This private repository is the single source of truth for SEO and
+This repository is the single source of truth for SEO and
 discoverability policy, audit workflows, scorecards, and target-repository
 cleanup rules. Do not copy SEO-only instructions into a target repository's
 `AGENTS.md`, including rules about static docs sites, `llms.txt`, repository
@@ -278,7 +278,7 @@ When an active public repository needs improvement:
    authorized.
 
 The front-facing repository's deletion of its old scorecard is a separate
-commit whose message must say that the scorecard moved to `seo_optimization`.
+commit whose message must say that the scorecard moved to `repo_seo_optimization`.
 Do not rewrite the front repository's history. The deletion commit preserves all
 earlier scorecard commits in `git log --follow`.
 
@@ -294,7 +294,7 @@ docs(scorecard): add programming_prompts audit
 Use a separate migration/removal commit in the source repository, for example:
 
 ```text
-docs(seo): move scorecard to seo_optimization
+docs(seo): move scorecard to repo_seo_optimization
 ```
 
 Before committing a scorecard, run the checker and fix everything it reports:
@@ -311,8 +311,8 @@ measurement taken in the current audit.
 
 ## Safety and publication boundary
 
-This repository is intended to remain local/private. Never push it, create a
-remote, publish a docs site, submit directory listings, edit the owner's profile,
+This repository is public. Never push changes, create a remote, publish a docs
+site, submit directory listings, edit the owner's profile,
 or send external messages without explicit authorization in the current task.
 Remote About descriptions/topics are separate metadata writes; record them and
 verify them, but do not infer permission to publish repository history.

@@ -1,6 +1,6 @@
-# SEO Scorecard — agent_command_center
+# SEO Scorecard — linux_agent_command_center
 
-- Canonical URL: <https://github.com/mikaeltorni/agent_command_center>
+- Canonical URL: <https://github.com/mikaeltorni/linux_agent_command_center>
 - Round: 6   Date: 2026-12-05   Score: 66.2/100 (49/74 raw, 0 penalty)
 - Verdict: in progress
 - GitHub default branch: `master` at `544370bf0ea11f6d3af4efd3613d3bba9dad77dd`. GitHub repository ID `R_kgDOSlSPLA`. Visibility private.
