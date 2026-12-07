@@ -28,17 +28,17 @@ active_public_repositories:
   - linux_hotkey_window_tools
   - linux_programming_setup
   - linux_window_selection_indicator
+  - linux_agent_command_center
   - linux_installation_scripts_functions
   - mt_stack
   - linux_taskbar_agentic_coding_cli_status_bar
   - linux_lmstudio_local_agents
   - linux_luks_configuration
   - linux_kitty_terminal_description
-  - claude_code_status_bar
+  - linux_coding_agents_status_bar
 
 active_private_repositories:
   - scripts
-  - agent_command_center
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -347,7 +347,7 @@ repositories:
     name: mt_stack_private_archive
     full_name: mikaeltorni/mt_stack_private_archive
     visibility: private
-    archived: false
+    archived: true
     is_fork: false
     default_branch: feat/mt_stack_public-linux-stack
     canonical_url: https://github.com/mikaeltorni/mt_stack_private_archive
@@ -357,16 +357,16 @@ repositories:
     rename_history: [mt_stack]
 
   - id: R_kgDOSlSPLA
-    name: agent_command_center
-    full_name: mikaeltorni/agent_command_center
-    visibility: private
+    name: linux_agent_command_center
+    full_name: mikaeltorni/linux_agent_command_center
+    visibility: public
     archived: false
     is_fork: false
     default_branch: master
-    canonical_url: https://github.com/mikaeltorni/agent_command_center
-    scorecard: scorecards/agent_command_center.md
+    canonical_url: https://github.com/mikaeltorni/linux_agent_command_center
+    scorecard: scorecards/linux_agent_command_center.md
     continuous_seo_review: true
-    rename_history: []
+    rename_history: [agent_command_center]
 
   - id: R_kgDOS_sumg
     name: linux_installation_scripts_functions
@@ -441,13 +441,13 @@ repositories:
     rename_history: []
 
   - id: R_kgDOS26I2A
-    name: claude_code_status_bar
-    full_name: mikaeltorni/claude_code_status_bar
+    name: linux_coding_agents_status_bar
+    full_name: mikaeltorni/linux_coding_agents_status_bar
     visibility: public
     archived: false
     is_fork: false
     default_branch: master
-    canonical_url: https://github.com/mikaeltorni/claude_code_status_bar
-    scorecard: scorecards/claude_code_status_bar.md
+    canonical_url: https://github.com/mikaeltorni/linux_coding_agents_status_bar
+    scorecard: scorecards/linux_coding_agents_status_bar.md
     continuous_seo_review: true
-    rename_history: []
+    rename_history: [claude_code_status_bar]

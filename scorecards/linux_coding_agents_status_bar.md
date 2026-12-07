@@ -1,6 +1,6 @@
-# SEO Scorecard — claude_code_status_bar
+# SEO Scorecard — linux_coding_agents_status_bar
 
-- Canonical URL: <https://github.com/mikaeltorni/claude_code_status_bar>
+- Canonical URL: <https://github.com/mikaeltorni/linux_coding_agents_status_bar>
 - Round: 2   Date: 2026-11-25   Score: 27.2/100 (24/81 raw, 2 penalty)
 - Verdict: in progress
 - GitHub default branch: `master` at `9ec8bfc51689bb8fbfa178e211febf2444fc1b1f`. Immutable GitHub ID `R_kgDOS26I2A`.

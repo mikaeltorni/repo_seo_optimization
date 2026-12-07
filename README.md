@@ -1,6 +1,6 @@
-# seo_optimization — Private SEO Scorecards
+# repo_seo_optimization — Repository SEO Scorecards
 
-This private repository owns the continuous SEO and documentation scorecards
+This repository owns the continuous SEO and documentation scorecards
 for Mikael Törni's public repositories and explicitly opted-in private
 repositories. The scorecards are deliberately kept out of the front-facing
 project repositories so those repositories remain focused on their actual
@@ -100,6 +100,6 @@ front-facing repositories. Their histories remain intact there; the removal is
 performed as a new commit after each scorecard is added here. No existing
 commits are rewritten, squashed, or deleted.
 
-This repository remains private. Pushes, directory submissions, and profile
+This repository is public. Pushes, directory submissions, and profile
 changes require the owner's authorization; repository metadata changes are
 tracked separately from commits and verified after application.
