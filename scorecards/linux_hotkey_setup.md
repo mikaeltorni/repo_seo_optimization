@@ -113,6 +113,15 @@ Local commit `281046c` adds clone and catalog commands using the canonical
 checkout name. The read-only preview ran from a fresh clone at the measured
 GitHub revision. The README also uses the public MT Stack manifest for setup membership.
 
+### Local citation and publication review
+
+Local citation commit `29e9f98` passed the CFF 1.2.0 schema check. Its
+description and canonical URL match GitHub, its keywords are existing project
+topics, and its license matches the published MIT license. The isolated review
+branch `docs/linux_hotkey_setup_seo-publication` at `cee48ff` changes only `CITATION.cff`
+relative to the exact published head. The published score still reflects the
+GitHub branch.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |

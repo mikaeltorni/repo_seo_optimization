@@ -99,6 +99,15 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “(empty)”. Previous topics were ai-agents, gguf, lm-studio, local-llm, openai-compatible. Previous homepage was empty. Source commit `5b7c387` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://github.com/mikaeltorni/linux_lmstudio_local_agents/commits/master (inconclusive).
 
+### Local citation and publication review
+
+Local citation commit `9eadee3` passed the CFF 1.2.0 schema check. Its
+description and canonical URL match GitHub, its keywords are existing project
+topics, and its license matches the published MIT license. The isolated review
+branch `docs/linux_lmstudio_local_agents_seo-publication` at `bc61e86` changes only `CITATION.cff`
+relative to the exact published head. The published score still reflects the
+GitHub branch.
+
 ## Not applicable
 
 | ID | Reason |
