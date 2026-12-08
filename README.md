@@ -55,6 +55,17 @@ The physical directory should match GitHub's current name exactly, and
 `origin` should point to the same repository. SSH and HTTPS URLs are both
 valid. Linked Git worktrees can use task-specific directory names.
 
+Run the registry checker with Git installed to verify all active public
+checkouts together. Replace the path with the directory that holds your
+checkouts.
+
+```bash
+python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects
+```
+
+This checks each expected directory and its Git `origin` against the registry
+on disk. Use the GitHub identity check above when reconciling changes on GitHub.
+
 ## Operating model
 
 1. Read [AGENTS.md](AGENTS.md) before doing any work.
