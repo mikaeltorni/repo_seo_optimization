@@ -1,9 +1,9 @@
 # SEO Scorecard — repo_seo_optimization
 
 - Canonical URL: <https://github.com/mikaeltorni/repo_seo_optimization>
-- Round: 1   Date: 2026-12-08   Score: 9.9/100 (8/81 raw, 0 penalty)
+- Round: 2   Date: 2026-12-08   Score: 31.5/100 (25.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `fa2af6df5b38f7dc87773fd7325e37671126cce8`. Repository ID `R_kgDOUFuCdA`.
+- GitHub default branch: `main` at `fa2af6df5b38f7dc87773fd7325e37671126cce8`. GitHub repository ID `R_kgDOUFuCdA`; visibility public.
 
 ## Keyword model
 
@@ -16,36 +16,31 @@
 
 ## Criteria
 
-This initial review records the published README, repository tree, GitHub metadata,
-tags, releases and default-branch graph. Rows without qualifying measurements
-receive zero. The initial review has not verified every link, install command,
-search result, registry, social preview or profile surface.
-
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 0 | GitHub About: (empty). The opening README does not substantiate all full-credit requirements. | — |
-| A2 | Topics | 4 | 0 | GitHub repository metadata reports zero topics. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub About has no homepage URL. | — |
-| A4 | Name fit | 3 | 1.5 | The canonical GitHub slug is repo_seo_optimization. The README uses seo_optimization — Private SEO Scorecards as its title. | — |
-| A5 | Social preview | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B1 | H1 | 3 | 1.5 | Published README heading: seo_optimization — Private SEO Scorecards. | — |
-| B2 | Value proposition | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B3 | Badges | 2 | 0 | The published README opening lacks the Last commit, Commit activity and Issues badge block. | — |
-| B4 | Visual proof | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B5 | Instant start | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B6 | Navigation | 2 | 2 | The published README is 105 lines. | — |
-| C1 | Required sections | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C2 | Heading semantics | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C3 | Keyword coverage | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C4 | Runnable examples | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C5 | Accessible references | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C6 | Positioning | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| D1 | Question-shaped FAQ | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
+| A1 | About description | 3 | 0 | Current GitHub About states GitHub repository SEO scorecards track topics and README evidence, with a Python checker for inventory and score consistency. The published opening still calls this public repository private. | Publish the corrected opening. |
+| A2 | Topics | 4 | 4 | GitHub lists 11 relevant topics: documentation, github, github-seo, github-topics, python, readme, readme-audit, repository-discoverability, repository-management, scorecards, seo. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to a verified [start section](https://github.com/mikaeltorni/repo_seo_optimization#verifying-a-round). | — |
+| A4 | Name fit | 3 | 1.5 | The known GitHub slug and physical directory are both `repo_seo_optimization`. The opening identifies GitHub repository SEO scorecards. | Use the canonical name in the heading. |
+| A5 | Social preview | 3 | 0 | GitHub has no custom preview and the published tree has no dedicated social card. | Prepare a project preview. |
+| B1 | H1 | 3 | 1.5 | The README opens with one H1, seo_optimization — Private SEO Scorecards. | Include the canonical project and accurate scope. |
+| B2 | Value proposition | 3 | 0 | The published opening incorrectly describes a public repository as private. | Publish the corrected definition. |
+| B3 | Badges | 2 | 0 | The published opening lacks the required activity badge block. | Review branch `70bbae3` contains all three badges. |
+| B4 | Visual proof | 3 | 0 | There is no project diagram or screenshot near the published README opening. | Show a representative output. |
+| B5 | Instant start | 2 | 1 | The README checker command passed and checked all files in the exact published checkout. The published guide assumes a local checkout. | Document the clone-to-preview route. |
+| B6 | Navigation | 2 | 2 | The published guide is 105 lines, below the navigation threshold. | — |
+| C1 | Required sections | 3 | 1.5 | The guide documents registry entries, audit workflow, scope, published evidence and checker usage. | Add usage context where needed. |
+| C2 | Heading semantics | 3 | 1.5 | The guide uses one top-level title and nested documentation sections. Some headings remain generic. | — |
+| C3 | Keyword coverage | 3 | 1.5 | The opening introduces GitHub repository SEO scorecards. Related terms appear in the documentation, with general section headings. | Use project-specific section titles where they help readers. |
+| C4 | Runnable examples | 2 | 1 | The README checker command passed and checked all files in the exact published checkout. Other forms were not run in this audit. | — |
+| C5 | Accessible references | 2 | 2 | All 5 rendered links returned HTTP 200 after following redirects. | — |
+| C6 | Positioning | 2 | 2 | The README distinguishes tracked scorecard evidence from search ranking and describes what a score can establish. | — |
+| D1 | Question-shaped FAQ | 3 | 0 | The published README lacks question-shaped FAQ headings. | — |
 | D2 | llms.txt | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| D4 | Disambiguation | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| E1 | License | 3 | 0 | GitHub license detection: no recognized license. Full README and manifest parity was not established. | — |
+| D3 | Definitional sentence | 2 | 0 | The exact current About definition does not appear in the published opening. | Align About and opening. |
+| D4 | Disambiguation | 2 | 2 | The current GitHub About and README usage distinguish GitHub repository SEO scorecards. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No published machine-readable project metadata was verified against the current About definition. | — |
+| E1 | License | 3 | 0 | GitHub reports no license and the published root has no license file. | Any new license requires an owner decision. |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
@@ -54,25 +49,25 @@ search result, registry, social preview or profile surface.
 | F3 | Share cards | 2 | N/A | Owner policy excludes static documentation sites. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes static documentation sites. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes static documentation sites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| G3 | Releases | 2 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| G4 | Install parity | 2 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| H1 | Own-network cross-links | 3 | 0 | No complete reciprocal link set was established from the published README. | — |
-| H2 | Directories and lists | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| H3 | Canonical write-up | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| H4 | Profile surfaces | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
+| G1 | Published artifact | 3 | 0 | GitHub shows zero releases and no independent distribution was established. | — |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No distribution metadata was verified. | — |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | — |
+| G4 | Install parity | 2 | 0 | The source checkout was verified. No distributed artifact was available for installation parity. | — |
+| H1 | Own-network cross-links | 3 | 0 | No reciprocal link was found in the reviewed MT Stack, ACC or Linux Configuration Setup READMEs. | — |
+| H2 | Directories and lists | 3 | 0 | Current exact-name searches did not identify a verified independent directory listing. | — |
+| H3 | Canonical write-up | 2 | 0 | No qualifying project write-up was verified outside the source README. | — |
+| H4 | Profile surfaces | 2 | 0 | The public profile pins omit this project and the profile README endpoint returned 404. | Profile placement requires owner approval. |
 | I1 | Activity | 2 | 2 | Published HEAD fa2af6d 2026-12-05 Merge branch 'docs/seo_optimization_acc-release-preparation' matches origin/main. GitHub pushedAt=2026-12-05T16:47:36Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| I3 | Triage | 1 | 1 | GitHub reports 0 open issues and pull requests. | — |
-| I4 | Entry point | 1 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no announced stable milestone surfaced. | — |
+| I3 | Triage | 1 | 1 | Issues are enabled and GitHub reports zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | No pinned issues or Discussions; Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
 The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/main
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
 ```
 
 ```text
@@ -138,16 +133,17 @@ Local `main` contains `62329a3` with public inventory wording, the explicit chec
 
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | None verified | 0 | This initial review awards no credit for unverified links or artifacts. |
+| None | None | 0 | All measured README destinations resolved. Current canonical-name and metadata discrepancies are reflected in the criteria. |
 
 ## Pending user actions
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the verified local README | Local commit `62329a3` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/repo_seo_optimization push origin main` |
+| Publish the isolated README review | The review branch `docs/repo_seo_optimization_seo-publication` carries only README changes. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/main..HEAD` and publish with `git push origin HEAD:refs/heads/main` after approval. |
 
 ## Round history
 
 | Round | Date | Score | What changed |
 | --- | --- | --- | --- |
 | 1 | 2026-12-08 | 9.9/100 | Registered the verified public repository and recorded its initial evidence. |
+| 2 | 2026-12-08 | 31.5/100 | Verified the published graph, catalog, README links and repository health. Verified the live About link, added two relevant topics, and recorded the README-only publication branch. |
