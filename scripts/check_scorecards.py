@@ -433,36 +433,48 @@ def read_json_list(path: Path, label: str, artifact: str) -> tuple[list[Any], li
     return result
 
 
-def check_stack_manifest(manifest: Path, registry: dict[str, Any]) -> list[str]:
-    """Compare MT Stack's public components with the SEO registry by GitHub ID.
+def read_stack_components(
+    manifest: Path, label: str,
+) -> tuple[dict[str, tuple[int, dict[str, Any]]], list[str]]:
+    """Read manifest entries and index their valid identities.
 
-    Parameters: manifest - path to the MT Stack JSON manifest; registry - validated SEO registry.
-    Returns: the differences, or an empty list when all manifest entries agree.
+    Parameters: manifest - MT Stack JSON file; label - label for diagnostics.
+    Returns: unique GitHub IDs mapped to their entry positions and data, plus input errors.
     """
-    print(f"manifest={manifest}, registry={registry}", file=sys.stderr)
-    components, problems = read_json_list(manifest, "MT Stack", "manifest")
-    if problems:
-        print(problems, file=sys.stderr)
-        return problems
+    print(f"manifest={manifest}, label={label}", file=sys.stderr)
+    components, problems = read_json_list(manifest, label, "manifest")
+    by_id = {}
+    for index, component in enumerate(components, start=1):
+        github_id = component.get("github_id") if isinstance(component, dict) else None
+        if not isinstance(github_id, str) or not github_id:
+            problems.append(f"{label}: entry {index} has an invalid github_id")
+        elif github_id in by_id:
+            problems.append(f"{label}: duplicate GitHub ID {github_id} at entry {index}")
+        else:
+            by_id[github_id] = (index, component)
+    result = (by_id, problems)
+    print(result, file=sys.stderr)
+    return result
 
+
+def check_stack_manifest(
+    manifest: Path, registry: dict[str, Any], reference: Path | None = None,
+) -> list[str]:
+    """Compare MT Stack component identities and optionally check membership parity.
+
+    Parameters: manifest - MT Stack JSON file; registry - validated SEO registry;
+        reference - optional comparison manifest whose GitHub IDs define expected membership.
+    Returns: the differences, or an empty list when the requested checks agree.
+    """
+    print(f"manifest={manifest}, registry={registry}, reference={reference}", file=sys.stderr)
+    components, problems = read_stack_components(manifest, "MT Stack")
     by_id = {entry.get("id"): entry for entry in registry["repositories"]}
     active_public = set(registry["active_public"])
-    seen: set[str] = set()
-    problems = []
     fields = (
         ("name", "name"), ("source", "canonical_url"),
         ("branch", "default_branch"), ("visibility", "visibility"),
     )
-    for index, component in enumerate(components, start=1):
-        github_id = component.get("github_id") if isinstance(component, dict) else None
-        if not isinstance(github_id, str) or not github_id:
-            problems.append(f"MT Stack: entry {index} has an invalid github_id")
-            continue
-        if github_id in seen:
-            problems.append(f"MT Stack: duplicate GitHub ID {github_id} at entry {index}")
-            continue
-        seen.add(github_id)
-
+    for github_id, (index, component) in components.items():
         entry = by_id.get(github_id)
         if entry is None:
             problems.append(f"MT Stack: unknown GitHub ID {github_id} at entry {index}")
@@ -481,6 +493,13 @@ def check_stack_manifest(manifest: Path, registry: dict[str, Any]) -> list[str]:
                     f"MT Stack: {entry['name']} {member_field} does not match the registry"
                     f" (expected {expected!r})"
                 )
+    if reference is not None and not problems:
+        expected_components, problems = read_stack_components(reference, "MT Stack reference")
+        if not problems:
+            for github_id in sorted(expected_components.keys() - components.keys()):
+                problems.append(f"MT Stack membership: missing GitHub ID {github_id}")
+            for github_id in sorted(components.keys() - expected_components.keys()):
+                problems.append(f"MT Stack membership: unexpected GitHub ID {github_id}")
     print(problems, file=sys.stderr)
     return problems
 
@@ -550,22 +569,23 @@ def check_github_inventory(snapshot: Path, registry: dict[str, Any]) -> list[str
 @traced
 def run_checks(
     root: Path, checkouts_root: Path | None = None, stack_manifest: Path | None = None,
-    github_inventory: Path | None = None,
+    github_inventory: Path | None = None, stack_reference: Path | None = None,
 ) -> list[str]:
     """Check registry files and optionally compare checkout, stack and GitHub data.
 
     Parameters: root - SEO repository root; checkouts_root - checkout directory or None;
-        stack_manifest - MT Stack JSON manifest or None; github_inventory - GitHub JSON snapshot or None.
+        stack_manifest - MT Stack JSON manifest or None; github_inventory - GitHub JSON snapshot or None;
+        stack_reference - expected MT Stack membership manifest or None.
     Returns: a list of check failures, or an empty list on success.
     """
-    print(f"root={root}, checkouts_root={checkouts_root}, stack_manifest={stack_manifest}, github_inventory={github_inventory}", file=sys.stderr)
+    print(f"root={root}, checkouts_root={checkouts_root}, stack_manifest={stack_manifest}, github_inventory={github_inventory}, stack_reference={stack_reference}", file=sys.stderr)
     registry = parse_registry(root / "repositories.yaml")
     problems = check_registry(root, registry)
     if not problems:
         if checkouts_root is not None:
             problems += check_public_checkouts(checkouts_root, registry)
         if stack_manifest is not None:
-            problems += check_stack_manifest(stack_manifest, registry)
+            problems += check_stack_manifest(stack_manifest, registry, stack_reference)
         if github_inventory is not None:
             problems += check_github_inventory(github_inventory, registry)
     problems += check_agents_table(root, registry)
@@ -609,9 +629,18 @@ def main(argv: list[str] | None = None) -> int:
         "--github-inventory", type=Path,
         help="Also compare a public GitHub repository JSON snapshot with the registry by GitHub ID.",
     )
+    parser.add_argument(
+        "--stack-reference", type=Path,
+        help="Require --stack-manifest to contain the same GitHub IDs as this reference manifest.",
+    )
     args = parser.parse_args(argv)
+    if args.stack_reference is not None and args.stack_manifest is None:
+        parser.error("--stack-reference requires --stack-manifest")
 
-    problems = run_checks(args.repo_root, args.checkouts_root, args.stack_manifest, args.github_inventory)
+    problems = run_checks(
+        args.repo_root, args.checkouts_root, args.stack_manifest, args.github_inventory,
+        args.stack_reference,
+    )
     if problems:
         print(f"FAIL: {len(problems)} problem(s)")
         for problem in problems:
@@ -623,6 +652,8 @@ def main(argv: list[str] | None = None) -> int:
         print("OK: active public checkout paths and GitHub origins match the registry")
     if args.stack_manifest is not None:
         print("OK: MT Stack manifest entries match the registry")
+    if args.stack_reference is not None:
+        print("OK: MT Stack membership matches the reference")
     if args.github_inventory is not None:
         print("OK: GitHub public inventory matches the registry")
     print(0, file=sys.stderr)
