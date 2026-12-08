@@ -212,6 +212,18 @@ citation validates against CFF 1.2.0 and matches its current About description.
 This supplemental review records local proposals. The published score remains
 tied to the measured GitHub branch.
 
+### GitHub search verification
+
+The GitHub repository search query `user:mikaeltorni mt_stack in:name is:public`
+returned only the canonical repository. The owner-scoped query
+`user:mikaeltorni topic:workstation-setup is:public` returned it at position
+1 of 2. This measures GitHub search within the
+owner's public repositories.
+
+GitHub metadata confirmed the additional `component-selection` topic. The first
+search immediately after the change did not return this repository for that
+topic. The existing published score still describes its measured round.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
