@@ -146,6 +146,19 @@ GitHub lists `repository-audit` in the current repository metadata. The
 returned `mikaeltorni/repo_seo_optimization` as its sole result on 2026-12-08.
 The scored round retains its original evidence and measured head.
 
+### Public README activity badge coverage
+
+On 2026-12-08, 31 of 34 verified public default-branch README openings
+contained the required Last commit, Commit activity, and Issues badge block
+with canonical repository and branch destinations. All 102 badge images
+returned usable SVGs, and all 102 destination requests returned HTTP 200.
+
+The [Agent Command Center](linux_agent_command_center.md),
+[Keyboard Workflows](linux_keyboard_workflows.md), and
+[Git Folder Counts](linux_git_folder_counts.md) scorecards identify the
+isolated reviews that supply the three remaining blocks. The published count
+reflects the current GitHub default branches.
+
 ## Not applicable
 
 | ID | Reason |
