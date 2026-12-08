@@ -123,6 +123,12 @@ the canonical landing page and in the README at published head `3f13782f742228df
 GitHub About readback confirmed the new URL and the existing description and
 topics. The scored round retains its originally measured evidence.
 
+### Python topic follow-up
+
+The [published README](https://github.com/mikaeltorni/linux_installation_scripts_functions/blob/3f13782f742228dfe242af81909ec938c8552be6/README.md)
+documents reusable Python hotkey capture and configuration helpers for Bash installers. GitHub readback confirmed the additional `python` topic and all
+previous topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
