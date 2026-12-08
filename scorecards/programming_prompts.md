@@ -103,6 +103,12 @@ The [published README](https://github.com/mikaeltorni/programming_prompts/blob/5
 documents Python policy checks and a pytest suite for the prompt library. GitHub readback confirmed the additional `python` topic and all
 previous topics. The scored round retains its originally measured evidence.
 
+### GitHub feature topics
+
+The [published README](https://github.com/mikaeltorni/programming_prompts/blob/5e13d1371123b110cab2effaba2af473e37c14c6/README.md)
+documents pytest policy checks and a benchmark harness for evaluating coding-agent outputs. GitHub readback confirmed `pytest`, `llm-evaluation` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
