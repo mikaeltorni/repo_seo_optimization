@@ -95,6 +95,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub master at `1b4660a` contains README commit `3de8780`. All 30 rendered destinations resolve, including the Ubuntu release page and six badge images. The tracked preview is 1280×640.
 
+### GitHub topics verification (2026-12-08)
+
+- Before: dash-to-panel, gnome, gnome-shell, gnome-shell-extension, linux, multi-monitor, taskbar, taskbar-badges, ubuntu, ubuntu-dock, window-count, window-management, workspace
+- After: dash-to-panel, gnome, gnome-shell, gnome-shell-extension, javascript, linux, multi-monitor, taskbar, taskbar-badges, ubuntu, ubuntu-dock, window-count, window-management, workspace
+
+Verified with `gh repo view mikaeltorni/linux_taskbar_window_count --json repositoryTopics`.
+The historical round score stays tied to its measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
