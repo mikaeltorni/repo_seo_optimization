@@ -109,6 +109,10 @@ The [published README](https://github.com/mikaeltorni/linux_programming_setup/bl
 documents the programming setup catalog and selection of Cursor, its extensions, or its skills. GitHub confirmed `component-selection` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### LM Studio topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_programming_setup/blob/d80f71f2ef76d6643a906646395282dc89a686e0/README.md) documents how optional Continue model components delegate their setup to LM Studio Local Agents. GitHub lists `lm-studio` alongside all 17 previous topics. GitHub search also returns this project for the `topic:lm-studio` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
