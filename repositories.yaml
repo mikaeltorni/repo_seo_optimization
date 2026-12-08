@@ -39,6 +39,7 @@ active_public_repositories:
   - linux_keyboard_workflows
   - linux_discord_rich_presence
   - linux_git_folder_counts
+  - repo_seo_optimization
 
 active_private_repositories:
   - scripts
@@ -490,3 +491,15 @@ repositories:
     scorecard: scorecards/linux_git_folder_counts.md
     continuous_seo_review: true
     rename_history: []
+
+  - id: R_kgDOUFuCdA
+    name: repo_seo_optimization
+    full_name: mikaeltorni/repo_seo_optimization
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/repo_seo_optimization
+    scorecard: scorecards/repo_seo_optimization.md
+    continuous_seo_review: true
+    rename_history: [seo_optimization]

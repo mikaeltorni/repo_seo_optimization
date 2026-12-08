@@ -88,6 +88,7 @@ changes.
 | `linux_keyboard_workflows` | `master` | `scorecards/linux_keyboard_workflows.md` |
 | `linux_discord_rich_presence` | `master` | `scorecards/linux_discord_rich_presence.md` |
 | `linux_git_folder_counts` | `master` | `scorecards/linux_git_folder_counts.md` |
+| `repo_seo_optimization` | `main` | `scorecards/repo_seo_optimization.md` |
 
 ## Active private repositories by explicit request
 
