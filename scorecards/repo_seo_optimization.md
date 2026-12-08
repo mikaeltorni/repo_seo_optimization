@@ -183,6 +183,10 @@ worktrees after a physical move. The README commands recovered an isolated
 linked worktree and preserved its uncommitted edit. The checkout move used a
 physical rename.
 
+### GitHub CLI topic verification (2026-12-08)
+
+The [published repository instructions](https://github.com/mikaeltorni/repo_seo_optimization/blob/9150aa589c69e57895cf83fbcab0aa09540551a7/AGENTS.md) use the GitHub CLI to reconcile the public inventory, verify repository identities, and resolve published default-branch heads. GitHub lists `github-cli` alongside all 12 previous topics. GitHub search also returns this project for the `topic:github-cli` filter.
+
 ## Not applicable
 
 | ID | Reason |
