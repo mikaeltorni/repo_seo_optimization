@@ -128,6 +128,10 @@ The [published README](https://github.com/mikaeltorni/linux_hotkey_setup/blob/b5
 documents the window placement tiling service and its use of Monitor Window Hotkeys' D-Bus interface. GitHub confirmed `window-placement`, `dbus` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### systemd topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_hotkey_setup/blob/b59865c4583da3797482dacdf6cbedc7354dcede/README.md) documents how the installer sets up a systemd user service for pointer tiling and caps its memory use at 64 MiB. GitHub lists `systemd` alongside all 16 previous topics. GitHub search also returns this project for the `topic:systemd` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
