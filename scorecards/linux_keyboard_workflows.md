@@ -117,6 +117,15 @@ contains the prior wording.
 
 GitHub lists `git-worktree` among the repository's 12 topics. The published guide documents linked Git worktrees and the Notes overlay's worktree review entrypoint. The README evidence comes from `8f8cd1d1004e804f9e1e15e2fcb354778579efd6`. This metadata follow-up leaves the published score and round history intact.
 
+### Local reader documentation review
+
+Local README commit `69e2b57` adds five reader questions with verified
+internal links. The heading names the keyboard and Git worktree features. The installer catalog listed `sequence_overlay` in a fresh clone.
+
+The isolated branch `docs/linux_keyboard_workflows_seo-publication` at `22e3330`
+contains only `README.md` changes relative to the verified published head.
+The published score remains tied to GitHub's current README.
+
 ## Not applicable
 
 | ID | Reason |
