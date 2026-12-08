@@ -7,6 +7,7 @@ group both passes a healthy repository and reports a specific defect.
 
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 import unittest
@@ -260,6 +261,45 @@ class CheckScorecardsTest(unittest.TestCase):
         result = subprocess.run(command, capture_output=True, text=True, check=False)
         self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
         self.assertIn("alpha is not a Git checkout root", result.stdout)
+        print(None)
+
+    def test_cli_matches_stack_manifest_by_immutable_id(self) -> None:
+        """Verify public MT Stack identity fields against the registry.
+
+        Parameters: self - test case with isolated registry and scorecards.
+        Returns: None.
+        """
+        print(f"self={self}")
+        manifest = self.root / "repositories.json"
+        current = {
+            "github_id": "R_alpha", "name": "alpha", "branch": "main",
+            "source": "https://github.com/mikaeltorni/alpha.git", "visibility": "public",
+            "kind": "linked",
+        }
+        cases = (
+            (json.dumps([current]), 0, "OK: MT Stack manifest"),
+            (json.dumps([dict(current, name="old-alpha")]), 1, "name does not match"),
+            (json.dumps([dict(current, source="https://github.com/mikaeltorni/old-alpha")]),
+             1, "source does not match"),
+            (json.dumps([dict(current, branch="master")]), 1, "branch does not match"),
+            (json.dumps([dict(current, visibility="private")]), 1, "visibility does not match"),
+            (json.dumps([dict(current, github_id="R_unknown")]), 1, "unknown GitHub ID R_unknown"),
+            (json.dumps([dict(current, github_id="R_beta")]), 1, "GitHub ID R_beta is not active and public"),
+            (json.dumps([current, current]), 1, "duplicate GitHub ID R_alpha"),
+            (json.dumps([dict(current, github_id=None)]), 1, "invalid github_id"),
+            (json.dumps({}), 1, "expected a JSON list"),
+            ("[", 1, "cannot read manifest"),
+        )
+        command = [
+            sys.executable, str(Path(check_scorecards.__file__).resolve()),
+            "--repo-root", str(self.root), "--stack-manifest", str(manifest),
+        ]
+        for data, status, message in cases:
+            with self.subTest(data=data):
+                manifest.write_text(data, encoding="utf-8")
+                result = subprocess.run(command, capture_output=True, text=True, check=False)
+                self.assertEqual(result.returncode, status, msg=result.stdout + result.stderr)
+                self.assertIn(message, result.stdout)
         print(None)
 
     def test_parse_registry_reads_entries_and_active_list(self) -> None:

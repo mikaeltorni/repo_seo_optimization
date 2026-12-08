@@ -27,6 +27,7 @@ documented report, so the exit status and report can be consumed by a wrapper.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import shutil
 import subprocess
@@ -412,18 +413,82 @@ def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> li
     return problems
 
 
-@traced
-def run_checks(root: Path, checkouts_root: Path | None = None) -> list[str]:
-    """Check registry files and optionally verify active public checkouts.
+def check_stack_manifest(manifest: Path, registry: dict[str, Any]) -> list[str]:
+    """Compare MT Stack's public components with the SEO registry by GitHub ID.
 
-    Parameters: root - SEO repository root; checkouts_root - checkout directory, or None.
+    Parameters: manifest - path to the MT Stack JSON manifest; registry - validated SEO registry.
+    Returns: the differences, or an empty list when all manifest entries agree.
+    """
+    print(f"manifest={manifest}, registry={registry}", file=sys.stderr)
+    try:
+        components = json.loads(manifest.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as error:
+        problems = [f"MT Stack: cannot read manifest {manifest}: {error}"]
+        print(problems, file=sys.stderr)
+        return problems
+    if not isinstance(components, list):
+        problems = [f"MT Stack: expected a JSON list in {manifest}"]
+        print(problems, file=sys.stderr)
+        return problems
+
+    by_id = {entry.get("id"): entry for entry in registry["repositories"]}
+    active_public = set(registry["active_public"])
+    seen: set[str] = set()
+    problems = []
+    fields = (
+        ("name", "name"), ("source", "canonical_url"),
+        ("branch", "default_branch"), ("visibility", "visibility"),
+    )
+    for index, component in enumerate(components, start=1):
+        github_id = component.get("github_id") if isinstance(component, dict) else None
+        if not isinstance(github_id, str) or not github_id:
+            problems.append(f"MT Stack: entry {index} has an invalid github_id")
+            continue
+        if github_id in seen:
+            problems.append(f"MT Stack: duplicate GitHub ID {github_id} at entry {index}")
+            continue
+        seen.add(github_id)
+
+        entry = by_id.get(github_id)
+        if entry is None:
+            problems.append(f"MT Stack: unknown GitHub ID {github_id} at entry {index}")
+            continue
+        if entry["name"] not in active_public:
+            problems.append(f"MT Stack: GitHub ID {github_id} is not active and public")
+            continue
+
+        for member_field, registry_field in fields:
+            actual = component.get(member_field)
+            expected = entry.get(registry_field)
+            if member_field == "source" and isinstance(actual, str):
+                actual = actual.removesuffix(".git")
+            if not isinstance(actual, str) or not actual or actual != expected:
+                problems.append(
+                    f"MT Stack: {entry['name']} {member_field} does not match the registry"
+                    f" (expected {expected!r})"
+                )
+    print(problems, file=sys.stderr)
+    return problems
+
+
+@traced
+def run_checks(
+    root: Path, checkouts_root: Path | None = None, stack_manifest: Path | None = None,
+) -> list[str]:
+    """Check registry files and optionally compare checkouts and the stack manifest.
+
+    Parameters: root - SEO repository root; checkouts_root - checkout directory or None;
+        stack_manifest - MT Stack JSON manifest or None.
     Returns: a list of check failures, or an empty list on success.
     """
-    print(f"root={root}, checkouts_root={checkouts_root}", file=sys.stderr)
+    print(f"root={root}, checkouts_root={checkouts_root}, stack_manifest={stack_manifest}", file=sys.stderr)
     registry = parse_registry(root / "repositories.yaml")
     problems = check_registry(root, registry)
-    if checkouts_root is not None and not problems:
-        problems += check_public_checkouts(checkouts_root, registry)
+    if not problems:
+        if checkouts_root is not None:
+            problems += check_public_checkouts(checkouts_root, registry)
+        if stack_manifest is not None:
+            problems += check_stack_manifest(stack_manifest, registry)
     problems += check_agents_table(root, registry)
     problems += check_agents_private_table(root, registry)
 
@@ -457,9 +522,13 @@ def main(argv: list[str] | None = None) -> int:
         "--checkouts-root", type=Path,
         help="Also check the physical paths and GitHub origins of active public checkouts under this directory.",
     )
+    parser.add_argument(
+        "--stack-manifest", type=Path,
+        help="Also compare the specified MT Stack repositories.json with the SEO registry by GitHub ID.",
+    )
     args = parser.parse_args(argv)
 
-    problems = run_checks(args.repo_root, args.checkouts_root)
+    problems = run_checks(args.repo_root, args.checkouts_root, args.stack_manifest)
     if problems:
         print(f"FAIL: {len(problems)} problem(s)")
         for problem in problems:
@@ -469,6 +538,8 @@ def main(argv: list[str] | None = None) -> int:
     print("OK: registry, active AGENTS.md tables, and every scorecard are consistent")
     if args.checkouts_root is not None:
         print("OK: active public checkout paths and GitHub origins match the registry")
+    if args.stack_manifest is not None:
+        print("OK: MT Stack manifest entries match the registry")
     print(0, file=sys.stderr)
     return 0
 
