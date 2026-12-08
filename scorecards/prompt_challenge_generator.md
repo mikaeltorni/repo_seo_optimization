@@ -93,6 +93,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 |/
 ```
 
+### Local social preview export
+
+Exported the published `docs/generation-flow.svg` at `91fcbe058142` as a
+1280 × 640 PNG with the project name in the heading. The image is
+57,916 bytes and its heading was legible at 320 × 160. The export's
+SHA-256 is `63dcc71e2e3f6f5d38deb7deee486de5c93264bdc416c7aacec536231fb5b443`. GitHub still reports
+no custom social preview, so the published score is unchanged.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -114,7 +122,7 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
+| Set the custom GitHub social preview | GitHub reports no custom preview. | Upload the reviewed `prompt_challenge_generator.png` in Settings → General → Social preview after approval. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
