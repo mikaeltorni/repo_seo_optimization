@@ -126,6 +126,12 @@ the measured GitHub head. The existing installation and verification
 commands remain in a separate block. The published B5 measurement uses the
 GitHub README.
 
+### GitHub feature topics
+
+The [published README](https://github.com/mikaeltorni/linux_configuration_setup/blob/5860ca3f9158d1349b0c3cd92ef8760685f734ab/README.md)
+documents the X11 session component and GNOME Shell integration. GitHub readback confirmed `x11`, `gnome-shell` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
