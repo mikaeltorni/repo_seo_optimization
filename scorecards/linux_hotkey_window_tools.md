@@ -97,6 +97,15 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `6f81ee1a7` matches the verified published README and branch graph. Link audit passed all 13 distinct destinations, including activity badges.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_hotkey_window_tools#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from gnome, gnome-shell-extension, hotkeys, javascript, keyboard-shortcuts, kitty-terminal, rust, ubuntu, window-management, window-resize to gnome, gnome-shell-extension, hotkeys, javascript, keyboard-shortcuts, kitty-terminal, linux, rust, ubuntu, window-management, window-move, window-resize.
+The description and default branch remained the same. Round 4 records the
+pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
