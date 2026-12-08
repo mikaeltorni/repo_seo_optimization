@@ -112,6 +112,12 @@ Local commit `56ef1c9` adds clone and catalog commands using the canonical
 checkout name. The read-only preview ran from a fresh clone at the measured
 GitHub revision. The move and resize component IDs remain documented.
 
+### GNOME session topics
+
+The [published README](https://github.com/mikaeltorni/linux_hotkey_window_tools/blob/f63463a6c761ea8d4513f633ae4acc156308e46c/README.md)
+documents live X11 resize verification and an X11 key-simulation path. GitHub readback confirmed `x11` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
