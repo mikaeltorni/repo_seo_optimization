@@ -94,6 +94,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 |/
 ```
 
+### Local social preview export
+
+Exported the published `docs/commit-flow.svg` at `c08481097f32` as a
+1280 × 640 PNG with the project name in the heading. The image is
+57,201 bytes and its heading was legible at 320 × 160. The export's
+SHA-256 is `b39e0a759135f6dc87d9739803e4bb99466dd590385ca011e426a5ba5941b98a`. GitHub still reports
+no custom social preview, so the published score is unchanged.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -115,7 +123,7 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
+| Set the custom GitHub social preview | GitHub reports no custom preview. | Upload the reviewed `coding_tools.png` in Settings → General → Social preview after approval. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
