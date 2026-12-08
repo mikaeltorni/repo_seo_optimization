@@ -117,6 +117,12 @@ GitHub revision. The README and ownership notes also use the verified current Ta
 
 GitHub lists `linux` among the repository's 15 topics. The published guide documents Ubuntu GNOME workspace rules and navigation on a Linux workstation. The README evidence comes from `e89ff3807ef5e23f332867379d5388b4b0b3406c`. This metadata follow-up leaves the published score and round history intact.
 
+### GNOME session topics
+
+The [published README](https://github.com/mikaeltorni/linux_workspaces_setup/blob/e89ff3807ef5e23f332867379d5388b4b0b3406c/README.md)
+documents extension activation on both sessions and an X11 primary-paste option. GitHub readback confirmed `x11`, `wayland` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
