@@ -109,6 +109,9 @@ and [OpenAI crawlers](https://developers.openai.com/api/docs/bots).
 `scripts/check_scorecards.py` enforces the invariants `AGENTS.md` requires, so a
 round is never committed on an unverified number. It checks that
 
+- each immutable GitHub repository ID occurs once,
+- each registry entry's repository name, owner/name, and canonical GitHub URL
+  agree,
 - every registry entry has its required keys and an existing scorecard whose
   path matches the repository's current name,
 - `active_public_repositories` equals the set of public, non-archived,
