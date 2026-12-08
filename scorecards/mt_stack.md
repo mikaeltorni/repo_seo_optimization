@@ -180,6 +180,13 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 Local `master` contains `7bf8cfd` with links to all 25 manifest owners. All nine newly added repository destinations returned HTTP 200. The published score above remains tied to its measured revision.
 
+### GitHub About link (2026-12-08)
+
+The homepage field changed from empty to <https://github.com/mikaeltorni/mt_stack#ubuntu-gnome-workstation-quickstart>.
+The public repository returned HTTP 200 and rendered the quickstart anchor.
+GitHub returned the new homepage and the same description, topics and default
+branch. Round 4 above records the pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
