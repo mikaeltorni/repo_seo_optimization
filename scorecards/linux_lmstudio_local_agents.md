@@ -122,6 +122,10 @@ the desktop application. GitHub confirmed the added `headless` topic
 alongside the existing topics, and owner-scoped search returned the project.
 The scored round retains its original evidence.
 
+### AppImage topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_lmstudio_local_agents/blob/6b19faff0819677defdb69f8a5776f39c4f4e51f/README.md) documents installation of the LM Studio AppImage alongside the headless runtime bundle. GitHub lists `appimage` alongside all 16 previous topics. GitHub search also returns this project for the `topic:appimage` filter.
+
 ## Not applicable
 
 | ID | Reason |
