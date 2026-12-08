@@ -78,6 +78,13 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `b414b3d7c` matches the verified published README and branch graph. Link audit passed all 13 distinct destinations, including activity badges.
 
+### MT Stack backlink verification (2026-12-08)
+
+GitHub's default-branch README at `b414b3d7c78499aca39f2ccff8217dbf21afe1d2` lacks the hub backlink.
+The local `feat/linux_active_monitor_placement_standalone-placement` README at `e04e708bbc762dc1909383e87dbe278309f19553` contains it.
+Local `dc71a9efb3d385f6b39ff17adcbe8d9f93e84b5e` now contains both histories and preserves the local README
+and every other file. The hub backlink awaits publication.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -99,6 +106,7 @@ GitHub default at `b414b3d7c` matches the verified published README and branch g
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified MT Stack backlink | The reconciled local branch contains the current published head. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_active_monitor_placement push origin feat/linux_active_monitor_placement_standalone-placement` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
