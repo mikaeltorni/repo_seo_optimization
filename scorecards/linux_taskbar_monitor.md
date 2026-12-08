@@ -113,6 +113,14 @@ quickstart and returned the owner catalog. GitHub returned the new homepage
 and the same branch, description and topics. Earlier scores remain tied to
 their measured evidence.
 
+### Local package and quickstart metadata (2026-12-08)
+
+Commit `bd943be` adds the canonical URL, tested quickstart homepage and five
+related keywords to the Rust helper manifest. Offline locked Cargo metadata
+differed only in those fields. Commit `2105274` adds the canonical clone,
+checkout and component-catalog commands. A fresh public clone printed the
+catalog using those commands. Both commits are merged into local master.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -134,6 +142,7 @@ their measured evidence.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified quickstart and helper metadata | Local commits `bd943be` and `2105274` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_taskbar_monitor push origin master` |
 | Set the social preview | The 1280×640 image is ready. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 
 ## Round history
