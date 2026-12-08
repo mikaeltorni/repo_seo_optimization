@@ -108,6 +108,13 @@ A fresh public clone listed the expected installer component. GitHub retained
 the description and default branch. The scored round records the pre-change
 baseline.
 
+### Verified local framework citation (2026-12-08)
+
+Commit `8210b69` adds `CITATION.cff` to local master. It passed validation
+against the official CFF 1.2.0 schema. The source URL, definition, MIT license,
+author credit and keywords match the verified repository metadata. The
+published score remains tied to GitHub's measured revision.
+
 ## Not applicable
 
 | ID | Reason |
