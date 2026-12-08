@@ -166,6 +166,10 @@ The [published README](https://github.com/mikaeltorni/linux_keyboard_workflows/b
 identifies Agent Command Center's worktree lag API and session commands as dependencies. GitHub confirmed `agent-command-center` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Clipboard topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_keyboard_workflows/blob/8f8cd1d1004e804f9e1e15e2fcb354778579efd6/README.md) documents clipboard-powered hotkeys, text-to-identifier transformations, and clipboard backends for Wayland and X11. GitHub lists `clipboard` alongside all 16 previous topics. GitHub search also returns this project for the `topic:clipboard` filter.
+
 ## Not applicable
 
 | ID | Reason |
