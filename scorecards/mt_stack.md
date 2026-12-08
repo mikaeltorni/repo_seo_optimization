@@ -258,6 +258,14 @@ status-bar origin found in the linked-install test remains a fixture for
 checkout reuse. Independent review `ae9d84b` is based on GitHub head
 `d23b781371bd` and changes only `MIGRATION.md` and `README.md`.
 
+### Combined catalog and checkout naming review
+
+Review `d8c581b` combines the verified 25-component catalog and checkout
+naming guide on published head `d23b781371bd`. The catalog's names, URLs,
+and branches match all 25 manifest entries. The README links to the
+canonical names section in `MIGRATION.md`. The review changes
+`README.md`, `MIGRATION.md`, and `CITATION.cff`.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
