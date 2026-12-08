@@ -102,6 +102,16 @@ A fresh public clone listed the expected installer component. GitHub retained
 the description and default branch. The scored round records the pre-change
 baseline.
 
+### Verified CLI setup README correction (2026-12-08)
+
+Commit `2c61da3`, retained on `docs/linux_codex_claude_code_setup_canonical-quickstart`,
+replaces the superseded master installer reference with the public MT Stack
+manifest and adds the canonical clone, checkout, and read-only catalog commands.
+Those commands returned the Codex and Claude Code catalog entries in a fresh
+anonymous clone. The new manifest destination returned HTTP 200. Local merge
+is deferred while the live checkout has existing staged README and test edits.
+The published score remains tied to GitHub's measured revision.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
