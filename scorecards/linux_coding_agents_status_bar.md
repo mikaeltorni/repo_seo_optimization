@@ -143,6 +143,15 @@ The [published README](https://github.com/mikaeltorni/linux_coding_agents_status
 documents the distinct status-line configuration for local Qwen and OpenRouter Codex launchers. GitHub readback confirmed `coding-agents`, `qwen`, `openrouter` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### GitHub About provider scope
+
+- Previous description: Linux Coding Agents Status Bar is a terminal status line toolkit that lets developers configure and preview fields for Claude Code and Codex-based launchers on Ubuntu.
+- Current description: Linux Coding Agents Status Bar configures terminal status lines for Claude Code and Codex launchers on Ubuntu and previews the native terminal displays of Grok and Cline.
+
+The [published README](https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f/README.md)
+distinguishes writable status-line settings from the preview-only Grok and Cline options. GitHub confirmed the new description and retained the homepage
+and existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
