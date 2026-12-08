@@ -131,6 +131,10 @@ scored round retains its original evidence.
 
 The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md) describes saving GNOME workspaces and tmux sessions. GitHub metadata showed all 15 previous topics plus `linux` after the addition. GitHub repository search returned this project for `user:mikaeltorni topic:linux is:public fork:true`.
 
+### CLI topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md) documents the `tws` command line for inspecting, editing, and saving GNOME workspace snapshots. GitHub lists `cli` alongside all 16 previous topics. GitHub search also returns this project for the `topic:cli` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
