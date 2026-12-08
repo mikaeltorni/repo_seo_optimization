@@ -266,6 +266,10 @@ and branches match all 25 manifest entries. The README links to the
 canonical names section in `MIGRATION.md`. The review changes
 `README.md`, `MIGRATION.md`, and `CITATION.cff`.
 
+### Linux desktop topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/mt_stack/blob/d23b781371bdc2350beb034929e34d2a62d51e88/README.md) documents a selectable Ubuntu GNOME workstation profile with desktop tools from separate Git repositories. GitHub lists `linux-desktop` alongside all 19 previous topics. GitHub search also returns this project for the `topic:linux-desktop` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
