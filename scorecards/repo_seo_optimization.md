@@ -123,11 +123,12 @@ diverges from the current GitHub default and is retained for history.
 
 ### Local checker publication review
 
-Review branch `fix/repo_seo_optimization_checker-publication` at `3fdd785`
+Review branch `fix/repo_seo_optimization_checker-publication` at `406a6e2`
 is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It checks registry
 identities, physical public checkouts, the MT Stack manifest, and a public
-GitHub inventory snapshot. The outgoing commits change only the checker,
-its tests, `README.md`, and `CITATION.cff`. All 23 tests passed on the review branch, along
+GitHub inventory snapshot. The membership check compares the component IDs
+with a reference manifest. The outgoing commits change only the checker,
+its tests, `README.md`, and `CITATION.cff`. All 24 tests passed against identical checker and test files, along
 with the combined check of 34 verified public GitHub entries and checkout
 paths and the 25 MT Stack components.
 
@@ -200,7 +201,7 @@ worktrees, and working files were preserved.
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 
-| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin 3fdd7851f693c13252e39792187651224006b156:refs/heads/main`. |
+| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin 406a6e296276923182df77ecd6ccad8d8cddb180:refs/heads/main`. |
 
 ## Round history
 
