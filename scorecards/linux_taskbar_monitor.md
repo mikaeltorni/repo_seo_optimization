@@ -134,6 +134,10 @@ The [published README](https://github.com/mikaeltorni/linux_taskbar_monitor/blob
 documents NVIDIA GPU enumeration and separate activation steps for X11 and Wayland. GitHub confirmed `nvidia`, `x11`, `wayland` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### CPU monitoring topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_taskbar_monitor/blob/1e353bb27fbca96f65690e7009eb3138533d88fb/README.md) documents live CPU usage in the GNOME panel and CPU activity history. GitHub lists `cpu-monitoring` alongside all 19 previous topics. GitHub search also returns this project for the `topic:cpu-monitoring` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
