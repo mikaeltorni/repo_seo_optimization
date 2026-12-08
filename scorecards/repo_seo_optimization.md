@@ -115,6 +115,15 @@ The historical round score stays tied to its measured evidence.
 
 Local `main` contains `62329a3` with public inventory wording, the explicit checker root form, and a dynamic activity badge block. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
 
+### Local reader documentation review
+
+Local README commit `d554be4` adds five reader questions with verified
+internal links. The review opening uses the live About definition. The source checker quickstart passed from a public clone.
+
+The isolated branch `docs/repo_seo_optimization_seo-publication` at `3520c84`
+contains only `README.md` changes relative to the verified published head.
+The published score remains tied to GitHub's current README.
+
 ## Not applicable
 
 | ID | Reason |
