@@ -137,6 +137,10 @@ GitHub confirmed the added `idempotency` topic alongside the existing topics,
 and owner-scoped search returned the project. The scored round retains its
 original evidence.
 
+### Dependency management topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_installation_scripts_functions/blob/3f13782f742228dfe242af81909ec938c8552be6/README.md) documents how the installer checks that each required component is selected or already installed and precedes its dependent in the manifest. GitHub lists `dependency-management` alongside all 14 previous topics. GitHub search also returns this project for the `topic:dependency-management` filter.
+
 ## Not applicable
 
 | ID | Reason |
