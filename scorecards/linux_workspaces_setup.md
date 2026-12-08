@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_workspaces_setup
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_workspaces_setup>
-- Round: 3   Date: 2026-11-25   Score: 55.6/100 (45/81 raw, 0 penalty)
+- Round: 4   Date: 2026-12-08   Score: 55.6/100 (45/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `80192db614cbf008706f7e02832357935d6aa2be`. GitHub repository ID `R_kgDOS9TFRg`; visibility public.
+- GitHub default branch: `main` at `e89ff3807ef5e23f332867379d5388b4b0b3406c`. GitHub repository ID `R_kgDOS9TFRg`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,79 +16,82 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Linux Workspaces Setup is a GNOME workspace rules and navigation installer for users who want numbered workspace feedback and per-application placement. | — |
-| A2 | Topics | 4 | 4 | GitHub returned 12 topics: gnome, hotkeys, ubuntu, window-management, workspaces, desktop-automation, gsettings, javascript, multi-monitor, rust, window-rules, workspace-management. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
-| A4 | Name fit | 3 | 1.5 | `linux_workspaces_setup` describes GNOME workspace rules and navigation. | Keep the descriptive repository name and README entrypoint. |
-| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Rendered H1s (1): Linux Workspaces Setup — GNOME workspace rules and navigation. | — |
-| B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
-| B4 | Visual proof | 3 | 0 | No observed above-the-fold project visual. | Use a real screenshot or documented use-case diagram. |
-| B5 | Instant start | 2 | 1 | Published opening includes the component catalog command. The public command and selection export passed in isolated state. Desktop or authenticated runtime tests are recorded separately where available. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 2 | README has 329 lines and 4 rendered section links. | — |
-| C1 | Required sections | 3 | 1.5 | Rendered sections include Quick start, Repository dependencies, Ownership map, Default hotkeys, Configure extension workspace mappings, Run tests. | Keep features, installation, usage, settings, troubleshooting, contributing and licensing findable. |
-| C2 | Heading semantics | 3 | 1.5 | Rendered headings: 18 including 1 H1 and 12 H2. | Fix unclear headings and preserve existing anchors. |
-| C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'GNOME workspace rules and navigation'. Rendered H1: Linux Workspaces Setup — GNOME workspace rules and navigation. | Use the phrase naturally in the project introduction and relevant guides. |
-| C4 | Runnable examples | 2 | 1 | 8 rendered fenced blocks, 0 untagged. The checked component discovery and JSON export run against the corresponding installer. Legacy examples keep their owner-specific prerequisites. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 2 | 14 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
-| C6 | Positioning | 2 | 2 | Project scope is described in the README. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | 5 question headings rendered in the README. | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README opening use the same definition: Linux Workspaces Setup is a GNOME workspace rules and navigation installer for users who want numbered workspace feedback and per-application placement. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 12 relevant topics: desktop-automation, gnome, gsettings, hotkeys, javascript, multi-monitor, rust, ubuntu, window-management, window-rules, workspace-management, workspaces. The topics identify the implementation, GNOME setup and tested Ubuntu platform. | — |
+| A3 | Homepage URL | 2 | 0 | The GitHub About homepage field is empty. The rendered quickstart anchor and component query were verified. | Link to the current quickstart. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical clone use linux_workspaces_setup; the README title supplies the GNOME context. | Keep canonical source paths and the descriptive title. |
+| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
+| B1 | H1 | 3 | 3 | The README opens with one H1, Linux Workspaces Setup — GNOME workspace rules and navigation. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence describes numbered workspace feedback and per-application placement and identifies the GNOME audience. | — |
+| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 26/month and zero open. | — |
+| B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
+| B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
+| B6 | Navigation | 2 | 2 | The 344-line guide has a navigation row and 4 verified internal links. | — |
+| C1 | Required sections | 3 | 1.5 | Published setup, verification, FAQ and licensing are documented. Configuration and troubleshooting are covered only partly. | Expand guidance for relevant failure cases. |
+| C2 | Heading semantics | 3 | 1.5 | The heading levels are consecutive. Install and Quick start are generic captions. | Keep stable anchors where useful. |
+| C3 | Keyword coverage | 3 | 1.5 | The exact primary phrase appears in the title, opening and FAQ heading. A second task-specific H2 does not use it. | Use project-specific wording in useful sections. |
+| C4 | Runnable examples | 2 | 1 | All 8 fenced blocks use language tags. The component query passed in a new public clone. Desktop-changing commands were not applied. | Verify desktop application separately. |
+| C5 | Accessible references | 2 | 2 | All 12 external or relative-file destinations returned HTTP 200. All 4 rendered internal anchors resolved. | — |
+| C6 | Positioning | 2 | 2 | The README distinguishes numbered workspace feedback and per-application placement from the workflows of adjacent window tools. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Five question-shaped FAQ headings describe user-facing behavior, installation verification and related setup. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
-| D4 | Disambiguation | 2 | 2 | GitHub slug and metadata identify GNOME workspace rules and navigation. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No confirmed published package or citation metadata aligned to About. | Align project metadata where the package or manifest supports it. |
-| E1 | License | 3 | 3 | GitHub SPDX MIT. Tracked root legal files: LICENSE.md. | — |
+| D3 | Definitional sentence | 2 | 2 | The published README and About share the project definition. | — |
+| D4 | Disambiguation | 2 | 2 | The README and topics describe numbered workspace feedback and per-application placement on GNOME. Current searches surfaced other window placement or tiling projects, with different command surfaces. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No published citation metadata or whole-project package description with aligned keywords was verified. | Add canonical project metadata where appropriate. |
+| E1 | License | 3 | 3 | GitHub recognizes MIT, the README links the root license, and the Cargo helper manifest declares MIT. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
-| E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | GitHub community profile reports 42%. Owner policy excludes public community files. | — |
 | F1 | Published site | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
-| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
-| H1 | Own-network cross-links | 3 | 1.5 | Verified reciprocal public README references with linux_monitor_window_hotkeys. | Link genuinely related public owners where the guides complement each other. |
-| H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
-| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
-| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD 80192db (2026-11-25, docs: improve public installation discovery) matches origin/main; pushedAt=2026-11-25T09:19:19Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
-| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
-| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and tags. No separately published extension artifact was verified. | Assess a supported artifact if requested. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No canonical registry or release metadata was verified for comparison. | Verify metadata parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero tags and releases. No changelog was found in the published tree. | Prepare notes if a release is selected. |
+| G4 | Install parity | 2 | 0 | The source catalog was verified. No independent distribution artifact was available for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published README points to Monitor & Window Hotkeys, which links back. Backlinks from MT Stack and Automatic Window Tiling were not found in the published guides inspected. | Use canonical reciprocal links when updating the related guides. |
+| H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
+| H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD e89ff38 2026-12-08 Merge commit '80192db614cbf008706f7e02832357935d6aa2be' into chore/linux_workspaces_setup_stack-publish matches origin/main. GitHub pushedAt=2026-12-07T22:16:30Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
+| I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/main.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/main
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
 ```
 
 ```text
-* 80192db 2026-11-25 docs: improve public installation discovery
-*   3c26290 2026-11-25 Merge branch 'docs/linux_workspaces_setup_release-readiness'
+*   e89ff38 2026-12-08 Merge commit '80192db614cbf008706f7e02832357935d6aa2be' into chore/linux_workspaces_setup_stack-publish
 |\
-| * d31a69a 2026-11-25 docs: prepare installation and release discovery
-* | c34928d 2026-11-24 Merge branch 'docs/linux_workspaces_setup_release-readiness'
-|\|
-| * f2278cb 2026-11-24 test: verify workspace and app rules without private checkouts
-|/
-*   4905706 2026-11-14 Merge app rules documentation cleanup
-|\
-| * 0236eca 2026-11-14 docs: correct app rules ownership map
-* | c05e789 2026-11-14 Merge framework comment cleanup
-|\|
-| * 8e41762 2026-11-14 docs: correct framework bootstrap comment
-* | 12448b5 2026-11-14 Merge workspace coverage cleanup
-|\|
-| * d136a45 2026-11-14 docs: remove stale workspace audit reference
-|/
-*   d4f95e1 2026-10-25 Merge verified installer documentation
-|\
+| * 80192db 2026-11-25 docs: improve public installation discovery
+* |   fb806f7 2026-12-07 Merge branch 'feat/linux_workspaces_setup_build-pins'
+|\ \
+| * | 3078c43 2026-12-07 fix(scripts): pin rust:1.99.1-bookworm image in build_wss_tools.sh
+* | |   614f809 2026-12-07 Merge branch 'feat/linux_workspaces_setup_loader-pin'
+|\ \ \
+| |/ /
+|/| |
+| * | db1586e 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+|/ /
+* |   fba1d7d 2026-12-07 Merge branch 'feat/linux_workspaces_setup_hub-trust-and-pins'
+|\ \
+| * | d0a57dd 2026-12-07 fix(linux_workspaces_setup): pin auto-move-windows clone to per-branch commit SHAs
+|/ /
+* |   abe9892 2026-12-02 Merge branch 'docs/linux_workspaces_setup_stack-dependencies'
+|\ \
+| * | 9e3efcf 2026-12-02 docs: explain Mt_stack installation prerequisites
+|/ /
+* |   6d401a1 2026-11-27 Merge branch 'fix/linux_workspaces_setup_primary-paste-bootstrap'
+|\ \
+| * | 0b610a8 2026-11-27 docs: explain primary paste blocker installation
 ```
 
 ### Verified local changes
@@ -111,7 +114,7 @@ GitHub default at `80192db61` matches the verified published README and branch g
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| None | None | 0 | All 12 external or file destinations and all three activity badges resolved. No penalty was established in this round. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
@@ -125,3 +128,4 @@ GitHub default at `80192db61` matches the verified published README and branch g
 | 1 | 2026-11-25 | 43.2/100 | Measured authenticated GitHub default branch `3c26290` and verified local release documentation at `d31a69a`. |
 | 2 | 2026-11-25 | 40.7/100 | Reconfirmed public branch, live About and 12 topics, rendered README links, and the local public-discovery update `e54feae1`. |
 | 3 | 2026-11-25 | 55.6/100 | Verified published README, activity badges, FAQ, relationships and GitHub metadata against the exact delivered revision. |
+| 4 | 2026-12-08 | 55.6/100 | Re-audited the published branch, homepage status and live topics, activity badges, links, FAQ and anonymous component catalog. |
