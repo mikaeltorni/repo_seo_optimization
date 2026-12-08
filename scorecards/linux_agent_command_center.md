@@ -106,6 +106,10 @@ The final ACC Python 3.12 suite passed 3498 tests, with 8 skipped and 7 passing 
 
 The earlier round scanned 247 GitHub branch heads with redacted Gitleaks output. Its seven generic matches were six LM Studio model identifier occurrences and one test-only correlation key. The final candidate directory scan found the same test-only correlation key and no other matches.
 
+### Local README verification (2026-12-08)
+
+Local `master` contains `ee91ca2` with canonical MT Stack references, a dynamic activity badge block, and the current ACC selector. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -130,6 +134,7 @@ The earlier round scanned 247 GitHub branch heads with redacted Gitleaks output.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified local README | Local commit `ee91ca2` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_agent_command_center push origin master` |
 | Release authorization | ACC is private and GitHub serves zero tags or releases. Selecting a source snapshot and changing visibility are owner decisions. | Suggested first release title: Agent Command Center 0.1.0. Use the tested 0.1.0 candidate and CHANGELOG.md when authorizing the release. |
 | Public hub publication | The local hub contains checkout staging and Node.js routing. Linux CLI Setup has the fresh Codex home fix locally. | Publish both dependency fixes with the ACC release to reproduce the native path from current default branches. |
 | Social preview and pinned entry point | GitHub has no custom social image or pinned quickstart. | Social preview caption: Agent Command Center, a Linux coding-agent workspace. Quickstart draft: Preview the installer components, choose standalone or Mt_stack installation, then run acc sessions list. |
