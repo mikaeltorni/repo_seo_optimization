@@ -133,6 +133,13 @@ its tests, and `README.md`. All 23 tests passed on the review branch, along
 with the combined check of 34 verified public GitHub entries and checkout
 paths and the 25 MT Stack components.
 
+### GitHub topic search
+
+GitHub lists `repository-audit` in the current repository metadata. The
+[owner-scoped public topic query](https://github.com/search?q=user%3Amikaeltorni+topic%3Arepository-audit+is%3Apublic&type=repositories)
+returned `mikaeltorni/repo_seo_optimization` as its sole result on 2026-12-08.
+The scored round retains its original evidence and measured head.
+
 ## Not applicable
 
 | ID | Reason |
