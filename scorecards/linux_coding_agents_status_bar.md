@@ -137,6 +137,12 @@ the canonical landing page and in the README at published head `9948a3e2ec127d47
 GitHub About readback confirmed the new URL and the existing description and
 topics. The scored round retains its originally measured evidence.
 
+### GitHub topic follow-up
+
+The [published README](https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f/README.md)
+documents the distinct status-line configuration for local Qwen and OpenRouter Codex launchers. GitHub readback confirmed `coding-agents`, `qwen`, `openrouter` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
