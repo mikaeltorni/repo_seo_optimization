@@ -74,6 +74,22 @@ source URL, default branch, and public visibility.
 python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects --stack-manifest /home/mk/projects/mt_stack/repositories.json
 ```
 
+## Verify a GitHub inventory snapshot
+
+With GitHub CLI access, save the public inventory and compare it with the
+registry. The checker matches immutable GitHub IDs and reports missing
+active entries, new public entries, and differences in names, URLs, default
+branches, archive state, and fork state.
+
+```bash
+gh repo list mikaeltorni --visibility public --limit 1000 \
+  --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url > /tmp/seo-github-public.json
+python3 scripts/check_scorecards.py --github-inventory /tmp/seo-github-public.json
+```
+
+The check reads the saved snapshot. Follow [AGENTS.md](AGENTS.md) to verify
+individual repositories on GitHub before reconciling changes.
+
 ## Operating model
 
 1. Read [AGENTS.md](AGENTS.md) before doing any work.
