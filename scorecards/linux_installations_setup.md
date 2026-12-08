@@ -120,6 +120,12 @@ branch `docs/linux_installations_setup_seo-publication` at `94a6fe6` changes onl
 relative to the exact published head. The published score still reflects the
 GitHub branch.
 
+### Installer component selection topic
+
+The [published README](https://github.com/mikaeltorni/linux_installations_setup/blob/bd48ba33fc1ccf02cf41bf28eb6f9dfd553b480b/README.md)
+documents the package catalog and selection of individual components such as Git or NVIDIA support. GitHub confirmed `component-selection` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
