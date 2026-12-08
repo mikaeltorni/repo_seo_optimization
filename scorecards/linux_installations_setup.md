@@ -103,6 +103,14 @@ GitHub topics changed from apt, bash, desktop-applications, desktop-setup, drive
 The description and default branch remained the same. The scored round
 records the pre-change baseline.
 
+### Verified local clone and preview (2026-12-08)
+
+Local commit `5de1da8` adds the canonical clone, checkout, and read-only
+component catalog commands. The complete preview ran in a fresh clone at
+the measured GitHub head. The existing installation and verification
+commands remain in a separate block. The published B5 measurement uses the
+GitHub README.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -124,6 +132,7 @@ records the pre-change baseline.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified local quickstart | Commit `5de1da8` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_installations_setup push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
