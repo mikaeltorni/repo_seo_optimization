@@ -136,6 +136,10 @@ The [published README](https://github.com/mikaeltorni/linux_taskbar_window_count
 documents the Dash to Dock orientation behavior and records live verification on GNOME X11. GitHub confirmed `x11`, `dash-to-dock` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### GSettings topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_taskbar_window_count/blob/01276da36d36e909e00ae7edfee75c3a95c67b04/README.md) documents live GSettings control of badge position, threshold, workspace scope, and font size. GitHub lists `gsettings` alongside all 17 previous topics.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
