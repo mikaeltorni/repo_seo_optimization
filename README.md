@@ -68,8 +68,10 @@ checkouts.
 python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects
 ```
 
-This checks each expected directory and its Git `origin` against the registry
-on disk. Use the GitHub identity check above when reconciling changes on GitHub.
+This checks each expected directory, its Git `origin` fetch URL, and every
+effective push URL against the registry on disk. A configured push URL can
+still point to the former repository name after the fetch URL is corrected.
+Use the GitHub identity check above when reconciling changes on GitHub.
 
 Include `--stack-manifest` to verify every entry in the local MT Stack manifest
 against the registry by GitHub ID. It checks each component's current name,
