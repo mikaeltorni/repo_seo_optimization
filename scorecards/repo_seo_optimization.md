@@ -159,6 +159,17 @@ The [Agent Command Center](linux_agent_command_center.md),
 isolated reviews that supply the three remaining blocks. The published count
 reflects the current GitHub default branches.
 
+### Local Git default branch verification
+
+All 34 public checkout paths, GitHub repository identities, push URLs,
+and cached `origin/HEAD` branch names matched the public inventory on
+2026-12-08. Discord Rich Presence, Keyboard Workflows, and Task Workspaces
+were missing `origin/HEAD`. Their cached remote-tracking tips already
+matched GitHub, so `git remote set-head origin <default-branch>` restored
+the pointers. Local branch tips, registered worktrees, and working status
+matched their pre-change snapshots. The 25 MT Stack component entries also
+matched the registry and GitHub inventory.
+
 ## Not applicable
 
 | ID | Reason |
