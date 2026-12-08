@@ -7,6 +7,7 @@ group both passes a healthy repository and reports a specific defect.
 
 from __future__ import annotations
 
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -174,6 +175,36 @@ class CheckScorecardsTest(unittest.TestCase):
 
     def test_healthy_repository_reports_no_problems(self) -> None:
         self.assertEqual(check_scorecards.run_checks(self.root), [])
+
+    def test_cli_rejects_conflicting_repository_identities(self) -> None:
+        """Reject conflicting GitHub IDs and inconsistent canonical names.
+
+        Parameters: self - test case with an isolated registry and scorecards.
+        Returns: None.
+        """
+        print(f"self={self}")
+        checker = Path(check_scorecards.__file__).resolve()
+        cases = (
+            (REGISTRY.replace("id: R_beta", "id: R_alpha"), "alpha", "duplicate GitHub ID R_alpha"),
+            (REGISTRY + REGISTRY[REGISTRY.index("  - id: R_beta"):], "alpha", "duplicate GitHub ID R_beta"),
+            (REGISTRY.replace("full_name: mikaeltorni/alpha", "full_name: mikaeltorni/old-alpha"),
+             "alpha", "full_name mikaeltorni/old-alpha does not match"),
+            (REGISTRY.replace("canonical_url: https://github.com/mikaeltorni/alpha",
+                              "canonical_url: https://github.com/mikaeltorni/old-alpha"),
+             "old-alpha", "canonical URL https://github.com/mikaeltorni/old-alpha does not match"),
+        )
+        for registry, scorecard_slug, diagnostic in cases:
+            with self.subTest(diagnostic=diagnostic):
+                self.write_registry(registry)
+                card = scorecard("alpha").replace("mikaeltorni/alpha>", f"mikaeltorni/{scorecard_slug}>")
+                (self.root / "scorecards" / "alpha.md").write_text(card, encoding="utf-8")
+                result = subprocess.run(
+                    [sys.executable, str(checker), "--repo-root", str(self.root)],
+                    capture_output=True, text=True, check=False,
+                )
+                self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+                self.assertIn(diagnostic, result.stdout)
+        print(None)
 
     def test_parse_registry_reads_entries_and_active_list(self) -> None:
         registry = check_scorecards.parse_registry(self.root / "repositories.yaml")
