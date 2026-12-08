@@ -91,6 +91,16 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 * 6d3610c 2026-12-04 chore: initialize linux_discord_rich_presence with MIT license and disclaimer
 ```
 
+### GitHub About and topics (2026-12-08)
+
+- Before topics: none.
+- After topics: activity-tracking, coding-agents, discord, discord-ipc, discord-rich-presence, linux, privacy, rust, systemd.
+- Before About: (empty)
+- After About: Linux Discord Rich Presence is a Rust daemon that shows aggregate Agent Command Center activity in Discord over local IPC.
+
+Verified with `gh repo view mikaeltorni/linux_discord_rich_presence --json description,repositoryTopics`.
+The round score above stays tied to its measured evidence until a complete re-audit.
+
 ## Not applicable
 
 | ID | Reason |
