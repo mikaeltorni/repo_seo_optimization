@@ -1,7 +1,7 @@
 # SEO Scorecard — linux_automatic_window_tiling
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_automatic_window_tiling>
-- Round: 5   Date: 2026-12-08   Score: 63/100 (51/81 raw, 0 penalty)
+- Round: 5   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
 - GitHub default branch: `master` at `e61fbb833c53813ae9860e02f86f9252845651f7`. GitHub repository ID `R_kgDOSyUGBQ`; visibility public.
 
@@ -37,7 +37,7 @@
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
 | D3 | Definitional sentence | 2 | 2 | The published README and About share the project definition. | — |
 | D4 | Disambiguation | 2 | 2 | The README and topics describe shortcut-driven same-application or all-window tiling on GNOME. Current searches surfaced other window placement or tiling projects, with different command surfaces. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No published citation metadata or whole-project package description with aligned keywords was verified. | Add canonical project metadata where appropriate. |
+| D5 | Machine-readable metadata | 1 | 1 | The published GNOME extension metadata.json matches the current GitHub About definition and canonical repository URL. | — |
 | E1 | License | 3 | 3 | GitHub recognizes MIT, the README links the root license, and the license file returned HTTP 200. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
@@ -144,4 +144,4 @@ in a separate block. The published B5 measurement uses the GitHub README.
 | 2 | 2026-10-20 | 42.6/100 | Reconciled GitHub inventory, set the About definition and 12 topics, and improved disambiguation. Local `master` now contains aligned manifest metadata, an expanded README, local badges, and a tiling diagram; these source changes are not included in the published score until pushed. |
 | 3 | 2026-11-25 | 59.3/100 | Measured published GNOME installer docs and verified local link, badge, quickstart and social preview updates in e3b4eff. |
 | 4 | 2026-11-25 | 66.0/100 | Verified the revised default-branch README, three live activity badges, preview image and reciprocal Window Count link. |
-| 5 | 2026-12-08 | 63/100 | Re-audited the published branch, homepage status and live topics, activity badges, links, FAQ and anonymous component catalog. |
+| 5 | 2026-12-08 | 64.2/100 | Re-audited the published branch, homepage status and live topics, activity badges, links, FAQ and anonymous component catalog. |
