@@ -170,6 +170,13 @@ the pointers. Local branch tips, registered worktrees, and working status
 matched their pre-change snapshots. The 25 MT Stack component entries also
 matched the registry and GitHub inventory.
 
+All 34 local default branches now track their corresponding GitHub default
+branch. Active Monitor Placement's
+`feat/linux_active_monitor_placement_standalone-placement` was the only
+branch without that upstream. It now tracks the matching `origin` ref,
+which already matched GitHub's published SHA. The branch tips, registered
+worktrees, and working files were preserved.
+
 ## Not applicable
 
 | ID | Reason |
