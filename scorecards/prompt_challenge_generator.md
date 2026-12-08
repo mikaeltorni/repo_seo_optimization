@@ -101,6 +101,13 @@ Exported the published `docs/generation-flow.svg` at `91fcbe058142` as a
 SHA-256 is `63dcc71e2e3f6f5d38deb7deee486de5c93264bdc416c7aacec536231fb5b443`. GitHub still reports
 no custom social preview, so the published score is unchanged.
 
+### GitHub topic follow-up
+
+The [published README](https://github.com/mikaeltorni/prompt_challenge_generator/blob/91fcbe05814281f3e21910ae4ac30c597ba2345a/README.md)
+documents the four-agent generation workflow and links the companion LunaPrompts contest repository. GitHub readback confirmed the additional topics
+`multi-agent-systems`, `lunaprompts` and preservation of all existing topics. The scored round retains its
+originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
