@@ -136,6 +136,12 @@ current About description and existing topics. The isolated review at
 `a446a2a` contains only `CITATION.cff` and `README.md` on top of published
 head `dd39668c225b`. The measured score remains tied to GitHub.
 
+### GNOME session topics
+
+The [published README](https://github.com/mikaeltorni/linux_monitor_window_hotkeys/blob/dd39668c225b247381a0a2ca70638e422f92b196/README.md)
+documents support for both sessions and verification on GNOME X11. GitHub readback confirmed `x11`, `wayland` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
