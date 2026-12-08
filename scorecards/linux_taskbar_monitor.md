@@ -122,6 +122,12 @@ differed only in those fields. Commit `2105274` adds the canonical clone,
 checkout and component-catalog commands. A fresh public clone printed the
 catalog using those commands. Both commits are merged into local master.
 
+### Local citation and documentation review
+
+The local default branch carries citation commit `b843fa0`. Its `CITATION.cff` passed the CFF 1.2.0 schema check and matches the current GitHub About description, canonical repository URL, and existing MIT license. Review branch `docs/linux_taskbar_monitor_seo-publication` at `de1e7f2` contains only the reviewed `README.md` and `CITATION.cff` changes on top of the exact published head. Published points still reflect GitHub.
+
+The reviewed clone-to-catalog quickstart returned 9 components in a fresh public clone.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -143,7 +149,7 @@ catalog using those commands. Both commits are merged into local master.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified quickstart and helper metadata | Local commits `bd943be` and `2105274` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_taskbar_monitor push origin master` |
+| Publish the isolated documentation review | Branch `docs/linux_taskbar_monitor_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
 | Set the social preview | The 1280×640 image is ready. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 
 ## Round history
