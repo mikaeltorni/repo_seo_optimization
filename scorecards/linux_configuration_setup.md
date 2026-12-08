@@ -138,6 +138,14 @@ The [published README](https://github.com/mikaeltorni/linux_configuration_setup/
 documents the desktop configuration catalog and selection of individual components such as dark mode or favorites. GitHub confirmed `component-selection` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Local citation and publication review
+
+Local commit `39385c9` adds `CITATION.cff`, validated against the CFF 1.2.0
+schema. It matches the published MIT attribution, canonical GitHub URL,
+current About description, and selected live topics. The isolated review
+`5ceae1d` starts from published head `5860ca3f9158` and changes `CITATION.cff`, `README.md`.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -159,7 +167,7 @@ The scored round retains its originally measured evidence.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local quickstart | Commit `97f7bf7` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_configuration_setup push origin master` |
+| Publish the isolated documentation review | Review `5ceae1d` contains `CITATION.cff`, `README.md`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_configuration_setup/linux_configuration_setup_docs-citation-publication push origin 5ceae1d74564d9c8a07b7e4abb813c94f7c587ff:refs/heads/master`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
