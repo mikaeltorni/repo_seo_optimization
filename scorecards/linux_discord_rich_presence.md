@@ -126,6 +126,10 @@ The [published README](https://github.com/mikaeltorni/linux_discord_rich_presenc
 links to the canonical Agent Command Center repository and explains how the daemon reads its tracker state. GitHub confirmed `agent-command-center` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Unix domain socket topic verification (2026-12-08)
+
+The [published IPC implementation](https://github.com/mikaeltorni/linux_discord_rich_presence/blob/12d493716d5e409da216b67b646fa91eda55959e/src/ipc.rs) connects to Discord through Rust's UnixStream. GitHub lists `unix-domain-sockets` alongside all 12 previous topics and returns the repository for `user:mikaeltorni topic:unix-domain-sockets is:public`.
+
 ## Not applicable
 
 | ID | Reason |
