@@ -152,6 +152,14 @@ The [published README](https://github.com/mikaeltorni/linux_coding_agents_status
 distinguishes writable status-line settings from the preview-only Grok and Cline options. GitHub confirmed the new description and retained the homepage
 and existing topics. The scored round retains its originally measured evidence.
 
+### Local README About alignment
+
+Local commit `42a4773` aligns the rendered README opening with GitHub
+About. Isolated review `efa712c` applies to GitHub default head
+`9948a3e2ec12` and changes only `README.md`.
+The review also corrects the former checkout name in the clone example and project path examples. All seven catalog entries were returned from a fresh checkout of the reviewed tree.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
@@ -176,6 +184,7 @@ and existing topics. The scored round retains its originally measured evidence.
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the isolated README review | Review `efa712c` changes only `README.md`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_coding_agents_status_bar/linux_coding_agents_status_bar_docs-provider-publication push origin efa712cb017ceafbd9215ef97c4304b765c51995:refs/heads/master`. |
 | Publish reviewed source docs | Local commits `dddcddf` and `d3d56fb` await publication authorization. | `git -C /home/mk/projects/linux_coding_agents_status_bar push origin master` |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
