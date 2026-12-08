@@ -177,7 +177,7 @@ topics were retained. The scored round retains its originally measured evidence.
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the reviewed README and activity badges | The badge block and canonical link repairs are currently local. Prepare a publication checkout based on the published HEAD and carry only the approved README changes. | From that checkout, inspect `git log origin/master..HEAD` and run `git push origin HEAD:refs/heads/master` after approval. |
+| Publish the isolated documentation review | The isolated review changes README.md and CITATION.cff only. The review removes links to the old installer repository and builds on published head `8f8cd1d1004e`. | Inspect the isolated diff with `git -C /home/mk/projects/.worktrees/linux_keyboard_workflows/linux_keyboard_workflows_docs-seo-publication diff 8f8cd1d1004e..3aedf8afc1cd`. After approval, publish with `git -C /home/mk/projects/.worktrees/linux_keyboard_workflows/linux_keyboard_workflows_docs-seo-publication push origin 3aedf8afc1cdcccbc5e80410c5e9204162477ba2:refs/heads/master`. |
 
 ## Round history
 
