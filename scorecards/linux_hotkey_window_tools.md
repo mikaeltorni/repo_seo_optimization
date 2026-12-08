@@ -118,6 +118,14 @@ The [published README](https://github.com/mikaeltorni/linux_hotkey_window_tools/
 documents live X11 resize verification and an X11 key-simulation path. GitHub readback confirmed `x11` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Pointer topic
+
+The [published README](https://github.com/mikaeltorni/linux_hotkey_window_tools/blob/f63463a6c761ea8d4513f633ae4acc156308e46c/README.md)
+documents hold-to-act pointer controls for moving and resizing windows.
+GitHub retained the existing topics and added `pointer`. Owner-scoped
+search returned this project and Window Selection Indicator for the topic.
+The scored round retains its original evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
