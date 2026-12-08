@@ -113,6 +113,10 @@ installer with the canonical ACC path. Commit `1aa01a0` corrects the former
 private-repository statement in the local README. The published README still
 contains the prior wording.
 
+### Live topic verification
+
+GitHub lists `git-worktree` among the repository's 12 topics. The published guide documents linked Git worktrees and the Notes overlay's worktree review entrypoint. The README evidence comes from `8f8cd1d1004e804f9e1e15e2fcb354778579efd6`. This metadata follow-up leaves the published score and round history intact.
+
 ## Not applicable
 
 | ID | Reason |

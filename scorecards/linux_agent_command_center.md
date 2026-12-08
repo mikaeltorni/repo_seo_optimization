@@ -122,6 +122,10 @@ pre-change baseline.
 
 Local commit `46c7aee` adds a complete clone-and-preview example. A fresh public checkout returned 18 components. The existing unstaged README edit was preserved. The published score remains tied to GitHub's measured revision.
 
+### Live topic verification
+
+GitHub lists `codex-cli` among the repository's 12 topics. The published guide names Codex CLI as a supported session provider. The README evidence comes from `de33025f9eb36a0c125810f4a96ea1f3355a1f2d`. This metadata follow-up leaves the published score and round history intact.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |

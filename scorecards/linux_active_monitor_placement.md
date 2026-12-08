@@ -101,6 +101,10 @@ catalog commands before the desktop setup steps. The new preview ran from a
 fresh public clone at the measured GitHub head. The change is merged into
 the local default branch. The published B5 score reflects the GitHub README.
 
+### Live topic verification
+
+GitHub lists `window-management` among the repository's 11 topics. The published guide describes pointer-monitor placement, explicit per-application monitor rules, and moving an existing window. The README evidence comes from `b414b3d7c78499aca39f2ccff8217dbf21afe1d2`. This metadata follow-up leaves the published score and round history intact.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
