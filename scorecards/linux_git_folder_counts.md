@@ -129,6 +129,10 @@ branch tips. GitHub confirmed the added `git-branch` topic alongside the
 existing topics, and owner-scoped search returned the repository. The scored
 round retains its original evidence.
 
+### GTK topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_git_folder_counts/blob/392a5864c803fe9503dc2e75334fc85ecf2af6a0/README.md) documents native GTK 3 and GTK 4 file chooser integrations. GitHub lists `gtk` alongside all 14 previous topics, and the repository appears in GitHub search with the `topic:gtk` filter.
+
 ## Not applicable
 
 | ID | Reason |
