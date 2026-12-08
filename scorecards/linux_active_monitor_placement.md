@@ -85,6 +85,15 @@ The local `feat/linux_active_monitor_placement_standalone-placement` README at `
 Local `dc71a9efb3d385f6b39ff17adcbe8d9f93e84b5e` now contains both histories and preserves the local README
 and every other file. The hub backlink awaits publication.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_active_monitor_placement#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from desktop-automation, gnome, gnome-shell-extension, javascript, multi-monitor, window-placement, x11, xdotool to desktop-automation, gnome, gnome-shell-extension, javascript, linux, multi-monitor, ubuntu, window-placement, x11, xdotool.
+The published README records verification on Ubuntu 24.04.5 with GNOME 46.
+The default branch and description remained the same.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
