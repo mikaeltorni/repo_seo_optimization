@@ -113,6 +113,24 @@ The isolated branch `docs/linux_discord_rich_presence_seo-publication` at `997fc
 contains only `CITATION.cff`, `README.md` changes relative to the verified published head.
 The published score remains tied to GitHub's current README.
 
+### Canonical ACC installer publication review
+
+At the published head, a clean installation with only a sibling
+`linux_agent_command_center` checkout failed to find the required tracker
+state. The local default branch already carries `ff131e3`, which uses the
+canonical sibling, honors an explicit checkout override, and retains legacy
+lookup when the canonical sibling is missing.
+
+The isolated source review `fix/linux_discord_rich_presence_canonical-installer-review`
+at `80598de` applies only that fix and its existing regression to the published
+head. The same fixture then passed `bash install.sh --select startup`, using
+a mock ACC installer, build command and service manager. The ACC checkout
+regression, installer CLI checks and Bash syntax checks also passed.
+
+The source review changes `install.sh`, `lib/presence_setup.sh` and
+`tests/acc_checkout.sh`. The documentation-only branch remains independently
+reviewable. Both publication decisions remain pending.
+
 ## Not applicable
 
 | ID | Reason |
