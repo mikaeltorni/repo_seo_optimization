@@ -1,8 +1,12 @@
 # repo_seo_optimization — Repository SEO Scorecards
 
-This repository owns the continuous SEO and documentation scorecards
-for Mikael Törni's public repositories and explicitly opted-in private
-repositories. The scorecards are deliberately kept out of the front-facing
+[![Last commit](https://img.shields.io/github/last-commit/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/graphs/commit-activity)
+[![Issues](https://img.shields.io/github/issues/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/issues)
+
+GitHub repository SEO scorecards track topics and README evidence, with a Python checker for inventory and score consistency.
+
+The registry tracks Mikael Törni's public repositories and explicitly opted-in private repositories. The scorecards are deliberately kept out of the front-facing
 project repositories so those repositories remain focused on their actual
 software, prompts, research, or examples.
 
@@ -87,6 +91,7 @@ round is never committed on an unverified number. It checks that
 ```bash
 python3 scripts/check_scorecards.py    # exits non-zero and lists every problem
 python3 -m unittest discover -s tests  # Registry and scorecard validation tests
+python3 scripts/check_scorecards.py --repo-root .  # Check an explicitly selected checkout
 ```
 
 Diagnostics go to stderr; stdout carries only the report. Set
