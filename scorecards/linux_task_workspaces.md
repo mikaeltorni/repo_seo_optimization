@@ -105,6 +105,12 @@ The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob
 documents testing on GNOME X11 and integration with the systemd user manager. GitHub readback confirmed `x11`, `systemd` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Window placement discovery topic
+
+The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md)
+documents restoring saved window positions and monitor placement with named snapshots. GitHub confirmed `window-placement` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
