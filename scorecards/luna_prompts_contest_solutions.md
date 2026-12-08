@@ -1,9 +1,9 @@
 # SEO Scorecard — luna_prompts_contest_solutions
 
 - Canonical URL: <https://github.com/mikaeltorni/luna_prompts_contest_solutions>
-- Round: 8   Date: 2026-09-24   Score: 67.9/100 (55/81 raw, 0 penalty)
-- Verdict: README and GitHub positioning remain aligned; the default branch and owner-policy cleanup are published, while remaining scored gaps need external surfaces or artifacts.
-- Public remote status: Local `master` and `origin/master` both point to `e958384c`; GitHub recognizes MIT and reports `pushedAt` 2026-09-19T08:17:35Z. No community or contribution files are tracked under owner policy.
+- Round: 9   Date: 2026-12-08   Score: 65.4/100 (53/81 raw, 0 penalty)
+- Verdict: in progress
+- GitHub default branch: `master` at `c21bc9c9568fef4da7985bdd6e4e1e4991dbe229`. GitHub repository ID `R_kgDOQLUEAw`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -14,31 +14,32 @@
 | Confusable with | LunaPrompts website challenge pages; generic GPT prompt collections; unrelated prompt contests | Names and adjacent projects that require clear positioning. |
 
 ## Criteria
+
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json description → exact definitional About sentence is present | — |
-| A2 | Topics | 4 | 4 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json repositoryTopics → 9 descriptive topics, including llm-evaluation and prompt-examples | — |
-| A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json homepageUrl → empty | User-owned: set a truthful project homepage or published docs URL. |
-| A4 | Name fit | 3 | 2 | README.md:1 and repository name → descriptor-bearing H1 aligns the project name with its primary purpose | Repository name is serviceable but generic; keep the descriptor-bearing README/About positioning. |
-| A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json usesCustomOpenGraphImage → false | User-owned: upload and select a custom social-preview image in GitHub settings. |
-| B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
-| B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
-| B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
-| B4 | Visual proof | 3 | 3 | README.md:9 and docs/reference-flow.svg → accessible 1280×640 reference-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
-| B5 | Instant start | 2 | 2 | README.md:21-30 → clone plus solution-directory inventory gives an immediate reference result | — |
-| B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
-| C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
-| C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
-| C3 | Keyword coverage | 3 | 3 | README.md H1/first paragraph plus multiple H2 headings → primary phrase is used naturally in useful sections | — |
-| C4 | Runnable examples | 2 | 2 | README.md fenced command blocks → language-tagged, copy-pasteable quickstart commands checked against the local tree | — |
-| C5 | Accessible references | 2 | 2 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | — |
-| C6 | Positioning | 2 | 2 | README.md FAQ, scope, and limitations → project purpose and non-goals are explicit | — |
-| D1 | Question-shaped FAQ | 3 | 3 | README.md → five or more question-shaped FAQ headings with explanatory answers | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README share this definition: luna_prompts_contest_solutions is a prompt reference that documents LunaPrompts contest solutions for people learning prompt engineering. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 11 topics: few-shot-prompting, gpt-4, llm, llm-evaluation, lunaprompts, prompt-challenges, prompt-design, prompt-engineering, prompt-examples, prompt-optimization, token-efficiency. | — |
+| A3 | Homepage URL | 2 | 1 | The live GitHub About homepage points to the verified [quickstart](https://github.com/mikaeltorni/luna_prompts_contest_solutions#quickstart). | A standalone canonical artifact would meet the broader criterion. |
+| A4 | Name fit | 3 | 3 | The verified GitHub and physical directory name is `luna_prompts_contest_solutions`. The opening identifies LunaPrompts contest solutions. | — |
+| A5 | Social preview | 3 | 1.5 | The published diagram `docs/reference-flow.svg` measures 1280 × 640. GitHub has no custom preview. | Set a reviewed raster preview. |
+| B1 | H1 | 3 | 3 | The published README opens with one H1, LunaPrompts Contest Solutions — Prompt Engineering References. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence describes LunaPrompts contest solutions and names the audience. It is 137 characters long. | — |
+| B3 | Badges | 2 | 1 | All three images loaded with activity and issue data. Graph and issue destinations returned 200. GitHub rate-limited the browser history page and the branch API returned the exact head. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The opening embeds `reference-flow.svg` with descriptive alt text. The published file returned HTTP 200. | — |
+| B5 | Instant start | 2 | 2 | The documented clone and inventory listed both Week 45 solution files in an anonymous checkout. | — |
+| B6 | Navigation | 2 | 2 | The opening contents list and all 10 internal links resolve. | — |
+| C1 | Required sections | 3 | 3 | The published README documents historical challenge results, solution links, reading the examples, setup and FAQ. | — |
+| C2 | Heading semantics | 3 | 1.5 | One rendered H1 and multiple descriptive subheadings. Some headings are generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 1.5 | The README uses LunaPrompts contest solutions in the opening and relevant sections, alongside project-specific terms. | — |
+| C4 | Runnable examples | 2 | 1 | The documented solution directory listing passed in a fresh anonymous clone. | Verify prerequisite-dependent examples separately. |
+| C5 | Accessible references | 2 | 1 | 32 of 33 destinations returned 200. All 10 internal links resolved. Branch history returned 429 with API corroboration. | Review inconclusive links on re-audit. |
+| C6 | Positioning | 2 | 2 | The opening explains model and token evidence, and the project describes the archive as a learning reference. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The FAQ has five question headings about project use and requirements. | — |
 | D2 | llms.txt | 2 | N/A | owner policy: no `llms.txt` in any repository — the machine-readable definition is carried by the README and the About text | — |
-| D3 | Definitional sentence | 2 | 2 | README.md and About → the same exact Name-is-category-for-audience sentence is repeated | — |
-| D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
-| D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and dataset type | — |
-| E1 | License | 3 | 3 | LICENSE and gh community profile → MIT License recognized remotely | — |
+| D3 | Definitional sentence | 2 | 2 | The exact About definition appears in the published README. | — |
+| D4 | Disambiguation | 2 | 2 | The README and GitHub topics identify LunaPrompts contest solutions independently of adjacent projects. | — |
+| D5 | Machine-readable metadata | 1 | 1 | CITATION.cff records the matching description, canonical GitHub URL, author and MIT license. | — |
+| E1 | License | 3 | 3 | GitHub reports MIT and the published root contains `LICENSE`. | — |
 | E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
 | E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
@@ -47,18 +48,52 @@
 | F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
 | F4 | Crawlability | 2 | N/A | owner policy: no `robots.txt` or `sitemap.xml`, because there is no published site to crawl | — |
 | F5 | Structured data | 2 | N/A | owner policy: no site pages to carry JSON-LD structured data | — |
-| G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
-| G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
-| G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
-| H1 | Own-network cross-links | 3 | 3 | README.md → descriptive reciprocal links to prompt_challenge_generator | — |
-| H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
-| H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/luna_prompts_contest_solutions --json pushedAt → 2026-09-19T08:17:35Z; within the 90-day activity window | — |
-| I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
-| I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
-| I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
+| G1 | Published artifact | 3 | 0 | GitHub lists zero releases. No separate installable distribution was verified. | Evaluate an appropriate distribution if needed. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately published distribution metadata was verified. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Record notes with a supported release. |
+| G4 | Install parity | 2 | 0 | Only the public source checkout was available for preview verification. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | Verified reciprocal published links with Prompt Challenge Generator. | Add focused cross-links where both projects are genuinely related. |
+| H2 | Directories and lists | 3 | 0 | Current name searches surfaced GitHub and mirrors. No qualifying independent directory listing was verified. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up outside the source README was verified. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 1 | The project appears in the four verified public profile pins. The profile README endpoint returned 404. | Additional profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD c21bc9c 2026-09-25 Merge author surname correction matches origin/master. GitHub pushedAt=2026-09-25T16:00:33Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases, and no stable release declaration was verified. | Review if a release is adopted. |
+| I3 | Triage | 1 | 1 | GitHub issues are enabled. GraphQL found zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub shows zero pinned issues and zero discussions. Discussions are disabled. | A pinned quickstart requires owner approval. |
+
+### Recent default-branch commit graph (I1 evidence)
+
+The GitHub API head matches the fetched remote-tracking ref.
+
+```bash
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+```
+
+```text
+*   c21bc9c 2026-09-25 Merge author surname correction
+|\
+| * b70c396 2026-09-25 docs(citation): correct author surname
+|/
+*   e958384 2026-09-19 Merge docs(policy): remove empty agent instructions
+|\
+| * 8548295 2026-09-19 docs(policy): remove empty agent instructions
+* | 917d9e9 2026-09-19 Merge docs(policy): remove SEO skill reference
+|\|
+| * d4f8f36 2026-09-19 docs(policy): remove SEO skill reference
+* | 694cd96 2026-09-19 Merge docs(policy): remove SEO-only repository guidance
+|\|
+| * 4265b84 2026-09-19 docs(policy): remove SEO-only repository guidance
+|/
+*   217af7d 2026-09-19 Merge docs(policy): remove local community-file guidance
+|\
+| * 013c0d7 2026-09-19 docs(policy): remove local community-file guidance
+|/
+*   dce9633 2026-09-19 Merge docs(policy): remove community-process files
+|\
+| * 3b9fc34 2026-09-19 docs(policy): remove community-process files
+|/
+```
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -75,12 +110,12 @@
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site exists by owner policy. |
+| None | None | 0 | All measured links resolved or gave inconclusive responses with no confirmed defect. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
+| Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
@@ -94,3 +129,4 @@
 | 6 | 2026-08-28 | 70.5/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 7 | 2026-09-19 | 67.9/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
 | 8 | 2026-09-24 | 67.9/100 | Fresh metadata, README, and branch-sync checks confirmed MIT classification and the published community-file cleanup; no justified README change was identified. |
+| 9 | 2026-12-08 | 65.4/100 | Re-audited the published branch, activity, links, source preview and repository health. Set and verified the GitHub About homepage and two additional topics. |
