@@ -113,6 +113,14 @@ component catalog commands. The complete preview ran in a fresh clone at
 the measured GitHub head. The existing desktop installation commands remain
 in a separate block. The published B5 measurement uses the GitHub README.
 
+### X11 topic
+
+The [published README](https://github.com/mikaeltorni/linux_automatic_window_tiling/blob/e61fbb833c53813ae9860e02f86f9252845651f7/README.md)
+records live tiling verification on GNOME 46 under X11. GitHub confirmed
+the added `x11` topic alongside the existing topics, and owner-scoped
+search returned this repository. The scored round retains its original
+evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
