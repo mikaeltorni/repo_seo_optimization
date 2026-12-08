@@ -113,6 +113,10 @@ The [published README](https://github.com/mikaeltorni/linux_kitty_terminal_descr
 documents the optional Agent Command Center tracker integration for Codex prompt titles and the standalone Claude Code hook. GitHub confirmed `agent-command-center` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Git branch topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_kitty_terminal_description/blob/da8792a58f5ed769d036ca356a7515428e3022f2/README.md) documents how Kitty tab titles include the current Git branch and project alongside prompt context. GitHub lists `git-branch` alongside all 17 previous topics.
+
 ## Not applicable
 
 | ID | Reason |
