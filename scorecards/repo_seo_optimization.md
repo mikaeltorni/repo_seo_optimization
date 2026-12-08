@@ -116,6 +116,10 @@ The round score above stays tied to its measured evidence until a complete re-au
 Verified with `gh repo view mikaeltorni/repo_seo_optimization --json description`.
 The historical round score stays tied to its measured evidence.
 
+### Local README verification (2026-12-08)
+
+Local `main` contains `62329a3` with public inventory wording, the explicit checker root form, and a dynamic activity badge block. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
+
 ## Not applicable
 
 | ID | Reason |
@@ -140,7 +144,7 @@ The historical round score stays tied to its measured evidence.
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish canonical README wording | The current GitHub README still calls the repository private. Inspect the complete outgoing history before publishing. | `git push origin main` |
+| Publish the verified local README | Local commit `62329a3` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/repo_seo_optimization push origin main` |
 
 ## Round history
 
