@@ -1,9 +1,9 @@
 # SEO Scorecard — FluxImageGenerationAgentSystem
 
 - Canonical URL: <https://github.com/mikaeltorni/FluxImageGenerationAgentSystem>
-- Round: 9   Date: 2026-09-24   Score: 63/100 (51/81 raw, 0 penalty)
-- Verdict: in progress; README positioning is clear, while registry and external discovery surfaces remain open.
-- Public remote status: Local `master` and `origin/master` both point to `25f617ae`; GitHub reports the repository license as MIT and `pushedAt` as 2026-09-19T07:49:33Z.
+- Round: 10   Date: 2026-12-08   Score: 61.1/100 (49.5/81 raw, 0 penalty)
+- Verdict: in progress
+- GitHub default branch: `master` at `cca1906a4eee6f05e20c845cd6183eaf3c9fa3fd`. GitHub repository ID `R_kgDOPDlhWQ`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -14,31 +14,32 @@
 | Confusable with | official FLUX inference repositories; Stable Diffusion; generic image-generation agents | Names and adjacent projects that require clear positioning. |
 
 ## Criteria
+
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json description → exact definitional About sentence is present | — |
-| A2 | Topics | 4 | 4 | gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json repositoryTopics → 12 descriptive topics, including diffusers, flux1, and llm-image-generation | — |
-| A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json homepageUrl → empty | User-owned: set a truthful project homepage or published docs URL. |
-| A4 | Name fit | 3 | 2 | README.md:1 and repository name → descriptor-bearing H1 aligns the project name with its primary purpose | Repository name is serviceable but generic; keep the descriptor-bearing README/About positioning. |
-| A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json usesCustomOpenGraphImage → false | User-owned: upload and select a custom social-preview image in GitHub settings. |
-| B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
-| B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
-| B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
-| B4 | Visual proof | 3 | 3 | README.md:9 and docs/generation-flow.svg → accessible 1280×640 generation-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
-| B5 | Instant start | 2 | 1 | README.md:20-41 → Conda/pip install path, one-iteration launch command, and `find output -type f -name '*.png' -print` first-result check; `python3 -m py_compile main.py` passed, but `python3 main.py --help` is not runnable in this checkout because `autogen` is not installed | Runtime verification still requires installing the project dependencies and suitable GPU/API prerequisites. |
-| B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
-| C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
-| C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
-| C3 | Keyword coverage | 3 | 3 | README.md H1/first paragraph plus multiple H2 headings → primary phrase is used naturally in useful sections | — |
-| C4 | Runnable examples | 2 | 2 | README.md fenced command blocks → language-tagged, copy-pasteable quickstart commands checked against the local tree | — |
-| C5 | Accessible references | 2 | 2 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | — |
-| C6 | Positioning | 2 | 2 | README.md FAQ, scope, and limitations → project purpose and non-goals are explicit | — |
-| D1 | Question-shaped FAQ | 3 | 3 | README.md → five or more question-shaped FAQ headings with explanatory answers | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README share this definition: FluxImageGenerationAgentSystem is a Python FLUX.1 text-to-image agent that orchestrates local diffusion generation for developers with NVIDIA GPUs. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 14 topics: ai-agents, cuda, diffusers, diffusion-models, flux, flux1, huggingface, image-generation, llm-image-generation, local-image-generation, nvidia-gpu, python, pytorch, text-to-image. | — |
+| A3 | Homepage URL | 2 | 1 | The live GitHub About homepage points to the verified [quickstart](https://github.com/mikaeltorni/FluxImageGenerationAgentSystem#quickstart). | A standalone canonical artifact would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The verified GitHub and physical directory name is `FluxImageGenerationAgentSystem`. The opening identifies FLUX.1 text-to-image agent. | — |
+| A5 | Social preview | 3 | 1.5 | The published diagram `docs/generation-flow.svg` measures 1280 × 640. GitHub has no custom preview. | Set a reviewed raster preview. |
+| B1 | H1 | 3 | 3 | The published README opens with one H1, FluxImageGenerationAgentSystem — FLUX.1 Text-to-Image Agent. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence describes FLUX.1 text-to-image agent and names the audience. It is 147 characters long. | — |
+| B3 | Badges | 2 | 1 | All three images loaded with activity and issue data. Graph and issue destinations returned 200. GitHub rate-limited the browser history page and the branch API returned the exact head. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The opening embeds `generation-flow.svg` with descriptive alt text. The published file returned HTTP 200. | — |
+| B5 | Instant start | 2 | 0 | The opening documents first generation with gated model access, CUDA and an OpenAI key. Only syntax compilation of main.py was verified. | Verify a complete first useful result under the documented prerequisites. |
+| B6 | Navigation | 2 | 2 | The opening contents list and all 8 internal links resolve. | — |
+| C1 | Required sections | 3 | 3 | The published README documents architecture, CUDA and model prerequisites, setup, generation, configuration and FAQ. | — |
+| C2 | Heading semantics | 3 | 1.5 | One rendered H1 and multiple descriptive subheadings. Some headings are generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 3 | The README uses FLUX.1 text-to-image agent in the opening and relevant sections, alongside project-specific terms. | — |
+| C4 | Runnable examples | 2 | 1 | Python syntax compilation passed. The generation command needs gated model access, an OpenAI key and compatible CUDA. | Verify prerequisite-dependent examples separately. |
+| C5 | Accessible references | 2 | 1 | 12 of 14 destinations returned 200. All 8 internal links resolved. Branch history returned 429 with API corroboration. The Hugging Face registration endpoint returned 202. | Review inconclusive links on re-audit. |
+| C6 | Positioning | 2 | 2 | The guide presents a research experiment using FLUX.1 and distinguishes it from the official inference repository. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The FAQ has five question headings about project use and requirements. | — |
 | D2 | llms.txt | 2 | N/A | owner policy: no `llms.txt` in any repository — the machine-readable definition is carried by the README and the About text | — |
-| D3 | Definitional sentence | 2 | 2 | README.md and About → the same exact Name-is-category-for-audience sentence is repeated | — |
-| D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
-| D5 | Machine-readable metadata | 1 | 1 | CITATION.cff:1-12 → CFF 1.2.0 with abstract, author, repository-code, and MIT license | — |
-| E1 | License | 3 | 3 | `LICENSE.md:1-22` contains the standard MIT license; `gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json licenseInfo` → `MIT License` | — |
+| D3 | Definitional sentence | 2 | 2 | The exact About definition appears in the published README. | — |
+| D4 | Disambiguation | 2 | 2 | The README and GitHub topics identify FLUX.1 text-to-image agent independently of adjacent projects. | — |
+| D5 | Machine-readable metadata | 1 | 1 | CITATION.cff records the matching description, canonical GitHub URL, author and MIT license. | — |
+| E1 | License | 3 | 3 | GitHub reports MIT and the published root contains `LICENSE.md`. | — |
 | E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
 | E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
@@ -47,18 +48,52 @@
 | F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
 | F4 | Crawlability | 2 | N/A | owner policy: no `robots.txt` or `sitemap.xml`, because there is no published site to crawl | — |
 | F5 | Structured data | 2 | N/A | owner policy: no site pages to carry JSON-LD structured data | — |
-| G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
-| G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
-| G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
-| H1 | Own-network cross-links | 3 | 0 | Owner-network README scan → no reciprocal descriptive link pair was found | Add only relevant reciprocal project links as the owner network grows. |
-| H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
-| H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | `gh repo view mikaeltorni/FluxImageGenerationAgentSystem --json pushedAt` → 2026-09-19T07:49:33Z; within the 90-day activity window | — |
-| I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
-| I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
-| I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
+| G1 | Published artifact | 3 | 0 | GitHub lists zero releases. No separate installable distribution was verified. | Evaluate an appropriate distribution if needed. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately published distribution metadata was verified. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Record notes with a supported release. |
+| G4 | Install parity | 2 | 0 | Only the public source checkout was available for preview verification. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 0 | No relevant reciprocal link was established in the related published owner READMEs. | Add focused cross-links where both projects are genuinely related. |
+| H2 | Directories and lists | 3 | 0 | Current name searches surfaced GitHub and mirrors. No qualifying independent directory listing was verified. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up outside the source README was verified. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 1 | The project appears in the four verified public profile pins. The profile README endpoint returned 404. | Additional profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD cca1906 2026-11-14 Merge repository cleanup matches origin/master. GitHub pushedAt=2026-11-19T10:45:18Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases, and no stable release declaration was verified. | Review if a release is adopted. |
+| I3 | Triage | 1 | 1 | GitHub issues are enabled. GraphQL found zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub shows zero pinned issues and zero discussions. Discussions are disabled. | A pinned quickstart requires owner approval. |
+
+### Recent default-branch commit graph (I1 evidence)
+
+The GitHub API head matches the fetched remote-tracking ref.
+
+```bash
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+```
+
+```text
+*   cca1906 2026-11-14 Merge repository cleanup
+|\
+| * 0636122 2026-11-14 chore: remove unused folder length setting
+|/
+*   9667ab0 2026-09-25 Merge author surname correction
+|\
+| * 9f6a5bf 2026-09-25 docs(citation): correct author surname
+|/
+*   25f617a 2026-09-19 Merge docs(policy): remove empty agent instructions
+|\
+| * a93dc90 2026-09-19 docs(policy): remove empty agent instructions
+* | f52ba5c 2026-09-19 Merge docs(policy): remove SEO skill reference
+|\|
+| * a51e87c 2026-09-19 docs(policy): remove SEO skill reference
+* | 4a1b11b 2026-09-19 Merge docs(policy): remove SEO-only repository guidance
+|\|
+| * d22e329 2026-09-19 docs(policy): remove SEO-only repository guidance
+|/
+*   50766f6 2026-09-19 Merge docs(policy): remove local community-file guidance
+|\
+| * e97cbe3 2026-09-19 docs(policy): remove local community-file guidance
+|/
+```
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -75,12 +110,12 @@
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site exists by owner policy. |
+| None | None | 0 | All measured links resolved or gave inconclusive responses with no confirmed defect. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
+| Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
@@ -95,3 +130,4 @@
 | 7 | 2026-08-28 | 65.9/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 8 | 2026-09-19 | 63/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
 | 9 | 2026-09-24 | 63/100 | Fresh audit confirmed local and remote `master` are in sync and GitHub recognizes the MIT license; no target-repository edit was needed. |
+| 10 | 2026-12-08 | 61.1/100 | Re-audited the published branch, activity, links, source preview and repository health. Set and verified the GitHub About homepage and two additional topics. |

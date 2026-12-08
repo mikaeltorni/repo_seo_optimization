@@ -1,9 +1,9 @@
 # SEO Scorecard — prompt_challenge_generator
 
 - Canonical URL: <https://github.com/mikaeltorni/prompt_challenge_generator>
-- Round: 9   Date: 2026-09-24   Score: 67.9/100 (55/81 raw, 0 penalty)
-- Verdict: the README already gives a clear above-fold purpose, visual workflow, and reciprocal project references; current scored gaps are external or not applicable by owner policy.
-- Public remote status: Local `master` and `origin/master` both point to `8d1df86b`; GitHub recognizes MIT and reports `pushedAt` 2026-09-19T07:47:02Z. No community or contribution files are tracked under owner policy.
+- Round: 10   Date: 2026-12-08   Score: 61.1/100 (49.5/81 raw, 0 penalty)
+- Verdict: in progress
+- GitHub default branch: `master` at `91fcbe05814281f3e21910ae4ac30c597ba2345a`. GitHub repository ID `R_kgDOQLCOog`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -14,31 +14,32 @@
 | Confusable with | promptfoo itself; generic challenge generators; prompt injection scanners | Names and adjacent projects that require clear positioning. |
 
 ## Criteria
+
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | gh repo view mikaeltorni/prompt_challenge_generator --json description → exact definitional About sentence is present | — |
-| A2 | Topics | 4 | 4 | gh repo view mikaeltorni/prompt_challenge_generator --json repositoryTopics → 11 descriptive topics, including challenge-generator and prompt-security | — |
-| A3 | Homepage URL | 2 | 0 | gh repo view mikaeltorni/prompt_challenge_generator --json homepageUrl → empty | User-owned: set a truthful project homepage or published docs URL. |
-| A4 | Name fit | 3 | 2 | README.md:1 and repository name → descriptor-bearing H1 aligns the project name with its primary purpose | Repository name is serviceable but generic; keep the descriptor-bearing README/About positioning. |
-| A5 | Social preview | 3 | 0 | gh repo view mikaeltorni/prompt_challenge_generator --json usesCustomOpenGraphImage → false | User-owned: upload and select a custom social-preview image in GitHub settings. |
-| B1 | H1 | 3 | 3 | README.md:1 → descriptor-bearing H1 contains the primary project phrase | — |
-| B2 | Value proposition | 3 | 3 | README.md opening paragraph → exact definition states what the project is and who it serves | — |
-| B3 | Badges | 2 | 2 | README.md:3-6 → Last commit, commit activity, and issue-count Shields badges | — |
-| B4 | Visual proof | 3 | 3 | README.md:9 and docs/generation-flow.svg → accessible 1280×640 generation-flow diagram appears immediately after the value proposition; SVG XML and local reference checks passed | — |
-| B5 | Instant start | 2 | 2 | README.md:38-53 → locked uv install followed by a copy-pasteable challenge-generation command | — |
-| B6 | Navigation | 2 | 2 | README.md → a contents map covers the long guide | — |
-| C1 | Required sections | 3 | 3 | README.md headings → Features, Installation, Usage/Examples, Configuration, FAQ/Troubleshooting, Contributing, and License are all represented | — |
-| C2 | Heading semantics | 3 | 3 | README.md headings → one H1, logical H2 sections, and nested H3 details without rendered level skips | — |
-| C3 | Keyword coverage | 3 | 3 | README.md H1/first paragraph plus multiple H2 headings → primary phrase is used naturally in useful sections | — |
-| C4 | Runnable examples | 2 | 2 | README.md fenced command blocks → language-tagged, copy-pasteable quickstart commands checked against the local tree | — |
-| C5 | Accessible references | 2 | 2 | README.md link/image audit → relative files and heading targets resolve; labels and image alt text are descriptive | — |
-| C6 | Positioning | 2 | 2 | README.md FAQ, scope, and limitations → project purpose and non-goals are explicit | — |
-| D1 | Question-shaped FAQ | 3 | 3 | README.md → five or more question-shaped FAQ headings with explanatory answers | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README share this definition: prompt_challenge_generator is a Python CLI that generates prompt engineering challenges with injection-resistant test cases and promptfoo assets for prompt engineers. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 13 topics: ai-agents, challenge-generator, evaluation-tools, llm-evaluation, openrouter, prompt-engineering, prompt-injection, prompt-security, prompt-testing, promptfoo, python, test-generation, uv. | — |
+| A3 | Homepage URL | 2 | 1 | The live GitHub About homepage points to the verified [quickstart](https://github.com/mikaeltorni/prompt_challenge_generator#prompt-engineering-challenge-generator-quickstart). | A standalone canonical artifact would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The verified GitHub and physical directory name is `prompt_challenge_generator`. The opening identifies prompt engineering challenge generator. | — |
+| A5 | Social preview | 3 | 1.5 | The published diagram `docs/generation-flow.svg` measures 1280 × 640. GitHub has no custom preview. | Set a reviewed raster preview. |
+| B1 | H1 | 3 | 3 | The published README opens with one H1, Prompt Challenge Generator — Injection-Resistant Evaluation Challenges. | — |
+| B2 | Value proposition | 3 | 1.5 | The first prose sentence describes prompt engineering challenge generator and names the audience. It is 166 characters long. | Shorten the opening definition while keeping its meaning. |
+| B3 | Badges | 2 | 1 | All three images loaded with activity and issue data. Graph and issue destinations returned 200. GitHub rate-limited the browser history page and the branch API returned the exact head. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The opening embeds `generation-flow.svg` with descriptive alt text. The published file returned HTTP 200. | — |
+| B5 | Instant start | 2 | 1 | The CLI help ran in a clean locked environment. The full generation quickstart requires an OpenRouter key and sits below the opening. | Verify a complete first useful result under the documented prerequisites. |
+| B6 | Navigation | 2 | 2 | The opening contents list and all 8 internal links resolve. | — |
+| C1 | Required sections | 3 | 3 | The published README documents dependencies, command arguments, workflow, generated files, evaluation and FAQ. | — |
+| C2 | Heading semantics | 3 | 1.5 | One rendered H1 and multiple descriptive subheadings. Some headings are generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 3 | The README uses prompt engineering challenge generator in the opening and relevant sections, alongside project-specific terms. | — |
+| C4 | Runnable examples | 2 | 1 | The locked CLI help reported theme, case-count and batch arguments without a model call. | Verify prerequisite-dependent examples separately. |
+| C5 | Accessible references | 2 | 1 | 13 of 14 destinations returned 200. All 8 internal links resolved. Branch history returned 429 with API corroboration. | Review inconclusive links on re-audit. |
+| C6 | Positioning | 2 | 2 | The README pairs the generated promptfoo evaluation files with references to the research prototype and LunaPrompts solutions. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The FAQ has five question headings about project use and requirements. | — |
 | D2 | llms.txt | 2 | N/A | owner policy: no `llms.txt` in any repository — the machine-readable definition is carried by the README and the About text | — |
-| D3 | Definitional sentence | 2 | 2 | README.md and About → the same exact Name-is-category-for-audience sentence is repeated | — |
-| D4 | Disambiguation | 2 | 2 | README.md/About/topics → project-specific positioning separates the name from adjacent or upstream projects | — |
-| D5 | Machine-readable metadata | 1 | 1 | pyproject.toml and uv.lock → project description, keywords, MIT license, and locked dependencies are aligned | — |
-| E1 | License | 3 | 3 | LICENSE.md and gh community profile → MIT License recognized remotely | — |
+| D3 | Definitional sentence | 2 | 2 | The exact About definition appears in the published README. | — |
+| D4 | Disambiguation | 2 | 2 | The README and GitHub topics identify prompt engineering challenge generator independently of adjacent projects. | — |
+| D5 | Machine-readable metadata | 1 | 1 | The locked project manifest declares the matching description, keywords and MIT license. | — |
+| E1 | License | 3 | 3 | GitHub reports MIT and the published root contains `LICENSE.md`. | — |
 | E2 | Community files | 2 | N/A | Local `git ls-files` after the policy merge → no `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, or `SECURITY.md`; excluded by owner policy | — |
 | E3 | Templates | 2 | N/A | Local `git ls-files .github` after the policy merge → no issue or pull-request templates; excluded by owner policy | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community-process files from every public repository; remote checklist is not used as a target | — |
@@ -47,18 +48,51 @@
 | F3 | Share cards | 2 | N/A | owner policy: no site pages, so no Open Graph or Twitter cards | — |
 | F4 | Crawlability | 2 | N/A | owner policy: no `robots.txt` or `sitemap.xml`, because there is no published site to crawl | — |
 | F5 | Structured data | 2 | N/A | owner policy: no site pages to carry JSON-LD structured data | — |
-| G1 | Published artifact | 3 | 0 | No GitHub release or independently published artifact was found for this repository | No further local action is warranted until the relevant external surface is available. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No registry metadata was found that mirrors this repository | Publish only if this project has a user-owned, stable ecosystem artifact. |
-| G3 | Releases | 2 | 0 | gh release list → no published release | No further local action is warranted until the relevant external surface is available. |
-| G4 | Install parity | 2 | 0 | No registry install command is available to execute for this repository | No further local action is warranted until the relevant external surface is available. |
-| H1 | Own-network cross-links | 3 | 3 | README.md → descriptive reciprocal links to luna_prompts_contest_solutions | — |
-| H2 | Directories and lists | 3 | 0 | No verified directory/list placement was recorded; submissions are external and user-owned | User-owned: submit to relevant directories/lists and record accepted URLs. |
-| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up or pinned discussion was recorded | User-owned: publish a canonical technical write-up or pinned discussion. |
-| H4 | Profile surfaces | 2 | 0 | No profile README or pinned-project evidence was recorded | User-owned: add profile README/pinned-project evidence. |
-| I1 | Activity | 2 | 2 | gh repo view mikaeltorni/prompt_challenge_generator --json pushedAt → 2026-09-19T07:47:02Z; within the 90-day activity window | — |
-| I2 | Release cadence | 1 | 0 | gh release list → no release and no explicit stable-and-complete statement | Create a release only when the project has a stable distributable milestone. |
-| I3 | Triage | 1 | 0 | gh issue list --state open → no open queue; no response-age evidence is available | Use the issue template and record response/closure evidence after public triage. |
-| I4 | Entry point | 1 | 0 | No pinned issue/discussion pointing to the quickstart was recorded | User-owned: pin an issue/discussion that routes visitors to the verified quickstart. |
+| G1 | Published artifact | 3 | 0 | GitHub lists zero releases. No separate installable distribution was verified. | Evaluate an appropriate distribution if needed. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately published distribution metadata was verified. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Record notes with a supported release. |
+| G4 | Install parity | 2 | 0 | Only the public source checkout was available for preview verification. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | Published README links are reciprocal with Programming Prompts and LunaPrompts Contest Solutions. The link to the thesis is one-way. | Add focused cross-links where both projects are genuinely related. |
+| H2 | Directories and lists | 3 | 0 | Current name searches surfaced GitHub and mirrors. No qualifying independent directory listing was verified. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | No owner-controlled canonical write-up outside the source README was verified. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 0 | The project is absent from the four verified public profile pins. The profile README endpoint returned 404. | Additional profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD 91fcbe0 2026-11-14 Merge challenge workflow documentation cleanup matches origin/master. GitHub pushedAt=2026-11-24T16:42:58Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases, and no stable release declaration was verified. | Review if a release is adopted. |
+| I3 | Triage | 1 | 1 | GitHub issues are enabled. GraphQL found zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub shows zero pinned issues and zero discussions. Discussions are disabled. | A pinned quickstart requires owner approval. |
+
+### Recent default-branch commit graph (I1 evidence)
+
+The GitHub API head matches the fetched remote-tracking ref.
+
+```bash
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+```
+
+```text
+*   91fcbe0 2026-11-14 Merge challenge workflow documentation cleanup
+|\
+| * b779f48 2026-11-14 docs: correct challenge generation workflow
+|/
+*   a776dcf 2026-09-27 Merge branch 'test/prompt_challenge_generator_comprehensive-tests'
+|\
+| * 6cfd53d 2026-09-27 docs: document test suite command
+* | bfe59cc 2026-09-27 Merge branch 'test/prompt_challenge_generator_comprehensive-tests'
+|\|
+| * c2216cb 2026-09-27 test: add comprehensive pytest suite
+|/
+*   8d1df86 2026-09-19 Merge docs(policy): remove empty agent instructions
+|\
+| * b3edc23 2026-09-19 docs(policy): remove empty agent instructions
+* | 14331aa 2026-09-19 Merge docs(policy): remove SEO skill reference
+|\|
+| * f272db9 2026-09-19 docs(policy): remove SEO skill reference
+* | cf15c80 2026-09-19 Merge docs(policy): remove SEO-only repository guidance
+|\|
+| * c58667b 2026-09-19 docs(policy): remove SEO-only repository guidance
+|/
+```
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -75,12 +109,12 @@
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| — | Broken links or missing images in the README or docs site | 0 | Local relative-file and heading-target audit found no broken README references; no docs site exists by owner policy. |
+| None | None | 0 | All measured links resolved or gave inconclusive responses with no confirmed defect. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Configure a truthful homepage and custom social preview where desired | GitHub settings and any public docs hosting are external user-owned surfaces. | Set homepage URL and upload/select a project-specific social preview in repository settings. |
+| Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
 | Publish directory/profile/write-up surfaces where appropriate | External submissions, profile edits, and publication require the owner's accounts and approval. | Record each accepted URL and status in this scorecard before counting it. |
 
 ## Round history
@@ -95,3 +129,4 @@
 | 7 | 2026-08-28 | 70.5/100 | Removed the static docs site and llms.txt per owner policy; scored the site rows (D2, F1-F5) N/A and recorded the policy in the repository's AGENTS.md |
 | 8 | 2026-09-19 | 67.9/100 | Applied the owner-wide community-file exclusion locally; E2-E4 are now N/A, and the local default-branch removal remains pending user-authorized push. |
 | 9 | 2026-09-24 | 67.9/100 | Fresh README, metadata, branch-sync, release, and issue checks confirmed the existing discovery surfaces remain accurate and the community-file exclusion is published; no new local gap warranted a content change. |
+| 10 | 2026-12-08 | 61.1/100 | Re-audited the published branch, activity, links, source preview and repository health. Set and verified the GitHub About homepage and two additional topics. |
