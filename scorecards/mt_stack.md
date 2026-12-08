@@ -270,6 +270,10 @@ canonical names section in `MIGRATION.md`. The review changes
 
 The [published README](https://github.com/mikaeltorni/mt_stack/blob/d23b781371bdc2350beb034929e34d2a62d51e88/README.md) documents a selectable Ubuntu GNOME workstation profile with desktop tools from separate Git repositories. GitHub lists `linux-desktop` alongside all 19 previous topics. GitHub search also returns this project for the `topic:linux-desktop` filter.
 
+### MT Stack topic coverage verification (2026-12-08)
+
+GitHub repository metadata shows the `mt-stack` topic on the hub and all 25 repositories in the published manifest. With owner approval, the CLI installer replaced `cli-tools` with `mt-stack`, retaining its other 19 topics. GitHub repository search returns the CLI installer under `topic:mt-stack`.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -294,7 +298,6 @@ The [published README](https://github.com/mikaeltorni/mt_stack/blob/d23b781371bd
 | Publish the combined MT Stack documentation review | Review `d8c581b` includes the 25-component catalog, checkout naming guide, and citation on the verified GitHub base `d23b781371bd`. | After approval, run `git -C /home/mk/projects/.worktrees/mt_stack/mt_stack_docs-catalog-and-names push origin d8c581bce0b0b9576113806d2ec5f8e64c690442:refs/heads/master`. |
 | Publish the `linux_active_monitor_placement` documentation review | Publish the backlink and citation for Active Monitor Placement. The checked GitHub base is `b414b3d7c784`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_active_monitor_placement/linux_active_monitor_placement_docs-seo-publication push origin e1efee447a5a25d4d1bda3868acc2e395fad5885:refs/heads/feat/linux_active_monitor_placement_standalone-placement`. |
 | Publish the `linux_monitor_window_hotkeys` documentation review | Publish the backlink and citation for Monitor Window Hotkeys. The checked GitHub base is `dd39668c225b`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_monitor_window_hotkeys/linux_monitor_window_hotkeys_docs-seo-publication push origin a446a2a86d7e423ec85d0bcaf0a33c1d971bf831:refs/heads/feat/super-up-only-tile`. |
-| Add the final component to the shared topic | `linux_codex_claude_code_setup` already has 20 topics. `cli` and `cli-installer` cover the existing `cli-tools` label. | After approval, run `gh repo edit mikaeltorni/linux_codex_claude_code_setup --remove-topic cli-tools --add-topic mt-stack` and verify the resulting topic set. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
