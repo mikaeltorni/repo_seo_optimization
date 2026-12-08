@@ -110,6 +110,14 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 Local `master` contains `3763c06` with canonical MT Stack references and a dynamic activity badge block. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
 
+### Public installation prerequisites (2026-12-08)
+
+Both public HTTPS origins returned their Git HEADs with Git credential helpers
+disabled. The isolated MT Stack preview returned the Keyboard Workflows owner
+installer with the canonical ACC path. Commit `1aa01a0` corrects the former
+private-repository statement in the local README. The published README still
+contains the prior wording.
+
 ## Not applicable
 
 | ID | Reason |
@@ -134,7 +142,7 @@ Local `master` contains `3763c06` with canonical MT Stack references and a dynam
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the verified local README | Local commit `3763c06` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_keyboard_workflows push origin master` |
+| Publish the verified local README | Local commits `3763c06` and `1aa01a0` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_keyboard_workflows push origin master` |
 
 ## Round history
 
