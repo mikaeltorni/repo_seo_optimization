@@ -101,6 +101,15 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `15c47a8b6` matches the verified published README and branch graph. Link audit passed all 17 distinct destinations, including activity badges.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_window_selection_indicator#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from accessibility, focused-window, gnome, gnome-shell-extension, javascript, multi-monitor, pointer, window-management to accessibility, focused-window, gnome, gnome-shell-extension, javascript, linux, multi-monitor, pointer, ubuntu, window-management.
+The description and default branch remained the same. The scored round
+records the pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
