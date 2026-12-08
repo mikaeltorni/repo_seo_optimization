@@ -143,6 +143,16 @@ returned only the canonical repository. The owner-scoped query
 1 of 2. This measures GitHub search within the
 owner's public repositories.
 
+### GitHub About and topic follow-up
+
+- Previous description: Keyboard-first hotkeys, text expansion, saved commands, notes, and Git worktree review for Linux desktops.
+- Current description: Linux Keyboard Workflows provides keyboard shortcuts, text expansion, saved commands, notes, agent session controls, and Git worktree review for Linux desktops.
+
+The [published README](https://github.com/mikaeltorni/linux_keyboard_workflows/blob/8f8cd1d1004e804f9e1e15e2fcb354778579efd6/README.md)
+documents keyboard controls for switching between live coding-agent sessions.
+GitHub readback confirmed the description and `session-management` topic. All existing
+topics were retained. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
