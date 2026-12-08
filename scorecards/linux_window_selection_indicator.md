@@ -123,6 +123,10 @@ The local default branch carries citation commit `cf24b69`. Its `CITATION.cff` p
 
 The reviewed clone-to-catalog quickstart returned 2 components in a fresh public clone.
 
+### Live topic verification
+
+GitHub lists `gnome-shell` among the repository's 11 topics. The published guide describes the focused-window outline and the GNOME Shell window stack. The README evidence comes from `7fb406af633bc9384adb3be5b5d5594d60ef4e6b`. This metadata follow-up leaves the published score and round history intact.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
