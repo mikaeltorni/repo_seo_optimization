@@ -130,6 +130,12 @@ The local default branch carries citation commit `cd0b37b`. Its `CITATION.cff` p
 
 The reviewed clone-to-catalog quickstart returned 4 components in a fresh public clone.
 
+### GitHub taskbar topics
+
+The [published README](https://github.com/mikaeltorni/linux_taskbar_window_count/blob/01276da36d36e909e00ae7edfee75c3a95c67b04/README.md)
+documents the Dash to Dock orientation behavior and records live verification on GNOME X11. GitHub confirmed `x11`, `dash-to-dock` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
