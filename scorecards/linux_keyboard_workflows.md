@@ -177,7 +177,7 @@ topics were retained. The scored round retains its originally measured evidence.
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | The isolated review changes README.md and CITATION.cff only. The review removes links to the old installer repository and builds on published head `8f8cd1d1004e`. | Inspect the isolated diff with `git -C /home/mk/projects/.worktrees/linux_keyboard_workflows/linux_keyboard_workflows_docs-seo-publication diff 8f8cd1d1004e..3aedf8afc1cd`. After approval, publish with `git -C /home/mk/projects/.worktrees/linux_keyboard_workflows/linux_keyboard_workflows_docs-seo-publication push origin 3aedf8afc1cdcccbc5e80410c5e9204162477ba2:refs/heads/master`. |
+| Publish the isolated documentation review | The current review includes the three verified README badges and the CFF 1.2.0 citation synced to GitHub About in `d018f75`. It starts from published head `8f8cd1d1004e` and changes only `README.md` and `CITATION.cff`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_keyboard_workflows/linux_keyboard_workflows_docs-seo-publication push origin 16a6f84368ce8bbb0e456eabde35f773d782414c:refs/heads/master`. |
 
 ## Round history
 
