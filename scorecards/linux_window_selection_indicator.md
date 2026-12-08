@@ -133,6 +133,10 @@ The [published README](https://github.com/mikaeltorni/linux_window_selection_ind
 documents X11 verification of the outline and how it activates on either session. GitHub readback confirmed `x11`, `wayland` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Window border topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_window_selection_indicator/blob/7fb406af633bc9384adb3be5b5d5594d60ef4e6b/README.md) documents a window border that follows the focused GNOME application window as it moves and resizes. GitHub lists `window-border` alongside all 14 previous topics. GitHub search also returns this project for the `topic:window-border` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
