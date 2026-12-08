@@ -164,6 +164,10 @@ The scored round retains its originally measured evidence.
 
 The [published README](https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f/README.md) describes configuring terminal status lines on Ubuntu. GitHub metadata showed all 15 previous topics plus `linux` after the addition. GitHub repository search returned this project for `user:mikaeltorni topic:linux is:public fork:true`.
 
+### Rate limits topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f/README.md) lists five-hour and weekly rate-limit fields in the Codex and Qwen status-line catalog. GitHub lists `rate-limits` alongside all 16 previous topics. GitHub search also returns this project for the `topic:rate-limits` filter.
+
 ## Not applicable
 
 | ID | Reason |
