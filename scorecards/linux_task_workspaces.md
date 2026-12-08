@@ -99,6 +99,12 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `15882b251` matches the verified published README and branch graph. Link audit passed all 11 distinct destinations, including activity badges.
 
+### GitHub topic follow-up
+
+The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md)
+documents testing on GNOME X11 and integration with the systemd user manager. GitHub readback confirmed `x11`, `systemd` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
