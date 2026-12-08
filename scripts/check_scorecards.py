@@ -413,6 +413,26 @@ def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> li
     return problems
 
 
+def read_json_list(path: Path, label: str, artifact: str) -> tuple[list[Any], list[str]]:
+    """Read a JSON list and report file or syntax errors.
+
+    Parameters: path - input file; label - check name; artifact - kind of file.
+    Returns: the parsed list and a list of input errors.
+    """
+    print(f"path={path}, label={label}, artifact={artifact}", file=sys.stderr)
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as error:
+        result = ([], [f"{label}: cannot read {artifact} {path}: {error}"])
+    else:
+        if isinstance(entries, list):
+            result = (entries, [])
+        else:
+            result = ([], [f"{label}: expected a JSON list in {path}"])
+    print(result, file=sys.stderr)
+    return result
+
+
 def check_stack_manifest(manifest: Path, registry: dict[str, Any]) -> list[str]:
     """Compare MT Stack's public components with the SEO registry by GitHub ID.
 
@@ -420,14 +440,8 @@ def check_stack_manifest(manifest: Path, registry: dict[str, Any]) -> list[str]:
     Returns: the differences, or an empty list when all manifest entries agree.
     """
     print(f"manifest={manifest}, registry={registry}", file=sys.stderr)
-    try:
-        components = json.loads(manifest.read_text(encoding="utf-8"))
-    except (OSError, UnicodeError, json.JSONDecodeError) as error:
-        problems = [f"MT Stack: cannot read manifest {manifest}: {error}"]
-        print(problems, file=sys.stderr)
-        return problems
-    if not isinstance(components, list):
-        problems = [f"MT Stack: expected a JSON list in {manifest}"]
+    components, problems = read_json_list(manifest, "MT Stack", "manifest")
+    if problems:
         print(problems, file=sys.stderr)
         return problems
 
@@ -471,17 +485,80 @@ def check_stack_manifest(manifest: Path, registry: dict[str, Any]) -> list[str]:
     return problems
 
 
+def check_github_inventory(snapshot: Path, registry: dict[str, Any]) -> list[str]:
+    """Compare a public GitHub inventory snapshot with the SEO registry.
+
+    Parameters: snapshot - GitHub repository JSON list; registry - validated registry.
+    Returns: the differences, or an empty list when public identities agree.
+    """
+    print(f"snapshot={snapshot}, registry={registry}", file=sys.stderr)
+    repositories, problems = read_json_list(snapshot, "GitHub inventory", "snapshot")
+    if problems:
+        print(problems, file=sys.stderr)
+        return problems
+
+    by_id = {entry.get("id"): entry for entry in registry["repositories"]}
+    active_public = set(registry["active_public"])
+    seen: set[str] = set()
+    for index, repo in enumerate(repositories, start=1):
+        github_id = repo.get("id") if isinstance(repo, dict) else None
+        if not isinstance(github_id, str) or not github_id:
+            problems.append(f"GitHub inventory: entry {index} has an invalid id")
+            continue
+        if github_id in seen:
+            problems.append(f"GitHub inventory: duplicate GitHub ID {github_id}")
+            continue
+        seen.add(github_id)
+        if repo.get("isPrivate") is not False:
+            problems.append(f"GitHub inventory: snapshot contains a private repository or invalid visibility for {github_id}")
+            continue
+        if not isinstance(repo.get("isArchived"), bool) or not isinstance(repo.get("isFork"), bool):
+            problems.append(f"GitHub inventory: {github_id} has invalid archive or fork state")
+            continue
+        default_branch = repo.get("defaultBranchRef")
+        if not isinstance(default_branch, dict) or not isinstance(default_branch.get("name"), str) or not default_branch["name"]:
+            problems.append(f"GitHub inventory: {github_id} has invalid defaultBranchRef")
+            continue
+        entry = by_id.get(github_id)
+        if entry is None:
+            if not repo["isArchived"]:
+                problems.append(f"GitHub inventory: unregistered public GitHub ID {github_id}")
+            continue
+        observed = {
+            "name": repo.get("name"),
+            "full_name": repo.get("nameWithOwner"),
+            "canonical_url": repo.get("url"),
+            "default_branch": default_branch["name"],
+            "visibility": "public",
+            "archived": str(repo["isArchived"]).lower(),
+            "is_fork": str(repo["isFork"]).lower(),
+        }
+        for field, value in observed.items():
+            if not isinstance(value, str) or not value or value != entry.get(field):
+                problems.append(
+                    f"GitHub inventory: {github_id} {field} differs "
+                    f"(GitHub {value!r}, registry {entry.get(field)!r})"
+                )
+
+    for github_id, entry in by_id.items():
+        if entry["name"] in active_public and github_id not in seen:
+            problems.append(f"GitHub inventory: active public GitHub ID {github_id} is missing")
+    print(problems, file=sys.stderr)
+    return problems
+
+
 @traced
 def run_checks(
     root: Path, checkouts_root: Path | None = None, stack_manifest: Path | None = None,
+    github_inventory: Path | None = None,
 ) -> list[str]:
-    """Check registry files and optionally compare checkouts and the stack manifest.
+    """Check registry files and optionally compare checkout, stack and GitHub data.
 
     Parameters: root - SEO repository root; checkouts_root - checkout directory or None;
-        stack_manifest - MT Stack JSON manifest or None.
+        stack_manifest - MT Stack JSON manifest or None; github_inventory - GitHub JSON snapshot or None.
     Returns: a list of check failures, or an empty list on success.
     """
-    print(f"root={root}, checkouts_root={checkouts_root}, stack_manifest={stack_manifest}", file=sys.stderr)
+    print(f"root={root}, checkouts_root={checkouts_root}, stack_manifest={stack_manifest}, github_inventory={github_inventory}", file=sys.stderr)
     registry = parse_registry(root / "repositories.yaml")
     problems = check_registry(root, registry)
     if not problems:
@@ -489,6 +566,8 @@ def run_checks(
             problems += check_public_checkouts(checkouts_root, registry)
         if stack_manifest is not None:
             problems += check_stack_manifest(stack_manifest, registry)
+        if github_inventory is not None:
+            problems += check_github_inventory(github_inventory, registry)
     problems += check_agents_table(root, registry)
     problems += check_agents_private_table(root, registry)
 
@@ -526,9 +605,13 @@ def main(argv: list[str] | None = None) -> int:
         "--stack-manifest", type=Path,
         help="Also compare the specified MT Stack repositories.json with the SEO registry by GitHub ID.",
     )
+    parser.add_argument(
+        "--github-inventory", type=Path,
+        help="Also compare a public GitHub repository JSON snapshot with the registry by GitHub ID.",
+    )
     args = parser.parse_args(argv)
 
-    problems = run_checks(args.repo_root, args.checkouts_root, args.stack_manifest)
+    problems = run_checks(args.repo_root, args.checkouts_root, args.stack_manifest, args.github_inventory)
     if problems:
         print(f"FAIL: {len(problems)} problem(s)")
         for problem in problems:
@@ -540,6 +623,8 @@ def main(argv: list[str] | None = None) -> int:
         print("OK: active public checkout paths and GitHub origins match the registry")
     if args.stack_manifest is not None:
         print("OK: MT Stack manifest entries match the registry")
+    if args.github_inventory is not None:
+        print("OK: GitHub public inventory matches the registry")
     print(0, file=sys.stderr)
     return 0
 
