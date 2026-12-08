@@ -101,6 +101,12 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “(empty)”. Previous topics were kitty, llm, openrouter, python, terminal. Previous homepage was empty. Source commit `1107466` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://github.com/mikaeltorni/linux_kitty_terminal_description/commits/master (inconclusive).
 
+### GitHub hook and platform topics
+
+The [published README](https://github.com/mikaeltorni/linux_kitty_terminal_description/blob/da8792a58f5ed769d036ca356a7515428e3022f2/README.md)
+documents the Ubuntu quickstart and Kitty prompt titles from Claude Code and Codex hooks. GitHub readback confirmed `ubuntu`, `coding-agents` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
