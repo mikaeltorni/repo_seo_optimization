@@ -142,6 +142,12 @@ The [published README](https://github.com/mikaeltorni/linux_monitor_window_hotke
 documents support for both sessions and verification on GNOME X11. GitHub readback confirmed `x11`, `wayland` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Window placement discovery topic
+
+The [published README](https://github.com/mikaeltorni/linux_monitor_window_hotkeys/blob/dd39668c225b247381a0a2ca70638e422f92b196/README.md)
+documents moving a focused window to numbered monitors through shortcuts and D-Bus actions. GitHub confirmed `window-placement` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
