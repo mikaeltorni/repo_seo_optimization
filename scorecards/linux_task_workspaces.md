@@ -135,6 +135,10 @@ The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob
 
 The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md) documents the `tws` command line for inspecting, editing, and saving GNOME workspace snapshots. GitHub lists `cli` alongside all 16 previous topics. GitHub search also returns this project for the `topic:cli` filter.
 
+### Kitty terminal topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md) documents Kitty as the default terminal, the `TWS_TERMINAL` override, and a shortcut that opens the configuration CLI in Kitty. GitHub lists `kitty-terminal` alongside all 17 previous topics. GitHub search also returns this project for the `topic:kitty-terminal` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
