@@ -106,6 +106,15 @@ The [published README](https://github.com/mikaeltorni/linux_codex_claude_code_tt
 documents Cline and Grok lifecycle hooks, the Ubuntu quickstart, and local Kokoro playback. GitHub readback confirmed `cline`, `grok`, `ubuntu`, `coding-agents` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### GitHub About provider scope
+
+- Previous description: Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents.
+- Current description: Linux Codex and Claude Code TTS Announcements uses local Kokoro speech to announce coding-agent events from Codex, Claude Code, Cline, and Grok on Linux.
+
+The [published README](https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements/blob/03758f38197b7932a8ca2a8971b50df0145bd305/README.md)
+documents lifecycle hooks for all four providers and local Kokoro synthesis. GitHub confirmed the new description and retained the homepage
+and existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
