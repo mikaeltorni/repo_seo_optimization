@@ -108,6 +108,12 @@ branch `docs/linux_lmstudio_local_agents_seo-publication` at `bc61e86` changes o
 relative to the exact published head. The published score still reflects the
 GitHub branch.
 
+### Python topic follow-up
+
+The [published README](https://github.com/mikaeltorni/linux_lmstudio_local_agents/blob/6b19faff0819677defdb69f8a5776f39c4f4e51f/README.md)
+documents the Python menu and model selector alongside the Rust implementation. GitHub readback confirmed the additional `python` topic and all
+previous topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
