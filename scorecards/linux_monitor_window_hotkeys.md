@@ -117,6 +117,13 @@ GitHub topics changed from dbus, gnome, gnome-shell-extension, javascript, keybo
 The published README records verification on Ubuntu 24.04.5 with GNOME 46.
 The default branch and description remained the same.
 
+### Verified local clone and preview (2026-12-08)
+
+Commit `1d29c92` adds the canonical clone, checkout, and read-only component
+catalog commands before the desktop setup steps. The new preview ran from a
+fresh public clone at the measured GitHub head. The change is merged into
+the local default branch. The published B5 score reflects the GitHub README.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -138,7 +145,7 @@ The default branch and description remained the same.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified MT Stack backlink | The reconciled local branch contains the current published head. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_monitor_window_hotkeys push origin feat/super-up-only-tile` |
+| Publish the verified MT Stack backlink and quickstart | The reconciled local branch contains the current published head and `1d29c92`. Review and isolate the approved changes before publishing. | `git -C /home/mk/projects/linux_monitor_window_hotkeys push origin feat/super-up-only-tile` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
