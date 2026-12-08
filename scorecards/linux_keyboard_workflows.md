@@ -153,6 +153,13 @@ documents keyboard controls for switching between live coding-agent sessions.
 GitHub readback confirmed the description and `session-management` topic. All existing
 topics were retained. The scored round retains its originally measured evidence.
 
+### GitHub coding-agent topic follow-up
+
+The [published README](https://github.com/mikaeltorni/linux_keyboard_workflows/blob/8f8cd1d1004e804f9e1e15e2fcb354778579efd6/README.md)
+documents keyboard controls for switching between live coding-agent sessions. GitHub readback confirmed the additional topics
+`coding-agents` and preservation of all existing topics.
+The owner-scoped GitHub search returned the repository for each added topic. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
