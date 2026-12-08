@@ -10,6 +10,16 @@ The registry tracks Mikael Törni's public repositories and explicitly opted-in 
 project repositories so those repositories remain focused on their actual
 software, prompts, research, or examples.
 
+## Quickstart
+
+Clone this repository and check its registry and scorecards:
+
+```bash
+git clone --depth 1 https://github.com/mikaeltorni/repo_seo_optimization.git
+cd repo_seo_optimization
+python3 scripts/check_scorecards.py
+```
+
 ## Current inventory
 
 `repositories.yaml` records the current public inventory, the date it was
