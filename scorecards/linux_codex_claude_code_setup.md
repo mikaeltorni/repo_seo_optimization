@@ -94,6 +94,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `e24e851e5` matches the verified published README and branch graph. Link audit passed all 23 distinct destinations, including activity badges.
 
+### Verified GitHub discovery metadata (2026-12-08)
+
+The previously empty GitHub homepage now points to <https://github.com/mikaeltorni/linux_codex_claude_code_setup#quick-start-for-codex-and-claude-code>. GitHub rendered the anchor. All 20 existing topics were retained.
+
+A fresh public clone listed the expected installer component. GitHub retained
+the description and default branch. The scored round records the pre-change
+baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
