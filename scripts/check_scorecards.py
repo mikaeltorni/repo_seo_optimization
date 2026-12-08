@@ -128,18 +128,16 @@ def parse_registry(path: Path) -> dict[str, Any]:
 
 @traced
 def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
-    """Check active public/private lists and scorecard paths against the registry.
+    """Check repository identities, active lists, and scorecard paths.
 
-    Parameters
-    ----------
-    root:
-        Repository root containing ``scorecards/``.
-    registry:
-        The mapping returned by :func:`parse_registry`.
+    Parameters: root - repository root containing scorecards; registry - parsed registry.
+    Returns: the registry problems, or an empty list when the registry is consistent.
     """
+    print(f"root={root}, registry={registry}", file=sys.stderr)
     problems: list[str] = []
     expected_active_public = []
     expected_active_private = []
+    names_by_id: dict[str, str] = {}
     if not registry.get("active_private_declared", False):
         problems.append("registry: active_private_repositories list is missing")
 
@@ -151,6 +149,21 @@ def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
         ):
             if key not in entry:
                 problems.append(f"registry: {name} is missing required key '{key}'")
+
+        github_id = entry.get("id")
+        if github_id:
+            first_name = names_by_id.get(github_id)
+            if first_name is None:
+                names_by_id[github_id] = name
+            else:
+                problems.append(f"registry: duplicate GitHub ID {github_id} for {first_name} and {name}")
+
+        full_name = entry.get("full_name")
+        if full_name and not re.fullmatch(rf"[^/\s]+/{re.escape(name)}", full_name):
+            problems.append(f"registry: {name} full_name {full_name} does not match the repository name")
+        canonical_url = entry.get("canonical_url")
+        if full_name and canonical_url and canonical_url != f"https://github.com/{full_name}":
+            problems.append(f"registry: {name} canonical URL {canonical_url} does not match {full_name}")
 
         scorecard = entry.get("scorecard")
         if scorecard and not (root / scorecard).is_file():
@@ -182,6 +195,7 @@ def check_registry(root: Path, registry: dict[str, Any]) -> list[str]:
             f"{registry['active_private']} does not match the private, non-archived, "
             f"continuously reviewed entries {expected_active_private}"
         )
+    print(problems, file=sys.stderr)
     return problems
 
 
