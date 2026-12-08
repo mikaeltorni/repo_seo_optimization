@@ -110,6 +110,10 @@ prompts. GitHub confirmed the added `prompt-generation` topic and retained
 all existing topics. Owner-scoped search returned this repository for the
 new topic. The scored round retains its original evidence.
 
+### Agentic workflows topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/blob/cca1906a4eee6f05e20c845cd6183eaf3c9fa3fd/README.md) documents how an LLM agent interprets requests, creates prompts, and orchestrates the FLUX image pipeline. GitHub lists `agentic-workflows` alongside all 15 previous topics. GitHub search also returns this project for the `topic:agentic-workflows` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
