@@ -121,6 +121,14 @@ catalog with `bash install.sh --list-components`.
 
 Local commit `d3d56fb` adds the canonical source URL, verified installation homepage, MIT license, and three GitHub-aligned keywords to Cargo.toml. The locked offline metadata check verified the exact fields, and all 15 Rust tests passed. The published score remains tied to GitHub's measured revision.
 
+### GitHub search verification
+
+The GitHub repository search query `user:mikaeltorni linux_coding_agents_status_bar in:name is:public`
+returned only the canonical repository. The owner-scoped query
+`user:mikaeltorni topic:terminal-status-line is:public` returned it at position
+1 of 1. This measures GitHub search within the
+owner's public repositories.
+
 ## Not applicable
 
 | ID | Reason |
