@@ -148,6 +148,10 @@ The [published README](https://github.com/mikaeltorni/linux_monitor_window_hotke
 documents moving a focused window to numbered monitors through shortcuts and D-Bus actions. GitHub confirmed `window-placement` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### GSettings topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_monitor_window_hotkeys/blob/dd39668c225b247381a0a2ca70638e422f92b196/README.md) documents the bundled GSettings schema for monitor and tiling shortcuts and the Rust helper that handles string-array settings. GitHub lists `gsettings` alongside all 16 previous topics.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
