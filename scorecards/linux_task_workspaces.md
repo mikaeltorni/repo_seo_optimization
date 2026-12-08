@@ -111,6 +111,14 @@ The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob
 documents restoring saved window positions and monitor placement with named snapshots. GitHub confirmed `window-placement` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Local citation and publication review
+
+Local commit `a9a0d60` adds `CITATION.cff`, validated against the CFF 1.2.0
+schema. It matches the published MIT attribution, canonical GitHub URL,
+current About description, and selected live topics. The isolated review
+`00118da` starts from published head `8f21b611c165` and changes `CITATION.cff`.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -132,6 +140,7 @@ The scored round retains its originally measured evidence.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the isolated documentation review | Review `00118da` contains `CITATION.cff`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_task_workspaces/linux_task_workspaces_docs-citation-publication push origin 00118dabcc1fb4a9cc9f928d87967c56546a7631:refs/heads/main`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
