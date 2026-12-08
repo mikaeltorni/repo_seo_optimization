@@ -95,6 +95,24 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 |/
 ```
 
+### About reachability and local thesis citation review
+
+The Theseus handle and PDF returned HTTP 403 to this audit client on retry.
+The thesis is independently identifiable through its Theseus publication
+and persistent identifier `URN:NBN:fi:amk-2025060621081`. Its publication
+remains linked from the README.
+
+GitHub About now points to the repository's [quickstart](https://github.com/mikaeltorni/prompt_engineering_for_software_development#quickstart).
+The rendered anchor resolved. A fresh public clone listed 12 paths across
+the two research components. The score above records the preceding full
+round and its homepage measurement.
+
+Local commit `e37e7e7` adds the preferred thesis citation to the existing
+CFF file. The citation passed the CFF 1.2.0 schema check and records the
+published title, author, year, institution and persistent URL. The isolated
+`docs/prompt_engineering_for_software_development_seo-publication` review at
+`19d2914` contains only `README.md` and `CITATION.cff` changes.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -118,6 +136,7 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 | --- | --- | --- |
 | Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
 | Publish directory/profile surfaces where appropriate | External submissions and profile edits require the owner's accounts and approval. The canonical thesis publication is already recorded under H3. | Record each accepted URL and status in this scorecard before counting it. |
+| Publish the isolated thesis documentation review | Publication requires explicit approval. Check that the isolated README and citation review is still based on the published head. | From the review worktree, inspect `git diff origin/main..HEAD` and use `git push origin HEAD:refs/heads/main` after approval. |
 
 ## Round history
 | Round | Date | Score | What changed |
