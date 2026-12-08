@@ -94,6 +94,15 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `92ef780da` matches the verified published README and branch graph. Link audit passed all 14 distinct destinations, including activity badges.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_installations_setup#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from apt, bash, desktop-applications, desktop-setup, drivers, gnome, installer, linux-installation, nvidia, ubuntu, workstation-setup to apt, bash, desktop-applications, desktop-setup, drivers, gnome, installer, linux, linux-installation, nvidia, package-management, ubuntu, workstation-setup.
+The description and default branch remained the same. The scored round
+records the pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
