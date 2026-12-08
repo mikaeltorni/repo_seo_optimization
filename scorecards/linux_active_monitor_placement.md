@@ -125,6 +125,10 @@ The scored round retains its originally measured evidence.
 
 The [published README](https://github.com/mikaeltorni/linux_active_monitor_placement/blob/b414b3d7c78499aca39f2ccff8217dbf21afe1d2/README.md) describes opening new windows on the monitor under the pointer and moving existing windows there with the X11 helper. GitHub lists `pointer` alongside all 14 previous topics. GitHub repository search also returns this project for the `topic:pointer` filter.
 
+### Component selection topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_active_monitor_placement/blob/b414b3d7c78499aca39f2ccff8217dbf21afe1d2/README.md) documents component discovery, explicit component selection, and named installer presets. GitHub lists `component-selection` alongside all 15 previous topics. GitHub search also returns this project for the `topic:component-selection` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
