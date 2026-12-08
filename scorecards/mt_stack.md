@@ -205,7 +205,7 @@ citation validates against CFF 1.2.0 and matches its current About description.
 
 | Repository | Isolated review branch | Head | Outgoing paths |
 | --- | --- | --- | --- |
-| MT Stack | `docs/mt_stack_seo-publication` | `deb0b50` | `README.md`, `CITATION.cff` |
+| MT Stack | `docs/mt_stack_seo-publication` | `5007130` | `README.md`, `CITATION.cff` |
 | Active Monitor Placement | `docs/linux_active_monitor_placement_seo-publication` | `e1efee4` | `README.md`, `CITATION.cff` |
 | Monitor Window Hotkeys | `docs/linux_monitor_window_hotkeys_seo-publication` | `a446a2a` | `README.md`, `CITATION.cff` |
 
@@ -213,7 +213,8 @@ The hub review includes local commit `c4ca6eb` as `deb0b50`. It puts
 each of the 25 components in a single README table with its GitHub repository
 name, URL, branch and role. All rows match the published manifest and current
 GitHub metadata by repository ID, and all 25 links returned HTTP 200.
-The published score remains tied to the measured GitHub branch.
+Review `5007130` also links the verified topic search beside the full
+component table. The published score remains tied to the measured GitHub branch.
 
 ### GitHub search verification
 
