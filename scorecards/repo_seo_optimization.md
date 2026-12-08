@@ -123,9 +123,9 @@ diverges from the current GitHub default and is retained for history.
 
 ### Local checker publication review
 
-Review branch `fix/repo_seo_optimization_checker-publication` at `62ae89f`
+Review branch `fix/repo_seo_optimization_checker-publication` at `e016e21`
 is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It checks registry
-identities, physical public checkouts and their effective fetch and push URLs,
+identities, physical public checkouts and every effective fetch and push URL,
 the MT Stack manifest, and a public
 GitHub inventory snapshot. The membership check compares the component IDs
 with a reference manifest. The README links the shared topic search and the
@@ -208,7 +208,7 @@ physical rename.
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 
-| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin 62ae89f31fa3f57910933442564dae017384a20c:refs/heads/main`. |
+| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin e016e21b3b227d15c7d3ccbdd901780970006cbb:refs/heads/main`. |
 
 ## Round history
 
