@@ -38,6 +38,7 @@ active_public_repositories:
   - linux_coding_agents_status_bar
   - linux_keyboard_workflows
   - linux_discord_rich_presence
+  - linux_git_folder_counts
 
 active_private_repositories:
   - scripts
@@ -475,5 +476,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_discord_rich_presence
     scorecard: scorecards/linux_discord_rich_presence.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOVznghw
+    name: linux_git_folder_counts
+    full_name: mikaeltorni/linux_git_folder_counts
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_git_folder_counts
+    scorecard: scorecards/linux_git_folder_counts.md
     continuous_seo_review: true
     rename_history: []
