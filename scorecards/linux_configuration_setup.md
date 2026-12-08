@@ -146,6 +146,10 @@ current About description, and selected live topics. The isolated review
 `5ceae1d` starts from published head `5860ca3f9158` and changes `CITATION.cff`, `README.md`.
 The scored round retains its originally measured evidence.
 
+### systemd topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_configuration_setup/blob/5860ca3f9158d1349b0c3cd92ef8760685f734ab/README.md) documents journald retention settings and the logrotate systemd timer configured by the log-retention component. GitHub lists `systemd` alongside all 16 previous topics. GitHub search also returns this project for the `topic:systemd` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
