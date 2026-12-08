@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_kitty_terminal_description
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_kitty_terminal_description>
-- Round: 2   Date: 2026-11-25   Score: 27.2/100 (24/81 raw, 2 penalty)
+- Round: 3   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `ba1fdc211ca01147ff16e9f08cad8123ec75a99e`. Immutable GitHub ID `R_kgDOS_hlpQ`.
+- GitHub default branch: `master` at `da8792a58f5ed769d036ca356a7515428e3022f2`. GitHub repository ID `R_kgDOS_hlpQ`; visibility public.
 
 ## Keyword model
 
@@ -15,32 +15,31 @@
 | Confusable with | Static Kitty title hooks and generic summarizers | Public web queries revealed related alternatives. Combined exact-slug searches returned no results on 2026-11-25. This observation is limited to the queries tested. |
 
 ## Criteria
-
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| A1 | About description | 3 | 1.5 | GitHub About: Linux Kitty Terminal Description is a Kitty tab title generator that summarizes Codex and Claude Code prompts and includes project and Git context.; exact published README match: False. | Publish the README with the matching definition. |
-| A2 | Topics | 4 | 4 | GitHub topics (11): claude-code-hooks, codex-cli, kitty, linux, llm, openrouter, prompt-summarization, python, rust, terminal, terminal-titles. | — |
-| A3 | Homepage URL | 2 | 1 | GitHub homepage: https://github.com/mikaeltorni/linux_kitty_terminal_description/blob/master/README.md#install; HTTP status 200. GitHub README section serves as the start point. | A versioned release or registry page requires an artifact decision. |
-| A4 | Name fit | 3 | 1.5 | Published slug `linux_kitty_terminal_description`; public entrypoint uses install.sh or a separate executable name. | Retain the existing name and describe the entrypoint in the README. |
-| A5 | Social preview | 3 | 0 | GraphQL usesCustomOpenGraphImage=False. | Use the reviewed local preview asset in the repository settings. |
-| B1 | H1 | 3 | 1.5 | Published H1: Linux Kitty Terminal Description. | Publish the updated descriptive heading. |
-| B2 | Value proposition | 3 | 1.5 | Published README definition and About exact match: False. | Publish the definition at the README opening. |
-| B3 | Badges | 2 | 0 | 0 badge images found: none. Activity snapshot badges can go stale. | Publish the verified dynamic activity badges. |
-| B4 | Visual proof | 3 | 0 | Published visual in first 40 lines: none. | Publish the component catalog preview where it is still local. |
-| B5 | Instant start | 2 | 0 | Read the published opening and Ubuntu VM release checks. The full clone and catalog quickstart is only credited from published docs. | Publish the Ubuntu-verified catalog quickstart. |
-| B6 | Navigation | 2 | 0 | 245 README lines with 0 early anchor links. | Publish the verified quick navigation. |
-| C1 | Required sections | 3 | 1.5 | Published sections include Repository dependencies, Install, Usage, Development, Component selection, Detect, reconfigure, and uninstall, Disclaimer, Installer lifecycle. | Keep substantive features, setup, usage and help easy to find. |
-| C2 | Heading semantics | 3 | 1.5 | 1 H1 with first heading levels h1, h2, h2, h2, h2, h2, h2, h2, h2. | Improve heading structure while preserving existing anchors. |
-| C3 | Keyword coverage | 3 | 0 | Primary phrase Kitty tab title generator; exact definition and heading coverage checked separately. | Publish the task-specific wording without repeating terms for ranking. |
-| C4 | Runnable examples | 2 | 1 | 6/6 fences are language-tagged. The Ubuntu VM checked the component query. | Verify examples within their documented installation environments. |
-| C5 | Accessible references | 2 | 1 | 5 rendered references; broken or private: https://github.com/mikaeltorni/agent_command_center, https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md; inconclusive: none. | Publish the verified public links and retry unresolved destinations. |
-| C6 | Positioning | 2 | 0 | Published scope, setup prerequisites and audience reviewed. | Publish the new use-case guidance. |
-| D1 | Question-shaped FAQ | 3 | 0 | 0 question headings in published README. | Publish the project-specific FAQ where it is still local. |
+| --- | --- | ---: | ---: | --- | --- |
+| A1 | About description | 3 | 3 | Current GitHub About and published README use the same definition: Linux Kitty Terminal Description is a Kitty tab title generator that summarizes Codex and Claude Code prompts and includes project and Git context. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 13 relevant topics: claude-code, claude-code-hooks, codex-cli, kitty, kitty-terminal, linux, llm, openrouter, prompt-summarization, python, rust, terminal, terminal-titles. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to the verified [component preview](https://github.com/mikaeltorni/linux_kitty_terminal_description#inspect-the-installer-components). | A standalone canonical artifact would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | GitHub slug and physical directory are both `linux_kitty_terminal_description`. The opening title identifies the use case. | — |
+| A5 | Social preview | 3 | 1.5 | GitHub has no custom preview. The published catalog screenshot measures 1280 × 640. | Set the reviewed card as the preview. |
+| B1 | H1 | 3 | 3 | The README opens with one H1, Linux Kitty Terminal Description — Kitty tab title generator. | — |
+| B2 | Value proposition | 3 | 3 | The opening describes Kitty title summaries with prompt, project and branch context. | — |
+| B3 | Badges | 2 | 1 | All three badge images resolved with yesterday, 20/month and zero issues. Graph and issue destinations returned 200. GitHub rate-limited the branch history web page. The branch API returned 200. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The published 1280 × 640 installer catalog screenshot resolves and has descriptive alt text. | — |
+| B5 | Instant start | 2 | 2 | The published anonymous clone and installer catalog commands resolved and listed `kitty_remote_control`. | — |
+| B6 | Navigation | 2 | 2 | The 292-line guide has a navigation row and two working rendered internal links. | — |
+| C1 | Required sections | 3 | 3 | The guide covers installer dependencies, installation, usage, development, component selection and lifecycle. | — |
+| C2 | Heading semantics | 3 | 1.5 | The guide uses one top-level title with nested sections. Some section headings use general names. | Use descriptive headings when changing those sections. |
+| C3 | Keyword coverage | 3 | 3 | The title, definition, usage and FAQ use Kitty tab title, prompt, hook and Git terms. | — |
+| C4 | Runnable examples | 2 | 1 | The published component query passed in an anonymous public clone. The README contains 7 language-tagged fences. | Verify desktop and authenticated commands separately. |
+| C5 | Accessible references | 2 | 1 | 11/12 fetched URLs returned 200. Two internal anchors resolve. GitHub limited the history web page while the branch API returned the exact head. | Recheck the web destination with a fresh quota. |
+| C6 | Positioning | 2 | 2 | The guide describes terminal title summaries and distinguishes optional tracker and OpenRouter dependencies. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The published README contains 5 concrete FAQ questions. | — |
 | D2 | `llms.txt` | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 0 | Full About sentence present in published README: False. | Publish the matching definition. |
-| D4 | Disambiguation | 2 | 1 | Compared against Static Kitty title hooks and generic summarizers; publisher, purpose and platform were reviewed. | Keep platform and command names consistent in public descriptions. |
-| D5 | Machine-readable metadata | 1 | 0 | Published package description and keywords exact and in scope: False. | Evaluate package or citation metadata that accurately describes the project. |
-| E1 | License | 3 | 1.5 | GitHub identified MIT License. Root LICENSE.md and DISCLAIMER.md present: True. | Keep the MIT license visible in the published README and applicable manifests. |
+| D3 | Definitional sentence | 2 | 2 | The same project definition appears in the published README and current About description. | — |
+| D4 | Disambiguation | 2 | 2 | The title and project metadata identify prompt-driven Kitty titles. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No project-level canonical citation metadata was found in the published tree. | Add verified project metadata if needed. |
+| E1 | License | 3 | 3 | GitHub recognizes MIT and the README links the accessible root LICENSE.md. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community and contribution files. | — |
@@ -49,49 +48,54 @@
 | F3 | Share cards | 2 | N/A | Owner policy excludes independent docs sites. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes independent docs sites. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes independent docs sites. | — |
-| G1 | Published artifact | 3 | 0 | 0 public GitHub release records; source clone is the supported installation path. | Select and approve a supportable versioned artifact. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No independent registry listing matched under the canonical installation instructions. | Mirror public project details if a registry package is adopted. |
-| G3 | Releases | 2 | 0 | 0 releases and 0 tags from GitHub. | Review an actual release milestone and notes. |
-| G4 | Install parity | 2 | 0 | Source installation checked on Ubuntu; no independently published artifact was available for parity. | Verify the independent artifact after publication. |
-| H1 | Own-network cross-links | 3 | 1.5 | The MT Stack guide links to the owner: True. Published return link: False. | Publish the MT Stack return and complementary owner links. |
-| H2 | Directories and lists | 3 | 0 | Relevant competitor and directory search ran. External listings and submissions remain unverified. | Check listing eligibility before any external submission. |
-| H3 | Canonical write-up | 2 | 1 | The published MT Stack guide describes and links to the project. | Approve a project walkthrough or pinned onboarding reference. |
-| H4 | Profile surfaces | 2 | 0 | The GitHub profile pins four other repos; profile README returned HTTP 404. | Choose profile pins with the owner. |
-| I1 | Activity | 2 | 2 | Published HEAD ba1fdc2 2026-11-18 Merge branch 'fix/linux_kitty_terminal_description_title-rate-limit-fallback'; pushedAt=2026-11-25T10:14:56Z. See checked origin graph below. | — |
-| I2 | Release cadence | 1 | 0 | 0 release records; no verified stable milestone. | Decide whether to publish a stable milestone. |
-| I3 | Triage | 1 | 1 | GitHub REST listed 0 open issues/PRs. | — |
-| I4 | Entry point | 1 | 0 | GitHub GraphQL pinned issues: 0; discussions enabled: False. | Approve and publish a pinned installation reference. |
+| G1 | Published artifact | 3 | 0 | GitHub shows zero releases and no independent project artifact was found. | Evaluate a supported artifact. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No distribution metadata was verified for comparison. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. The published tree has no changelog. | Record release notes if a milestone is selected. |
+| G4 | Install parity | 2 | 0 | The published source preview was verified. No separate artifact was available for installation parity. | Verify parity for an approved artifact. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published MT Stack README and this guide link to each other. | — |
+| H2 | Directories and lists | 3 | 0 | Current exact-slug searches did not identify a verified independent directory listing. | Check listing fit before drafting a submission. |
+| H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes the tool and links to the repository. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 0 | This project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD da8792a 2026-12-07 Merge branch 'feat/linux_kitty_terminal_description_kitty-key' matches origin/master. GitHub pushedAt=2026-12-07T22:15:42Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no announced stable milestone surfaced. | Review cadence on a supported release. |
+| I3 | Triage | 1 | 1 | Issues are enabled and GitHub reports zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | No pinned issues or Discussions; Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The fetched origin/master and GitHub commits API both returned `ba1fdc211ca01147ff16e9f08cad8123ec75a99e`.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
 ```
 
 ```text
-*   ba1fdc2 2026-11-18 Merge branch 'fix/linux_kitty_terminal_description_title-rate-limit-fallback'
+*   da8792a 2026-12-07 Merge branch 'feat/linux_kitty_terminal_description_kitty-key'
 |\
-| * 01b4daa 2026-11-18 docs: explain title model fallback routing
-* | eb3cd62 2026-11-18 Merge branch 'fix/linux_kitty_terminal_description_title-rate-limit-fallback'
-|\|
-| * 1f4539e 2026-11-18 fix: fail over rate-limited title summaries
+| * af043d7 2026-12-07 fix(summary): keep the OpenRouter key out of curl argv and prompts out of logs
+* |   b61ff83 2026-12-07 Merge branch 'feat/linux_kitty_terminal_description_loader-pin'
+|\ \
+| * | 0280e91 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+| |/
+* |   3e17602 2026-12-07 Merge branch 'fix/linux_kitty_terminal_description_canonical-repository-names'
+|\ \
+| |/
+|/|
+| * e30ddb0 2026-12-07 docs: use current MT Stack repository names
 |/
-*   c5b7845 2026-11-14 Merge Kitty helper cleanup
+*   cf0abf7 2026-12-02 Merge branch 'docs/linux_kitty_terminal_description_stack-dependencies'
 |\
-| * adaed18 2026-11-14 chore: remove unused stdout flush helper
+| * ca033fe 2026-12-02 docs: record terminal package prerequisite coverage
+* | 75d5c13 2026-12-02 Merge branch 'docs/linux_kitty_terminal_description_stack-dependencies'
+|\|
+| * 1b0bd70 2026-12-02 docs: explain Mt_stack installation prerequisites
 |/
-*   9bf37af 2026-10-25 Merge verified installer documentation
+*   9a4e473 2026-12-01 Merge branch 'docs/linux_kitty_terminal_description_membership-links'
 |\
-| * 5525e95 2026-10-25 docs: document installer lifecycle and standalone support
-* | 870f786 2026-10-25 Merge verified standalone lifecycle support
-|\|
-| * 98193b1 2026-10-25 fix: refresh verified standalone selection support
-* | 5a2bf91 2026-10-25 Merge validated standalone installer support
-|\|
-| * a180022 2026-10-25 fix: retain clean cancellation in standalone installer menus
+| * 85a7e19 2026-12-01 docs: link to Mt_stack from README
+|/
 ```
+
 
 ### Verified local improvements
 
@@ -115,14 +119,13 @@ The prior About description was “(empty)”. Previous topics were kitty, llm, 
 
 | ID | Penalty | Points | Evidence |
 | --- | --- | --- | --- |
-| P6 | Unreachable public references | 2 | https://github.com/mikaeltorni/agent_command_center, https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md |
+| None | None | 0 | All measured destinations resolved or had corroborating branch API evidence. The former repository names are absent from this published README. |
 
 ## Pending user actions
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/linux_kitty_terminal_description push origin master` |
-| Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
+| Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 published asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Linux Kitty Terminal Description is a Kitty tab title generator that summarizes Codex and Claude Code prompts and includes project and Git context. |
 
@@ -132,3 +135,4 @@ The prior About description was “(empty)”. Previous topics were kitty, llm, 
 | --- | --- | --- | --- |
 | 1 | 2026-11-25 | 21.6/100 | Measured public baseline at ba1fdc2 after the MT Stack release. |
 | 2 | 2026-11-25 | 27.2/100 | Applied GitHub metadata and verified local documentation at 1107466; GitHub source measured at ba1fdc2. |
+| 3 | 2026-12-08 | 64.2/100 | Re-audited the published branch, quickstart, graph, links and health. Set and verified the GitHub About quickstart link and two relevant topics. |
