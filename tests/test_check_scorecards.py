@@ -206,6 +206,62 @@ class CheckScorecardsTest(unittest.TestCase):
                 self.assertIn(diagnostic, result.stdout)
         print(None)
 
+    def test_cli_verifies_physical_public_checkouts(self) -> None:
+        """Verify active public checkout paths and their GitHub origins.
+
+        Parameters: self - test case with an isolated registry and scorecards.
+        Returns: None.
+        """
+        print(f"self={self}")
+        checkouts = self.root / "projects"
+        alpha = checkouts / "alpha"
+        alpha.mkdir(parents=True)
+        subprocess.run(["git", "init", "-q", str(alpha)], check=True)
+        subprocess.run(
+            ["git", "-C", str(alpha), "remote", "add", "origin", "https://github.com/mikaeltorni/alpha.git"],
+            check=True,
+        )
+        command = [
+            sys.executable, str(Path(check_scorecards.__file__).resolve()),
+            "--repo-root", str(self.root), "--checkouts-root", str(checkouts),
+        ]
+        for origin in (
+            "https://github.com/mikaeltorni/alpha.git",
+            "git@github.com:mikaeltorni/alpha.git",
+            "ssh://git@github.com/mikaeltorni/alpha.git",
+        ):
+            with self.subTest(origin=origin):
+                subprocess.run(["git", "-C", str(alpha), "remote", "set-url", "origin", origin], check=True)
+                result = subprocess.run(command, capture_output=True, text=True, check=False)
+                self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+
+        subprocess.run(
+            ["git", "-C", str(alpha), "remote", "set-url", "origin", "https://github.com/mikaeltorni/old-alpha"],
+            check=True,
+        )
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+        self.assertIn("alpha origin does not match", result.stdout)
+
+        former = checkouts / "old-alpha"
+        alpha.rename(former)
+        alpha.symlink_to(former, target_is_directory=True)
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+        self.assertIn("alpha is a symlink", result.stdout)
+
+        alpha.unlink()
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+        self.assertIn("alpha checkout is missing", result.stdout)
+
+        subprocess.run(["git", "init", "-q", str(checkouts)], check=True)
+        alpha.mkdir()
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+        self.assertIn("alpha is not a Git checkout root", result.stdout)
+        print(None)
+
     def test_parse_registry_reads_entries_and_active_list(self) -> None:
         registry = check_scorecards.parse_registry(self.root / "repositories.yaml")
         self.assertEqual(registry["active"], ["alpha"])
