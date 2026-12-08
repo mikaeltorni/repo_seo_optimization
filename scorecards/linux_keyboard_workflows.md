@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_keyboard_workflows
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_keyboard_workflows>
-- Round: 1   Date: 2026-12-08   Score: 12.3/100 (12/81 raw, 2 penalty)
+- Round: 2   Date: 2026-12-08   Score: 37/100 (32/81 raw, 2 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `8f8cd1d1004e804f9e1e15e2fcb354778579efd6`. Repository ID `R_kgDOWH7msw`.
+- GitHub default branch: `master` at `8f8cd1d1004e804f9e1e15e2fcb354778579efd6`. GitHub repository ID `R_kgDOWH7msw`; visibility public.
 
 ## Keyword model
 
@@ -16,36 +16,31 @@
 
 ## Criteria
 
-This initial review records the published README, repository tree, GitHub metadata,
-tags, releases and default-branch graph. Rows without qualifying measurements
-receive zero. The initial review has not verified every link, install command,
-search result, registry, social preview or profile surface.
-
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 1.5 | GitHub About: Keyboard-first hotkeys, commands, notes and tasks for Linux. The opening README does not substantiate all full-credit requirements. | — |
-| A2 | Topics | 4 | 0 | GitHub repository metadata reports zero topics. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub About has no homepage URL. | — |
-| A4 | Name fit | 3 | 1.5 | The canonical GitHub slug is linux_keyboard_workflows. The README uses Linux Keyboard Workflows as its title. | — |
-| A5 | Social preview | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B1 | H1 | 3 | 1.5 | Published README heading: Linux Keyboard Workflows. | — |
-| B2 | Value proposition | 3 | 1.5 | The README describes the project near its opening. The initial text and placement need a focused discoverability review. | — |
-| B3 | Badges | 2 | 0 | The published README opening lacks the Last commit, Commit activity and Issues badge block. | — |
-| B4 | Visual proof | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B5 | Instant start | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| B6 | Navigation | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C1 | Required sections | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C2 | Heading semantics | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C3 | Keyword coverage | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C4 | Runnable examples | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C5 | Accessible references | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| C6 | Positioning | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| D1 | Question-shaped FAQ | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
+| A1 | About description | 3 | 1.5 | Current About says Keyboard-first hotkeys, text expansion, saved commands, notes, and Git worktree review for Linux desktops. | Align the README definition with About. |
+| A2 | Topics | 4 | 4 | GitHub lists 11 relevant topics: command-launcher, desktop-automation, hotkeys, keyboard-automation, keyboard-shortcuts, linux, linux-desktop, notes, python, text-expansion, worktree-review. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to a verified [start section](https://github.com/mikaeltorni/linux_keyboard_workflows#install). | A standalone canonical distribution would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical directory are both `linux_keyboard_workflows`. The opening identifies Linux keyboard automation, saved commands and worktree review. | — |
+| A5 | Social preview | 3 | 0 | GitHub has no custom preview and the tree has no dedicated social card. | Prepare a project preview. |
+| B1 | H1 | 3 | 1.5 | The rendered opening has one H1, Linux Keyboard Workflows. | Include the keyboard use case in the title. |
+| B2 | Value proposition | 3 | 3 | The opening describes Linux keyboard automation, saved commands and worktree review. | — |
+| B3 | Badges | 2 | 0 | No activity badge appeared in the published opening. | Publish the locally verified badge block. |
+| B4 | Visual proof | 3 | 0 | The opening has no project diagram or screenshot. | Show the actual component catalog or a representative interface. |
+| B5 | Instant start | 2 | 0 | The installer catalog listed `sequence_overlay` in a fresh anonymous clone. The published opening lacks a complete read-only clone-to-catalog example. | Show the clone and component query together. |
+| B6 | Navigation | 2 | 0 | The 2321-line guide has no opening navigation. | Add links to installation, commands and lifecycle. |
+| C1 | Required sections | 3 | 3 | The public guide covers dependencies, installation, architecture, key sequences, startup, component selection and lifecycle. | — |
+| C2 | Heading semantics | 3 | 1.5 | The guide uses one top-level title and nested documentation sections. Some section names remain generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 1.5 | The title, opening and usage content describe Linux keyboard automation, saved commands and worktree review. | — |
+| C4 | Runnable examples | 2 | 1 | The README has 23 language-tagged fences. The catalog query passed from a fresh public clone. | Authenticated, GUI and modifying forms were outside this link and catalog audit. |
+| C5 | Accessible references | 2 | 0 | 9 of 12 fetched URLs returned 200. All 1 internal anchors work. Three published destinations returned 404. | Publish the checked canonical links. |
+| C6 | Positioning | 2 | 2 | The README identifies the pa CLI and distinguishes shortcut workflows from the optional owner integrations. | — |
+| D1 | Question-shaped FAQ | 3 | 0 | The published README lacks question-shaped FAQ headings. | Answer common questions about installation and command compatibility. |
 | D2 | llms.txt | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| D4 | Disambiguation | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| E1 | License | 3 | 1.5 | GitHub license detection: MIT. Full README and manifest parity was not established. | — |
+| D3 | Definitional sentence | 2 | 0 | The published README's opening does not contain the exact About definition. | Reuse the current About definition. |
+| D4 | Disambiguation | 2 | 2 | Published metadata and README identify Linux keyboard automation, saved commands and worktree review. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No complete canonical project-level citation or manifest metadata was verified. | Add or align project-level machine-readable metadata. |
+| E1 | License | 3 | 3 | GitHub identifies MIT and the published tree contains `LICENSE.md`. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
@@ -54,25 +49,25 @@ search result, registry, social preview or profile surface.
 | F3 | Share cards | 2 | N/A | Owner policy excludes static documentation sites. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes static documentation sites. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes static documentation sites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| G3 | Releases | 2 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| G4 | Install parity | 2 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| H1 | Own-network cross-links | 3 | 1.5 | The published README links to MT Stack. Complete reciprocal links were not verified. | — |
-| H2 | Directories and lists | 3 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| H3 | Canonical write-up | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
-| H4 | Profile surfaces | 2 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and no independently published project artifact was established. | Evaluate a supported artifact. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No project distribution metadata was verified for comparison. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Document notes with a supported release. |
+| G4 | Install parity | 2 | 0 | The source catalog passed. No separately distributed artifact was verified for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published MT Stack guide and Keyboard Workflows README link to one another. | Use verified published cross-links. |
+| H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes keyboard shortcuts, commands, notes and worktree review. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
 | I1 | Activity | 2 | 2 | Published HEAD 8f8cd1d 2026-12-08 Merge branch 'feat/linux_keyboard_workflows_stack-session-review' matches origin/master. GitHub pushedAt=2026-12-07T22:15:47Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub reports no tags or releases. No independent registry artifact was verified. | — |
-| I3 | Triage | 1 | 1 | GitHub reports 0 open issues and pull requests. | — |
-| I4 | Entry point | 1 | 0 | No qualifying evidence established in the initial review of the published README, tree and GitHub metadata. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
+| I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
 The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
 ```
 
 ```text
@@ -136,16 +131,17 @@ contains the prior wording.
 
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| P6 | Broken link | 2 | Published README links to the private archived installation_scripts checkout and its dependency guide. |
+| P6 | Unreachable public references | 2 | https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md, https://github.com/mikaeltorni/linux_keyboard_workflows/blob/linux_taskbar_agentic_coding_cli_status_bar all returned HTTP 404. |
 
 ## Pending user actions
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the verified local README | Local commits `3763c06` and `1aa01a0` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_keyboard_workflows push origin master` |
+| Publish the reviewed README and activity badges | The badge block and canonical link repairs are currently local. Prepare a publication checkout based on the published HEAD and carry only the approved README changes. | From that checkout, inspect `git log origin/master..HEAD` and run `git push origin HEAD:refs/heads/master` after approval. |
 
 ## Round history
 
 | Round | Date | Score | What changed |
 | --- | --- | --- | --- |
 | 1 | 2026-12-08 | 12.3/100 | Registered the verified public repository and recorded its initial evidence. |
+| 2 | 2026-12-08 | 37/100 | Verified the published graph, catalog, README links and repository health. Set and verified the GitHub About start link and two relevant topics. |
