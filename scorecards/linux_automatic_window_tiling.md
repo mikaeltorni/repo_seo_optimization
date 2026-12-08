@@ -121,6 +121,10 @@ the added `x11` topic alongside the existing topics, and owner-scoped
 search returned this repository. The scored round retains its original
 evidence.
 
+### GSettings topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_automatic_window_tiling/blob/e61fbb833c53813ae9860e02f86f9252845651f7/README.md) documents the extension's GSettings keys and how accelerator changes take effect live. GitHub lists `gsettings` alongside all 16 previous topics. GitHub search also returns this project for the `topic:gsettings` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
