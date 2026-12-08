@@ -123,6 +123,12 @@ The [published README](https://github.com/mikaeltorni/linux_workspaces_setup/blo
 documents extension activation on both sessions and an X11 primary-paste option. GitHub readback confirmed `x11`, `wayland` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Window placement discovery topic
+
+The [published README](https://github.com/mikaeltorni/linux_workspaces_setup/blob/e89ff3807ef5e23f332867379d5388b4b0b3406c/README.md)
+documents per-application monitor rules and automatic workspace placement. GitHub confirmed `window-placement` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
