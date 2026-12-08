@@ -106,6 +106,10 @@ The [published README](https://github.com/mikaeltorni/codex/blob/dba8582b7ce4e68
 documents the fork's configurable wait and automatic resume after usage limits reset. GitHub readback confirmed `rate-limits` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Component selection topic verification (2026-12-08)
+
+The [published fork README](https://github.com/mikaeltorni/codex/blob/dba8582b7ce4e6884f776dbcf5e7a72eca93c4e6/README.md) documents how to list and select the `codex_cli` native build component. GitHub lists `component-selection` alongside all 15 previous topics. GitHub search also returns this project for the `topic:component-selection` filter when forks are included.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
