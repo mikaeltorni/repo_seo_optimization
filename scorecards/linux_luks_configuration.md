@@ -116,6 +116,10 @@ The [published README](https://github.com/mikaeltorni/linux_luks_configuration/b
 documents LUKS2 volumes and persistent crypttab entries. GitHub readback confirmed `luks2`, `crypttab` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### fstab topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_luks_configuration/blob/968d9b670e0facbc842c29d9cc82da2204b83a9c/README.md) documents how volume provisioning records tagged entries in `/etc/fstab` and `/etc/crypttab`. GitHub lists `fstab` alongside all 14 previous topics and returns the repository for the `topic:fstab` filter.
+
 ## Not applicable
 
 | ID | Reason |
