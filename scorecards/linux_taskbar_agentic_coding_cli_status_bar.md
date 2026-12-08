@@ -96,6 +96,16 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “(empty)”. Previous topics were empty. Previous homepage was empty. Source commit `6d9204d` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://codexreset.org/ (inconclusive), https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg (inconclusive), https://cursor.com/dashboard/spending (inconclusive), https://github.com/mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar/commits/master (inconclusive).
 
+### GitHub provider and platform metadata
+
+The [published README](https://github.com/mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar/blob/a6e43511d585ce7f0a8caa254319e9ed2d0effe6/README.md)
+documents the Ubuntu quickstart and the OpenCode Go and Mistral Vibe monitors. GitHub readback confirmed the additional topics
+`gnome`, `ubuntu`, `opencode-go`, `mistral-vibe` and preservation of all existing topics.
+
+Current About description: Linux Taskbar Agentic Coding CLI Status Bar is a GNOME panel monitor for usage and quota resets across coding CLIs, including Codex, Claude Code, Grok CLI, OpenCode Go, and Mistral Vibe.
+
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
