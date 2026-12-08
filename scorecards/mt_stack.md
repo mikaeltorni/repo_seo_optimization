@@ -1,9 +1,9 @@
 # SEO Scorecard — mt_stack
 
 - Canonical URL: <https://github.com/mikaeltorni/mt_stack>
-- Round: 3   Date: 2026-11-26   Score: 58/100 (47/81 raw, 0 penalty)
+- Round: 4   Date: 2026-12-08   Score: 62.3/100 (50.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `7f77f9488ad3c6ada83d43103bfbbc90731dc638`. GitHub repository ID `R_kgDOV7XcKg`. Public.
+- GitHub default branch: `master` at `d23b781371bdc2350beb034929e34d2a62d51e88`. GitHub repository ID `R_kgDOV7XcKg`. Public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,71 +16,80 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub description matches the first README sentence verbatim and identifies Ubuntu GNOME users, purpose and scope. | — |
-| A2 | Topics | 4 | 2 | GitHub returned 11 relevant topics (codex, desktop-configuration, developer-tools, gnome, gnome-shell, installer, linux, linux-setup, setup-script, ubuntu, workstation). The implementation languages are absent. | Add accurate Bash and Python topics and a workstation setup term. |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage is empty. GitHub releases and tags are empty. | Choose a canonical entry URL if a supported release is published. |
-| A4 | Name fit | 3 | 1.5 | The GitHub name `mt_stack` matches the clone directory. The H1 and About text supply the Ubuntu GNOME context. | Keep the descriptive README entrypoint. |
-| A5 | Social preview | 3 | 1.5 | GitHub reports usesCustomOpenGraphImage=False. The published docs/social-card.png is a 1280×640 PNG. | Set the reviewed card in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Exactly one rendered H1, MT Stack — Ubuntu GNOME Workstation Installer. | — |
-| B2 | Value proposition | 3 | 3 | First prose sentence describes selecting Ubuntu desktop tools and coding-agent setup from separate Git repositories. | — |
-| B3 | Badges | 2 | 2 | All three opening activity badges and destination links resolved. SVG labels show 7 commits/month, 0 open issues, and last commit yesterday. | — |
-| B4 | Visual proof | 3 | 3 | Opening README diagram shows the focused-window outline installer preview with descriptive alt text. The published SVG resolved. | — |
-| B5 | Instant start | 2 | 2 | Anonymous clone and documented quickstart passed. The three-line preview emitted 27 commands, followed by a verified single-owner preview and outline component catalog. The published workstation defaults ran on Ubuntu. | — |
-| B6 | Navigation | 2 | 2 | The 447-line README has four verified section navigation anchors and a license link near the opening. | — |
-| C1 | Required sections | 3 | 3 | Published sections describe features, Ubuntu prerequisites, installation, examples, component options, six FAQs and MIT licensing. Contribution files are excluded by owner policy. | — |
-| C2 | Heading semantics | 3 | 1.5 | GitHub rendered 20 headings with one H1 and no skipped levels. The generic Start and Requirements and behavior headings carry little context. | Use specific headings when those sections next change. |
-| C3 | Keyword coverage | 3 | 1.5 | Ubuntu GNOME workstation installer appears in the H1 and opening paragraph. Headings cover workstation setup, selectable components and related owners. | Use the exact primary phrase in additional headings where natural. |
-| C4 | Runnable examples | 2 | 1 | All 14 fenced blocks are tagged. Published hub suite passed 11 checks, and the public cold workstation quickstart ran. Linked defaults require the prepared Programming Prompts installer checkout at this SHA. | Maintain the linked-profile source fix locally until delivery is requested. |
-| C5 | Accessible references | 2 | 2 | All 28 unique destination and image URLs returned HTTP 200, and all four navigation fragments match headings. The diagram has descriptive alt text. | — |
-| C6 | Positioning | 2 | 2 | README explains supported Ubuntu/X11 use, selection in both profiles, and the scope of independently maintained owner repositories. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | GitHub rendered six task-shaped FAQ headings with standalone answers about Ubuntu, preview, authentication, updates, selection and prompts. | — |
+| A1 | About description | 3 | 3 | GitHub About is within the 50–350-character target and matches the first published README prose sentence. | — |
+| A2 | Topics | 4 | 4 | GitHub reports 15 relevant topics: bash, codex, desktop-configuration, developer-tools, gnome, gnome-shell, installer, linux, linux-setup, python, setup-script, ubuntu, ubuntu-gnome, workstation, workstation-setup. They cover the Bash/Python implementation, Ubuntu/GNOME platform and workstation setup. | — |
+| A3 | Homepage URL | 2 | 0 | The GitHub About homepage field is empty. | Point it to the published quickstart. |
+| A4 | Name fit | 3 | 1.5 | GitHub slug and physical clone both use `mt_stack`; the public command is `bash install.sh`. The H1 disambiguates the name. | Keep the descriptive H1 and installer path. |
+| A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` is 1280 × 640. GitHub reports `usesCustomOpenGraphImage=false`. | Set the existing card as the social preview. |
+| B1 | H1 | 3 | 3 | One H1 reads MT Stack — Ubuntu GNOME Workstation Installer. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence names the audience and describes component selection before the quickstart. | — |
+| B3 | Badges | 2 | 1 | The opening has the three activity badges. Shields rendered yesterday, 67/month, and 0 open. All images and two destinations returned HTTP 200. The commits page returned 429 and the branch commits API returned the matching SHA. | Recheck the web commits destination when GitHub accepts it. |
+| B4 | Visual proof | 3 | 3 | The opening quickstart embeds the fetched workstation-selection SVG with alt text describing the displayed focused-window outline command. | — |
+| B5 | Instant start | 2 | 2 | Fresh clone at the published head ran the three-line default preview, owner list, single-owner preview and outline catalog. The catalog returned the `outline` component. | — |
+| B6 | Navigation | 2 | 2 | The 558-line README has four verified section links and an MIT license link before the quickstart. | — |
+| C1 | Required sections | 3 | 3 | The README covers desktop prerequisites, package selection, install and configuration commands, FAQ and licensing. Owner policy excludes separate contribution files. | — |
+| C2 | Heading semantics | 3 | 1.5 | Heading levels are consecutive. The generic Start and Requirements and behavior headings give limited context. | Describe the workflow in those headings when changing those sections. |
+| C3 | Keyword coverage | 3 | 1.5 | The primary phrase is in the H1, first prose and quickstart H2. Examples and section descriptions cover desktop tools, linked owners, workstation profiles and component selection. | Add specific reader-facing phrasing to relevant sections. |
+| C4 | Runnable examples | 2 | 1 | All 16 code fences are tagged. Isolated `bash tests/run_tests.sh` returned 18 PASS markers, and the published quickstart commands ran in a fresh clone. The commands which apply desktop changes were not executed here. | Re-run applied examples on a disposable Ubuntu GNOME VM. |
+| C5 | Accessible references | 2 | 1 | 29 of 30 unique external and relative Markdown destinations returned 200. Four section fragments resolve and the SVG has descriptive alt text. The commits web destination returned 429. | Recheck the rate-limited link. |
+| C6 | Positioning | 2 | 2 | The linked projects and requirements sections explain independent owners, installer-only orchestration and the supported Ubuntu GNOME environment. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Six question-shaped headings cover supported Ubuntu, preview, authentication, updates, component selection and skills. | — |
 | D2 | llms.txt | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact MT Stack definition occurs both as the first rendered prose sentence and in GitHub About. | — |
-| D4 | Disambiguation | 2 | 2 | About text and README specify Ubuntu GNOME desktop and coding tools. Topics include Ubuntu, GNOME and workstation. Search results for the general phrase include operating-system installers, reinforcing the desktop setup distinction. | — |
-| D5 | Machine-readable metadata | 1 | 0 | Published tree has neither CITATION.cff nor an aligned package description/keywords manifest. Repository manifests describe child owners. | Evaluate citation metadata if the project needs it. |
-| E1 | License | 3 | 3 | GitHub identifies MIT. The README names MIT and links the published LICENSE.md, which returned HTTP 200. | — |
+| D3 | Definitional sentence | 2 | 2 | The same Ubuntu GNOME workstation installer definition appears in the README and GitHub About. | — |
+| D4 | Disambiguation | 2 | 2 | The H1, description and Ubuntu/GNOME topics distinguish the hub from OS installers and generic automation tools. The query Ubuntu GNOME workstation installer terminal component selection open source setup github surfaced adjacent desktop setup approaches. | — |
+| D5 | Machine-readable metadata | 1 | 0 | The published tree has no CITATION.cff or project package description/keyword manifest. Its two JSON manifests describe installation owners. | Add repository-level citation metadata. |
+| E1 | License | 3 | 3 | GitHub identifies MIT, the README names and links MIT, and LICENSE.md returned 200. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
-| E4 | Community Standards | 3 | N/A | Community profile checked. Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | GitHub community profile reports 42%. Community files are excluded by owner policy. | — |
 | F1 | Published site | 2 | N/A | Owner policy excludes independent documentation websites. | — |
 | F2 | Titles and descriptions | 2 | N/A | Owner policy excludes independent documentation websites. | — |
 | F3 | Share cards | 2 | N/A | Owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | The GitHub release and tag API responses are empty. The verified entrypoint is a Git clone and shell installer. | Assess an artifact only with a supported release plan. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No release or package metadata can be compared with GitHub About in this round. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. The published tree has no changelog. | Prepare release notes for an approved milestone. |
-| G4 | Install parity | 2 | 0 | Verified source preview and Ubuntu workstation installation. The independent-release check awaits an artifact. | Verify artifact and README parity when a release exists. |
-| H1 | Own-network cross-links | 3 | 0 | Read the public default-branch README of each of the 14 linked owners. Zero link back to the hub. | Add reciprocal references where the owner guide has a concrete integration use case. |
-| H2 | Directories and lists | 3 | 0 | A search for the exact GitHub slug with GNOME, Ubuntu and directory terms returned no listing. No submission was reviewed. | Evaluate a maintained list where the installer fits the listing criteria. |
-| H3 | Canonical write-up | 2 | 0 | Published tree and GitHub discussions contain no separate canonical guide with a hub backlink. | A distinct project guide can be evaluated when needed. |
-| H4 | Profile surfaces | 2 | 0 | GitHub GraphQL returned four profile pins, with MT Stack absent. The profile README endpoint returned 404. | Record profile evidence when a placement is requested. |
-| I1 | Activity | 2 | 2 | HEAD 7f77f94 (2026-11-25, Merge branch feat/mt_stack_public_seven-owner-release) matches origin/master. pushedAt=2026-11-25T14:29:03Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub returned zero releases. The published README makes no recent stable-release claim. | Evaluate cadence at the next approved release. |
-| I3 | Triage | 1 | 1 | The GitHub issues endpoint returned zero open issues or pull requests. Issues are enabled. | — |
-| I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues and discussions. Discussions are disabled. | A pinned quickstart requires a publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and tags. No separately published artifact was verified for the Bash/Python source installer. | Requires a supported release and distribution decision. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | There is no verified published package or release description to compare with About. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and tags, and the published tree has no CHANGELOG. | Prepare release notes after the release scope is chosen. |
+| G4 | Install parity | 2 | 0 | Published source preview ran. No independent distribution artifact was available for installation parity. | Verify parity if an artifact is published. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published manifest has 25 owners. The hub's README links to 16. The exact published owner READMEs link back from 23, giving 16 reciprocal README links. The local hub README links all 25. | Publish the hub and two monitor backlinks after reviewing outgoing commits. |
+| H2 | Directories and lists | 3 | 0 | No mention was found in the current callpri/Awesome-Ubuntu-Linux or Kazhnuz/awesome-gnome READMEs. Search did not establish a qualifying listing. | Review listing fit before drafting a submission. |
+| H3 | Canonical write-up | 2 | 2 | Published MIGRATION.md documents the legacy cutover, public manifest and verification, and links to the canonical hub. | — |
+| H4 | Profile surfaces | 2 | 0 | GitHub GraphQL returned four profile pins without MT Stack. The profile README API returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD d23b781 2026-12-07 Merge branch 'feat/mt_stack_public_loader-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:47Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub reports zero releases. The README documents tested Ubuntu settings without declaring a stable release. | Recheck after an approved release. |
+| I3 | Triage | 1 | 1 | GitHub GraphQL returned zero open issues and zero open pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues and zero discussions. Issues are enabled. | Posting and pinning a quickstart needs approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/master.
+GitHub's API head matched the fetched origin/master.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   7f77f94 2026-11-25 Merge branch 'feat/mt_stack_public_seven-owner-release'
+*   d23b781 2026-12-07 Merge branch 'feat/mt_stack_public_loader-pin'
 |\
-| * 1c4838b 2026-11-25 docs: document optional public owners and VM verification
-* | 8200c4a 2026-11-25 Merge branch 'feat/mt_stack_public_seven-owner-release'
+| * 9de1962 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+|/
+*   4e2b985 2026-12-07 Merge branch 'feat/mt_stack_public_legacy-cutover'
+|\
+| * 703e709 2026-12-07 docs: document the MT Stack installer cutover
+* | e207f80 2026-12-07 Merge branch 'feat/mt_stack_public_legacy-cutover'
 |\|
-| * dffd5c0 2026-11-25 feat: integrate seven public Linux setup repositories
+| * 5aa1708 2026-12-07 feat: integrate every legacy installer owner in both profiles
 |/
-*   2b77523 2026-11-25 Merge branch 'docs/mt_stack_public_public-discovery'
+*   4cec7de 2026-12-05 Merge branch 'fix/mt_stack_public_acc-native-node-prerequisite'
 |\
-| * faa7152 2026-11-25 docs: finalize the public MT Stack quickstart
+| * f22a839 2026-12-05 docs: explain Node prerequisites for ACC workstation installs
+* | a157ccb 2026-12-05 Merge branch 'fix/mt_stack_public_acc-native-node-prerequisite'
+|\|
+| * 5a1554a 2026-12-05 fix: provision Node for ACC workstation installs
 |/
-* 7f4c242 2026-11-25 chore: publish MT Stack source snapshot
+*   6b746e8 2026-12-02 Merge branch 'fix/mt_stack_public_installer-dependencies'
+|\
+| * 6c27e96 2026-12-02 docs: align prerequisite guide with active profiles
 ```
 
 ### Membership backlink evidence (2026-12-01; supplemental, not a new scored round)
@@ -187,14 +196,13 @@ Local `master` contains `7bf8cfd` with links to all 25 manifest owners. All nine
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | Published About, topic scope, README claims, activity badges, 28 fetched URLs and four anchors reviewed. No confirmed penalty. |
+| None | None | 0 | No confirmed penalty. The GitHub commits web endpoint returned HTTP 429; the same branch resolved through the commits API. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
 | Publish the verified local README | Local commit `7bf8cfd` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/mt_stack push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
-| Review topic coverage | GitHub metadata is public. | `gh repo edit mikaeltorni/mt_stack --add-topic bash --add-topic python --add-topic workstation-setup` |
 | Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
@@ -204,3 +212,4 @@ Local `master` contains `7bf8cfd` with links to all 25 manifest owners. All nine
 | 1 | 2026-11-25 | 57.4/100 | Published a reviewed clean history at the canonical URL and measured its first public README, metadata, diagram, license and installer evidence. |
 | 2 | 2026-11-25 | 61.1/100 | Published a credential-free workstation quickstart and live activity badges. Verified the public tree, installer tests and 24 README destinations. |
 | 3 | 2026-11-26 | 58/100 | Re-measured the seven-owner public revision, hosted badges and README destinations, and separated local Ubuntu fixes from published evidence. Topic and heading coverage were scored against the full criteria. |
+| 4 | 2026-12-08 | 62.3/100 | Re-audited the published 25-owner hub, current topics, exact commit graph, installation previews, links and network reciprocity. |
