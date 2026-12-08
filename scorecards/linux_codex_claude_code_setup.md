@@ -112,6 +112,14 @@ anonymous clone. The new manifest destination returned HTTP 200. Local merge
 is deferred while the live checkout has existing staged README and test edits.
 The published score remains tied to GitHub's measured revision.
 
+### Shared installer framework reference
+
+Isolated README review `83113f1` is based on GitHub head `6bc35775ed02`.
+It links the current public shared framework and retains the MT Stack
+backlink. GitHub rendered the new link, and its destination returned HTTP 200.
+The local default checkout has an existing staged README edit. The review
+remains isolated so the staged and unstaged work stays intact.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -133,6 +141,7 @@ The published score remains tied to GitHub's measured revision.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the framework reference review | README-only review `83113f1` links the canonical framework owner. | After approval, run `git -C /home/mk/projects/.worktrees/linux_codex_claude_code_setup/linux_codex_claude_code_setup_docs-framework-reference push origin 83113f1fd0c67c222996b75bf2b0ed7d6c1e74b8:refs/heads/main`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
