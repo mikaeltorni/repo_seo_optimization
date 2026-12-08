@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_automatic_window_tiling
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_automatic_window_tiling>
-- Round: 4   Date: 2026-11-25   Score: 66.0/100 (53.5/81 raw, 0 penalty)
+- Round: 5   Date: 2026-12-08   Score: 63/100 (51/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `67a2853e9a18a700ffc7e9b0ad59af376c540575`. GitHub repository ID `R_kgDOSyUGBQ`; visibility public.
+- GitHub default branch: `master` at `e61fbb833c53813ae9860e02f86f9252845651f7`. GitHub repository ID `R_kgDOSyUGBQ`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,80 +16,81 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Linux Automatic Window Tiling is a GNOME Shell extension for shortcut-driven tiling of same-application windows or all eligible windows. | — |
-| A2 | Topics | 4 | 4 | GitHub returned 12 topics: gnome, gnome-shell-extension, tiling-window-manager, ubuntu, window-tiling, gnome-shell, javascript, keyboard-shortcuts, linux, window-management, automatic-window-tiling, same-application-tiling. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
-| A4 | Name fit | 3 | 3 | `linux_automatic_window_tiling` describes GNOME Shell window tiling. | — |
-| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Rendered H1s (1): Linux Automatic Window Tiling for GNOME Shell. | — |
-| B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
-| B4 | Visual proof | 3 | 3 | The opening README embeds docs/window-tiling-modes.svg with a description of both shortcut modes and current-workspace scope. | — |
-| B5 | Instant start | 2 | 1 | Published quickstart shows component discovery and the standalone command. Help, clean-home discovery and export passed. Desktop shortcut operation was previously verified on the Ubuntu X11 VM. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 2 | README has 488 lines and 10 rendered section links. | — |
-| C1 | Required sections | 3 | 3 | Rendered sections include Quick start, Repository dependencies, Features of GNOME Shell Window Tiling, Install the GNOME Shell Window Tiling Extension, Configure GNOME Shell Window Tiling, Developing the GNOME Shell Window Tiling Extension. | — |
-| C2 | Heading semantics | 3 | 3 | Rendered headings: 27 including 1 H1 and 15 H2. | — |
-| C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'GNOME Shell window tiling'. Rendered H1: Linux Automatic Window Tiling for GNOME Shell. | Use the phrase naturally in the project introduction and relevant guides. |
-| C4 | Runnable examples | 2 | 1 | 20 rendered fenced blocks, 0 untagged. Standalone help and download-blocked discovery verified in a clean home. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 2 | 22 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
-| C6 | Positioning | 2 | 2 | README distinguishes shortcut-initiated tiling, per-app and all-window modes, and optional framework integration. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | 6 question headings rendered in the README. | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README opening use the same definition: Linux Automatic Window Tiling is a GNOME Shell extension for shortcut-driven tiling of same-application windows or all eligible windows. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 12 relevant topics: automatic-window-tiling, gnome, gnome-shell, gnome-shell-extension, javascript, keyboard-shortcuts, linux, same-application-tiling, tiling-window-manager, ubuntu, window-management, window-tiling. The topics identify the implementation, GNOME setup and tested Ubuntu platform. | — |
+| A3 | Homepage URL | 2 | 0 | The GitHub About homepage field is empty. The rendered quickstart anchor and component query were verified. | Link to the current quickstart. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical clone use linux_automatic_window_tiling; the README title supplies the GNOME context. | Keep canonical source paths and the descriptive title. |
+| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
+| B1 | H1 | 3 | 3 | The README opens with one H1, Linux Automatic Window Tiling for GNOME Shell. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence describes shortcut-driven same-application or all-window tiling and identifies the GNOME audience. | — |
+| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 20/month and zero open. | — |
+| B4 | Visual proof | 3 | 3 | The quickstart diagram depicts same-application versus all-window tiling, with descriptive alt text. Its file returned HTTP 200. | — |
+| B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
+| B6 | Navigation | 2 | 2 | The 525-line guide has a navigation row and 10 verified internal links. | — |
+| C1 | Required sections | 3 | 3 | Published headings document installation, features, configuration, troubleshooting FAQ, contribution and licensing. | — |
+| C2 | Heading semantics | 3 | 1.5 | The heading levels are consecutive. Install and Quick start are generic captions. | Keep stable anchors where useful. |
+| C3 | Keyword coverage | 3 | 3 | The title and opening identify GNOME Shell window tiling, and multiple H2s use the phrase. The guide covers same-app, minimized, portrait and D-Bus tiling. | — |
+| C4 | Runnable examples | 2 | 1 | All 21 fenced blocks use language tags. The component query passed in a new public clone. Desktop-changing commands were not applied. | Verify desktop application separately. |
+| C5 | Accessible references | 2 | 2 | All 13 external or relative-file destinations returned HTTP 200. All 10 rendered internal anchors resolved. | — |
+| C6 | Positioning | 2 | 2 | The README distinguishes shortcut-driven same-application or all-window tiling from the workflows of adjacent window tools. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | 6 question-shaped FAQ headings describe user-facing behavior and related setup. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
-| D4 | Disambiguation | 2 | 2 | GitHub slug and metadata identify GNOME Shell window tiling. | — |
-| D5 | Machine-readable metadata | 1 | 1 | Published metadata.json uses the exact GitHub About description and canonical repository URL. | — |
-| E1 | License | 3 | 3 | GitHub SPDX MIT. Tracked root legal files: LICENSE.md. | — |
+| D3 | Definitional sentence | 2 | 2 | The published README and About share the project definition. | — |
+| D4 | Disambiguation | 2 | 2 | The README and topics describe shortcut-driven same-application or all-window tiling on GNOME. Current searches surfaced other window placement or tiling projects, with different command surfaces. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No published citation metadata or whole-project package description with aligned keywords was verified. | Add canonical project metadata where appropriate. |
+| E1 | License | 3 | 3 | GitHub recognizes MIT, the README links the root license, and the license file returned HTTP 200. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
-| E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | GitHub community profile reports 42%. Owner policy excludes public community files. | — |
 | F1 | Published site | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
-| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
-| H1 | Own-network cross-links | 3 | 1.5 | The published Window Count guide reciprocates this guide’s Window Count link. The published Monitor and Hotkeys guides were checked for reciprocity. | Link genuinely related public owners where the guides complement each other. |
-| H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
-| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
-| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD 67a2853 (2026-11-25, Merge branch 'docs/linux_automatic_window_tiling_mt-stack-seo') matches origin/master; pushedAt=2026-11-25T04:32:06Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
-| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
-| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and tags. No separately published extension artifact was verified. | Assess a supported artifact if requested. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No canonical registry or release metadata was verified for comparison. | Verify metadata parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero tags and releases. No changelog was found in the published tree. | Prepare notes if a release is selected. |
+| G4 | Install parity | 2 | 0 | The source catalog was verified. No independent distribution artifact was available for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published hub and Taskbar Window Count link reciprocally. Hotkey Window Tools also links to this project. | Use canonical reciprocal links when updating the related guides. |
+| H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
+| H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD e61fbb8 2026-12-07 Merge branch 'feat/linux_automatic_window_tiling_build-pins' matches origin/master. GitHub pushedAt=2026-12-07T21:24:16Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
+| I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/master.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
 ```
 
 ```text
-*   67a2853 2026-11-25 Merge branch 'docs/linux_automatic_window_tiling_mt-stack-seo'
+*   e61fbb8 2026-12-07 Merge branch 'feat/linux_automatic_window_tiling_build-pins'
 |\
-| * e3b4eff 2026-11-25 docs: improve public GNOME tiling discovery
+| * 62895e8 2026-12-07 fix(scripts): --locked cargo builds + pinned rust image in build_awt_tools.sh
+* |   cb0d8bd 2026-12-07 Merge branch 'feat/linux_automatic_window_tiling_loader-pin'
+|\ \
+| |/
+|/|
+| * c9c7120 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
+| * 79d2e05 2026-12-07 fix(linux_automatic_window_tiling): pin vendored framework ref and sha256-verify downloaded support files
 |/
-*   22fb85a 2026-11-14 Merge tiling documentation cleanup
+*   4e47e47 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_ibus-test-cleanup'
 |\
-| * b092ce2 2026-11-14 docs: remove obsolete publication notes
-|/
-*   4fa994a 2026-10-25 Merge verified installer documentation
-|\
-| * 0834341 2026-10-25 docs: document installer lifecycle and standalone support
-* | 4aec0ce 2026-10-25 Merge verified standalone lifecycle support
+| * 6d9ea09 2026-12-06 docs: describe isolated GNOME X11 testing
+* | fa0db9f 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_ibus-test-cleanup'
 |\|
-| * ebea443 2026-10-25 fix: refresh verified standalone selection support
-* | d12592a 2026-10-25 Merge maintained tiling installer support
-|\|
-| * ed513ff 2026-10-25 fix: validate tiling selections with maintained installer support
+| * ee04443 2026-12-06 fix(test): contain nested GNOME test processes
 |/
-*   59db083 2026-10-23 Merge final fixture verification documentation
+*   91cff01 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_minimized-tiling'
 |\
-| * 81a4a5b 2026-10-23 docs: clarify local fixture verification after VM removal
+| * 837f901 2026-12-06 docs: explain tiling shortcut modifiers
+* | 0b61c2e 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_minimized-tiling'
+|\|
 ```
 
 ### Verified local changes
@@ -112,7 +113,7 @@ GitHub master at `67a2853` contains README commit `e3b4eff`. All 22 rendered des
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| None | None | 0 | All 13 external or file destinations and all three activity badges resolved. No penalty was established in this round. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
@@ -126,3 +127,4 @@ GitHub master at `67a2853` contains README commit `e3b4eff`. All 22 rendered des
 | 2 | 2026-10-20 | 42.6/100 | Reconciled GitHub inventory, set the About definition and 12 topics, and improved disambiguation. Local `master` now contains aligned manifest metadata, an expanded README, local badges, and a tiling diagram; these source changes are not included in the published score until pushed. |
 | 3 | 2026-11-25 | 59.3/100 | Measured published GNOME installer docs and verified local link, badge, quickstart and social preview updates in e3b4eff. |
 | 4 | 2026-11-25 | 66.0/100 | Verified the revised default-branch README, three live activity badges, preview image and reciprocal Window Count link. |
+| 5 | 2026-12-08 | 63/100 | Re-audited the published branch, homepage status and live topics, activity badges, links, FAQ and anonymous component catalog. |
