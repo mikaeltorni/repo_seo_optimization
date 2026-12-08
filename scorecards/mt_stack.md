@@ -220,9 +220,22 @@ returned only the canonical repository. The owner-scoped query
 1 of 2. This measures GitHub search within the
 owner's public repositories.
 
-GitHub metadata confirmed the additional `component-selection` topic. The first
-search immediately after the change did not return this repository for that
-topic. The existing published score still describes its measured round.
+The follow-up query
+`user:mikaeltorni topic:component-selection is:public` returned MT Stack and
+`linux_installation_scripts_functions`.
+
+### MT Stack topic coverage
+
+The [published component manifest](https://github.com/mikaeltorni/mt_stack/blob/d23b781371bdc2350beb034929e34d2a62d51e88/repositories.json)
+listed 25 components. Their repository IDs, canonical URLs, and default
+branches matched current GitHub metadata. The `mt-stack` topic was added to
+the hub and 24 components. All existing topics were preserved. The remaining
+component, `linux_codex_claude_code_setup`, had 20 topics and needs a topic
+replacement to join the collection.
+
+The [GitHub repository search](https://github.com/search?q=user%3Amikaeltorni+topic%3Amt-stack+is%3Apublic+fork%3Atrue&type=repositories)
+returned exactly the 25 repositories with the new topic, including forks.
+The scored round retains its original evidence and measured head.
 
 ## Not applicable
 | ID | Reason |
