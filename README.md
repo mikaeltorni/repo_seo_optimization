@@ -60,6 +60,24 @@ The physical directory should match GitHub's current name exactly, and
 `origin` should point to the same repository. SSH and HTTPS URLs are both
 valid. Linked Git worktrees can use task-specific directory names.
 
+Before moving the primary checkout, finish or pause work using it, check that
+the destination is free, and record its linked worktrees with
+`git worktree list --porcelain` from the primary checkout. After moving the
+physical directory, run the following from the directory that holds the
+checkouts. Substitute the current GitHub name for `mt_stack` when needed.
+
+```bash
+git -C mt_stack worktree repair
+git -C mt_stack worktree list --porcelain
+git -C mt_stack remote get-url origin
+git -C mt_stack remote get-url --push --all origin
+```
+
+Compare the worktree paths, branches, and commit IDs with the earlier list.
+Run `git status --short` in each linked worktree to confirm it still opens and
+shows its working changes. If either remote destination still uses the former
+name, update that URL to the verified GitHub repository before using it.
+
 Run the registry checker with Git installed to verify all active public
 checkouts together. Replace the path with the directory that holds your
 checkouts.
