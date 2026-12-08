@@ -109,6 +109,10 @@ documents a fine-tuned Gemma 3 1B model served locally via llama.cpp. GitHub rea
 `gemma-3` and preservation of all existing topics. The scored round retains its
 originally measured evidence.
 
+### CLI topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/coding_tools/blob/c08481097f3264b0500429d6241cc1a7e4726323/README.md) documents the local commit-message generator's command-line interface, including repository paths and optional flags. GitHub lists `cli` alongside all 16 previous topics. GitHub search also returns this project for the `topic:cli` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
