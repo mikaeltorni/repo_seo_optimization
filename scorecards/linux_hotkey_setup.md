@@ -122,6 +122,12 @@ branch `docs/linux_hotkey_setup_seo-publication` at `cee48ff` changes only `CITA
 relative to the exact published head. The published score still reflects the
 GitHub branch.
 
+### GitHub setup topics
+
+The [published README](https://github.com/mikaeltorni/linux_hotkey_setup/blob/b59865c4583da3797482dacdf6cbedc7354dcede/README.md)
+documents the window placement tiling service and its use of Monitor Window Hotkeys' D-Bus interface. GitHub confirmed `window-placement`, `dbus` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
