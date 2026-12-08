@@ -106,6 +106,12 @@ GitHub topics changed from gnome, gnome-shell-extension, hotkeys, javascript, ke
 The description and default branch remained the same. Round 4 records the
 pre-change baseline.
 
+### Verified local documentation (2026-12-08)
+
+Local commit `56ef1c9` adds clone and catalog commands using the canonical
+checkout name. The read-only preview ran from a fresh clone at the measured
+GitHub revision. The move and resize component IDs remain documented.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -127,6 +133,7 @@ pre-change baseline.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified local quickstart | Commit `56ef1c9` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_hotkey_window_tools push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
