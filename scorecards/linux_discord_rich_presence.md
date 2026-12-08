@@ -108,36 +108,17 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 Local `master` contains `02a306c` with a dynamic activity badge block and the canonical ACC link from local master. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
 
-### Local citation and documentation review
+### Published documentation and installer follow-up
 
-The local default branch carries citation commit `9d55fef`. Its `CITATION.cff` passed the CFF 1.2.0 schema check and matches the current GitHub About description, canonical repository URL, and existing MIT license. Review branch `docs/linux_discord_rich_presence_seo-publication` at `2a4c657` contains only the reviewed `README.md` and `CITATION.cff` changes on top of the exact published head. Published points still reflect GitHub.
+GitHub default head `12d493716d5e` contains the citation, canonical Agent
+Command Center link, reader FAQ, and the installer lookup fix introduced in
+`ff131e3`. The published `CITATION.cff` matches the validated citation on
+the earlier documentation review. The README describes the activity fields
+and dependency behavior of the published installer.
 
-### Local reader documentation review
-
-Local README commit `c1fb3ac` adds five reader questions with verified
-internal links. The opening uses the live About definition. The review documents direct setup from the canonical ACC checkout because the published automatic fallback still uses the former directory name. The catalog listed `startup` in a fresh clone.
-
-The isolated branch `docs/linux_discord_rich_presence_seo-publication` at `997fc0c`
-contains only `CITATION.cff`, `README.md` changes relative to the verified published head.
-The published score remains tied to GitHub's current README.
-
-### Canonical ACC installer publication review
-
-At the published head, a clean installation with only a sibling
-`linux_agent_command_center` checkout failed to find the required tracker
-state. The local default branch already carries `ff131e3`, which uses the
-canonical sibling, honors an explicit checkout override, and retains legacy
-lookup when the canonical sibling is missing.
-
-The isolated source review `fix/linux_discord_rich_presence_canonical-installer-review`
-at `80598de` applies only that fix and its existing regression to the published
-head. The same fixture then passed `bash install.sh --select startup`, using
-a mock ACC installer, build command and service manager. The ACC checkout
-regression, installer CLI checks and Bash syntax checks also passed.
-
-The source review changes `install.sh`, `lib/presence_setup.sh` and
-`tests/acc_checkout.sh`. The documentation-only branch remains independently
-reviewable. Both publication decisions remain pending.
+The earlier local documentation review `997fc0c` and installer review
+`80598de` are historical. The documentation branch diverges from the current
+default, whose later changes cover the originally reviewed documentation and fix.
 
 ### Agent Command Center discovery topic
 
