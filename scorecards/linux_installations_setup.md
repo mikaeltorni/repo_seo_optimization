@@ -126,6 +126,10 @@ The [published README](https://github.com/mikaeltorni/linux_installations_setup/
 documents the package catalog and selection of individual components such as Git or NVIDIA support. GitHub confirmed `component-selection` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Linux desktop topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_installations_setup/blob/bd48ba33fc1ccf02cf41bf28eb6f9dfd553b480b/README.md) documents selectable Ubuntu GNOME desktop applications, base utilities, and hardware support. GitHub lists `linux-desktop` alongside all 15 previous topics. GitHub search also returns this project for the `topic:linux-desktop` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
