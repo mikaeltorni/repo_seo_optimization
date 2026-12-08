@@ -117,6 +117,10 @@ published README definition verbatim. Commit `dddcddf` also fixes the local
 README's checkout example. A fresh canonical clone returned the component
 catalog with `bash install.sh --list-components`.
 
+### Verified local discovery update (2026-12-08)
+
+Local commit `d3d56fb` adds the canonical source URL, verified installation homepage, MIT license, and three GitHub-aligned keywords to Cargo.toml. The locked offline metadata check verified the exact fields, and all 15 Rust tests passed. The published score remains tied to GitHub's measured revision.
+
 ## Not applicable
 
 | ID | Reason |
@@ -141,7 +145,7 @@ catalog with `bash install.sh --list-components`.
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/linux_coding_agents_status_bar push origin master` |
+| Publish reviewed source docs | Local commits `dddcddf` and `d3d56fb` await publication authorization. | `git -C /home/mk/projects/linux_coding_agents_status_bar push origin master` |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Claude Code Status Bar is a terminal status line toolkit that lets developers configure and preview fields for Claude Code and Codex-based launchers on Ubuntu. |
