@@ -208,7 +208,7 @@ class CheckScorecardsTest(unittest.TestCase):
         print(None)
 
     def test_cli_verifies_physical_public_checkouts(self) -> None:
-        """Verify active public checkout paths and their GitHub origins.
+        """Verify public checkout paths and effective GitHub fetch and push destinations.
 
         Parameters: self - test case with an isolated registry and scorecards.
         Returns: None.
@@ -235,6 +235,20 @@ class CheckScorecardsTest(unittest.TestCase):
                 subprocess.run(["git", "-C", str(alpha), "remote", "set-url", "origin", origin], check=True)
                 result = subprocess.run(command, capture_output=True, text=True, check=False)
                 self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+
+        git = ["git", "-C", str(alpha)]
+        subprocess.run(git + ["config", "--add", "remote.origin.pushurl",
+                              "git@github.com:mikaeltorni/alpha.git"], check=True)
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+
+        subprocess.run(git + ["config", "--add", "remote.origin.pushurl",
+                              "https://github.com/mikaeltorni/old-alpha"], check=True)
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+        self.assertIn("alpha origin push URL does not match", result.stdout)
+
+        subprocess.run(git + ["config", "--unset-all", "remote.origin.pushurl"], check=True)
 
         subprocess.run(
             ["git", "-C", str(alpha), "remote", "set-url", "origin", "https://github.com/mikaeltorni/old-alpha"],
