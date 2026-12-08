@@ -128,6 +128,12 @@ The local default branch carries citation commit `b843fa0`. Its `CITATION.cff` p
 
 The reviewed clone-to-catalog quickstart returned 9 components in a fresh public clone.
 
+### GitHub taskbar topics
+
+The [published README](https://github.com/mikaeltorni/linux_taskbar_monitor/blob/1e353bb27fbca96f65690e7009eb3138533d88fb/README.md)
+documents NVIDIA GPU enumeration and separate activation steps for X11 and Wayland. GitHub confirmed `nvidia`, `x11`, `wayland` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
