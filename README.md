@@ -74,6 +74,24 @@ source URL, default branch, and public visibility.
 python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects --stack-manifest /home/mk/projects/mt_stack/repositories.json
 ```
 
+
+To check that the local manifest includes exactly the published components,
+save the public manifest from its current default-branch commit and use
+`--stack-reference` with `--stack-manifest`.
+
+```bash
+stack_branch="$(gh repo view mikaeltorni/mt_stack --json defaultBranchRef --jq .defaultBranchRef.name)"
+stack_head="$(gh api "repos/mikaeltorni/mt_stack/commits/$stack_branch" --jq .sha)"
+stack_reference="$(mktemp)"
+gh api -X GET repos/mikaeltorni/mt_stack/contents/repositories.json -f ref="$stack_head" --jq .content |
+  base64 -d > "$stack_reference"
+python3 scripts/check_scorecards.py --stack-manifest /home/mk/projects/mt_stack/repositories.json --stack-reference "$stack_reference"
+```
+
+The reference supplies only the expected GitHub IDs. The check reports missing
+and unexpected IDs regardless of entry order. The registry still supplies the
+expected name, URL, branch, and visibility for each local entry.
+
 ## Verify a GitHub inventory snapshot
 
 With GitHub CLI access, save the public inventory and compare it with the
