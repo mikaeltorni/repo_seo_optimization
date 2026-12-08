@@ -237,6 +237,14 @@ The [GitHub repository search](https://github.com/search?q=user%3Amikaeltorni+to
 returned exactly the 25 repositories with the new topic, including forks.
 The scored round retains its original evidence and measured head.
 
+### GitHub provider and platform metadata
+
+The [published README](https://github.com/mikaeltorni/mt_stack/blob/d23b781371bdc2350beb034929e34d2a62d51e88/README.md)
+documents the workstation setup and matching CLIs for coding-agent components, including Claude Code. GitHub readback confirmed the additional topics
+`claude-code`, `coding-agents` and preservation of all existing topics.
+
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
