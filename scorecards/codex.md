@@ -100,6 +100,12 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `b87b9262c` matches the verified published README and branch graph. Link audit passed all 28 distinct destinations, including activity badges.
 
+### GitHub feature topics
+
+The [published README](https://github.com/mikaeltorni/codex/blob/dba8582b7ce4e6884f776dbcf5e7a72eca93c4e6/README.md)
+documents the fork's configurable wait and automatic resume after usage limits reset. GitHub readback confirmed `rate-limits` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
