@@ -129,6 +129,10 @@ The [published README](https://github.com/mikaeltorni/linux_workspaces_setup/blo
 documents per-application monitor rules and automatic workspace placement. GitHub confirmed `window-placement` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### GNOME Shell extension topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_workspaces_setup/blob/e89ff3807ef5e23f332867379d5388b4b0b3406c/README.md) describes the repository's app-rules GNOME Shell extension, which assigns applications to workspaces, makes windows sticky, or places applications on a fixed monitor. GitHub lists `gnome-shell-extension` alongside all 19 previous topics. GitHub search also returns this project for the `topic:gnome-shell-extension` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
