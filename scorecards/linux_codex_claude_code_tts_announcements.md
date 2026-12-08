@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_codex_claude_code_tts_announcements
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements>
-- Round: 5   Date: 2026-11-25   Score: 53.1/100 (45/81 raw, 2 penalty)
+- Round: 6   Date: 2026-12-08   Score: 65.4/100 (53/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `55b681d292714958b8b6cb6390de99b7d7476694`. Immutable GitHub ID `R_kgDOS_lGWA`.
+- GitHub default branch: `master` at `03758f38197b7932a8ca2a8971b50df0145bd305`. GitHub repository ID `R_kgDOS_lGWA`; visibility public.
 
 ## Keyword model
 
@@ -17,30 +17,30 @@
 ## Criteria
 
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents.; exact published README match: True. | — |
-| A2 | Topics | 4 | 4 | GitHub topics (13): agent-hooks, ai-agents, claude-code, claude-code-hooks, codex, codex-cli, kokoro, linux, python, rust, text-to-speech, tts, voice-notifications. | — |
-| A3 | Homepage URL | 2 | 1 | GitHub homepage: https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements/blob/master/README.md#quick-start; HTTP status 200. GitHub README section serves as the start point. | A versioned release or registry page requires an artifact decision. |
-| A4 | Name fit | 3 | 1.5 | Published slug `linux_codex_claude_code_tts_announcements`; public entrypoint uses install.sh or a separate executable name. | Retain the existing name and describe the entrypoint in the README. |
-| A5 | Social preview | 3 | 0 | GraphQL usesCustomOpenGraphImage=False. | Use the reviewed local preview asset in the repository settings. |
-| B1 | H1 | 3 | 3 | Published H1: Linux Codex/Claude Code TTS Announcements — Linux TTS Hooks for AI Coding Agents. | — |
-| B2 | Value proposition | 3 | 3 | Published README definition and About exact match: True. | — |
-| B3 | Badges | 2 | 1 | 3 badge images found: https://img.shields.io/badge/Last%20commit-Oct%2021%2C%202026-blue?style=flat-square, https://img.shields.io/badge/Commit%20activity-active%20this%20month-brightgreen?style=flat-square, https://img.shields.io/badge/Issues-0%20open-lightgrey?style=flat-square. Activity snapshot badges can go stale. | Publish the verified dynamic activity badges. |
-| B4 | Visual proof | 3 | 3 | Published visual in first 40 lines: docs/social-card.png. | — |
-| B5 | Instant start | 2 | 1 | Read the published opening and Ubuntu VM release checks. The full clone and catalog quickstart is only credited from published docs. | Publish the Ubuntu-verified catalog quickstart. |
-| B6 | Navigation | 2 | 2 | 585 README lines with 9 early anchor links. | — |
-| C1 | Required sections | 3 | 1.5 | Published sections include Quick start, Linux TTS engine and hook dependencies, Linux TTS features for coding agents, Using the standalone `agent-tts` CLI, Configuration: Linux TTS voices and playback, TTS logging and diagnostics, Linux speech prerequisites, Installing Linux TTS hooks. | Keep substantive features, setup, usage and help easy to find. |
-| C2 | Heading semantics | 3 | 1.5 | 1 H1 with first heading levels h1, h2, h2, h2, h2, h2, h3, h3, h2, h2. | Improve heading structure while preserving existing anchors. |
-| C3 | Keyword coverage | 3 | 1.5 | Primary phrase Linux TTS hook engine; exact definition and heading coverage checked separately. | Publish the task-specific wording without repeating terms for ranking. |
-| C4 | Runnable examples | 2 | 1 | 9/9 fences are language-tagged. The Ubuntu VM checked the component query. | Verify examples within their documented installation environments. |
-| C5 | Accessible references | 2 | 1 | 20 rendered references; broken or private: https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md; inconclusive: https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements/commits/master. | Publish the verified public links and retry unresolved destinations. |
-| C6 | Positioning | 2 | 1 | Published scope, setup prerequisites and audience reviewed. | Publish the new use-case guidance. |
-| D1 | Question-shaped FAQ | 3 | 1.5 | 7 question headings in published README. | Publish the project-specific FAQ where it is still local. |
+| --- | --- | ---: | ---: | --- | --- |
+| A1 | About description | 3 | 3 | Current About and published README share this definition: Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 15 relevant topics: agent-hooks, ai-agents, claude-code, claude-code-hooks, codex, codex-cli, kokoro, kokoro-tts, linux, python, rust, speech-synthesis, text-to-speech, tts, voice-notifications. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to a verified [start section](https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements#inspect-the-installer-components). | A standalone canonical distribution would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical directory are both `linux_codex_claude_code_tts_announcements`. The opening identifies Linux TTS engine and coding-agent lifecycle announcements. | — |
+| A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
+| B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux Codex/Claude Code TTS Announcements — Linux TTS hook engine. | — |
+| B2 | Value proposition | 3 | 3 | The opening describes Linux TTS engine and coding-agent lifecycle announcements. | — |
+| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 39/month and zero issues. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The opening embeds the published `docs/social-card.png` with descriptive alt text. The asset returned 200. | — |
+| B5 | Instant start | 2 | 2 | The published opening has a clone-to-catalog route. The public clone listed `engine`. | — |
+| B6 | Navigation | 2 | 2 | The opening offers navigation and all 9 internal anchors resolve. | — |
+| C1 | Required sections | 3 | 3 | The public guide covers runtime requirements, local synthesis, coding-agent hooks, playback configuration, uninstall and troubleshooting. | — |
+| C2 | Heading semantics | 3 | 1.5 | The guide uses one top-level title and nested documentation sections. Some section names remain generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 3 | The title, opening and usage content describe Linux TTS engine and coding-agent lifecycle announcements. | — |
+| C4 | Runnable examples | 2 | 1 | The README has 11 language-tagged fences. The catalog query passed from a fresh public clone. | Authenticated, GUI and modifying forms were outside this link and catalog audit. |
+| C5 | Accessible references | 2 | 1 | 10 of 11 fetched URLs returned 200. All 9 internal anchors work. The commits browser URL returned 429. The exact branch API returned 200. | Recheck the web destination with a fresh quota. |
+| C6 | Positioning | 2 | 2 | The README distinguishes standalone agent-tts playback from the Codex, Claude Code, Cline and Grok hooks. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The published README contains 7 concrete question headings. | — |
 | D2 | `llms.txt` | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Full About sentence present in published README: True. | — |
-| D4 | Disambiguation | 2 | 2 | Compared against Desktop notifications and general-purpose TTS libraries; publisher, purpose and platform were reviewed. | — |
-| D5 | Machine-readable metadata | 1 | 1 | Published package description and keywords exact and in scope: True. | — |
-| E1 | License | 3 | 3 | GitHub identified MIT License. Root LICENSE.md and DISCLAIMER.md present: True. | — |
+| D3 | Definitional sentence | 2 | 2 | The exact About definition appears in the published README. | — |
+| D4 | Disambiguation | 2 | 2 | Published metadata and README identify Linux TTS engine and coding-agent lifecycle announcements. | — |
+| D5 | Machine-readable metadata | 1 | 1 | Cargo metadata matches the project description, repository and MIT license. | — |
+| E1 | License | 3 | 3 | GitHub identifies MIT and the published tree contains `LICENSE.md`. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community and contribution files. | — |
@@ -49,49 +49,51 @@
 | F3 | Share cards | 2 | N/A | Owner policy excludes independent docs sites. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes independent docs sites. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes independent docs sites. | — |
-| G1 | Published artifact | 3 | 0 | 0 public GitHub release records; source clone is the supported installation path. | Select and approve a supportable versioned artifact. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No independent registry listing matched under the canonical installation instructions. | Mirror public project details if a registry package is adopted. |
-| G3 | Releases | 2 | 0 | 0 releases and 0 tags from GitHub. | Review an actual release milestone and notes. |
-| G4 | Install parity | 2 | 0 | Source installation checked on Ubuntu; no independently published artifact was available for parity. | Verify the independent artifact after publication. |
-| H1 | Own-network cross-links | 3 | 1.5 | The MT Stack guide links to the owner: True. Published return link: False. | Publish the MT Stack return and complementary owner links. |
-| H2 | Directories and lists | 3 | 0 | Relevant competitor and directory search ran. External listings and submissions remain unverified. | Check listing eligibility before any external submission. |
-| H3 | Canonical write-up | 2 | 1 | The published MT Stack guide describes and links to the project. | Approve a project walkthrough or pinned onboarding reference. |
-| H4 | Profile surfaces | 2 | 0 | The GitHub profile pins four other repos; profile README returned HTTP 404. | Choose profile pins with the owner. |
-| I1 | Activity | 2 | 2 | Published HEAD 55b681d 2026-11-19 Merge branch 'fix/linux_codex_claude_code_tts_announcements_standalone-stack'; pushedAt=2026-11-25T10:20:52Z. See checked origin graph below. | — |
-| I2 | Release cadence | 1 | 0 | 0 release records; no verified stable milestone. | Decide whether to publish a stable milestone. |
-| I3 | Triage | 1 | 1 | GitHub REST listed 0 open issues/PRs. | — |
-| I4 | Entry point | 1 | 0 | GitHub GraphQL pinned issues: 0; discussions enabled: False. | Approve and publish a pinned installation reference. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and no independently published project artifact was established. | Evaluate a supported artifact. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No project distribution metadata was verified for comparison. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Document notes with a supported release. |
+| G4 | Install parity | 2 | 0 | The source catalog passed. No separately distributed artifact was verified for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | Verified reciprocal links with the MT Stack guide. Agent Command Center also links to the speech engine. | Use verified published cross-links. |
+| H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes the standalone speech engine and coding-agent notices. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD 03758f3 2026-12-07 Merge branch 'feat/linux_codex_claude_code_tts_announcements_loader-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:44Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
+| I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The fetched origin/master and GitHub commits API both returned `55b681d292714958b8b6cb6390de99b7d7476694`.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
 ```
 
 ```text
-*   55b681d 2026-11-19 Merge branch 'fix/linux_codex_claude_code_tts_announcements_standalone-stack'
+*   03758f3 2026-12-07 Merge branch 'feat/linux_codex_claude_code_tts_announcements_loader-pin'
 |\
-| * 107c422 2026-11-19 fix: keep TTS component discovery side-effect free
+| * 6a8785c 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
+| * 29f14ac 2026-12-07 fix(linux_codex_claude_code_tts_announcements): pin vendored framework ref and sha256-verify downloaded support files
+* |   c039f80 2026-12-07 Merge branch 'fix/linux_codex_claude_code_tts_announcements_canonical-repository-names'
+|\ \
+| |/
+|/|
+| * 0f550b6 2026-12-07 docs: use current MT Stack repository names
 |/
-*   1141761 2026-11-18 merge: announce GPT-6.2 model names
+*   f9e2a91 2026-12-07 Merge branch 'feat/linux_codex_claude_code_tts_announcements_hub-trust-and-pins'
 |\
-| * 4fd0c63 2026-11-18 feat: announce GPT-6.2 model names
+| * 9d06856 2026-12-07 fix(linux_codex_claude_code_tts_announcements): pin legacy kokoro uvx fallback to kokoro-tts==2.3.2
 |/
-*   b31c3a0 2026-11-14 Merge docs: correct speech component default
+*   337852a 2026-12-02 Merge branch 'fix/linux_codex_claude_code_tts_announcements_harness-dependencies'
 |\
-| * 801508f 2026-11-14 docs: correct speech component default
+| * 1af8c09 2026-12-02 test(tts): verify both Claude completion hooks in selected installs
 |/
-*   8192335 2026-10-25 Merge verified installer documentation
+*   ffa6be2 2026-12-02 Merge branch 'fix/linux_codex_claude_code_tts_announcements_harness-parity'
 |\
-| * 6ef14b3 2026-10-25 docs: document installer lifecycle and standalone support
-* | 7d6f8aa 2026-10-25 Merge verified standalone lifecycle support
+| * 2e36757 2026-12-02 docs(tts): explain Claude failure handling
+* | c301525 2026-12-02 Merge branch 'fix/linux_codex_claude_code_tts_announcements_harness-parity'
 |\|
-| * aa13b19 2026-10-25 fix: refresh verified standalone selection support
-* | 93bb554 2026-10-25 Merge validated standalone installer support
-|\|
-| * 17bed81 2026-10-25 fix: retain clean cancellation in standalone installer menus
 ```
 
 ### Verified local improvements
@@ -116,14 +118,13 @@ The prior About description was “Linux Codex/Claude Code TTS Announcements is 
 
 | ID | Penalty | Points | Evidence |
 | --- | --- | --- | --- |
-| P6 | Unreachable public references | 2 | https://github.com/mikaeltorni/installation_scripts, https://github.com/mikaeltorni/installation_scripts/blob/master/DEPENDENCIES.md |
+| None | None | 0 | All measured destinations resolved or had corroborating branch API evidence. There was no confirmed SEO penalty. |
 
 ## Pending user actions
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/linux_codex_claude_code_tts_announcements push origin master` |
-| Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/social-card.png`. |
+| Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 published asset `docs/social-card.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents. |
 
@@ -136,3 +137,4 @@ The prior About description was “Linux Codex/Claude Code TTS Announcements is 
 | 3 | 2026-10-21 | 37.2/100 | Re-audited every criterion and the published graph; improved the target README/Cargo metadata/card and the private dependency map locally. The score stays tied to GitHub's unchanged content until the owner publishes both branches. |
 | 4 | 2026-11-25 | 51.9/100 | Measured public baseline at 55b681d after the MT Stack release. |
 | 5 | 2026-11-25 | 53.1/100 | Applied GitHub metadata and verified local documentation at 6b77730; GitHub source measured at 55b681d. |
+| 6 | 2026-12-08 | 65.4/100 | Verified the published graph, catalog, README links and repository health. Set and verified the GitHub About start link and two relevant topics. |

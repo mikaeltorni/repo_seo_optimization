@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_task_workspaces
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_task_workspaces>
-- Round: 3   Date: 2026-11-25   Score: 51.2/100 (41.5/81 raw, 0 penalty)
+- Round: 4   Date: 2026-12-08   Score: 56.2/100 (45.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `15882b2512ce35dcfafcdbfb0beda19a6bb6e631`. GitHub repository ID `R_kgDOU-z5AQ`; visibility public.
+- GitHub default branch: `main` at `8f21b611c165794e663f5069547a45071787ec5e`. GitHub repository ID `R_kgDOU-z5AQ`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -14,31 +14,32 @@
 | Confusable with | [Another Window Session Manager](https://extensions.gnome.org/extension/4709/another-window-session-manager/) | Distinguish the project using the command and scope from the README. |
 
 ## Criteria
+
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Linux Task Workspaces is a GNOME workspace and tmux snapshot CLI for users who want to save and restore named window layouts, monitors, and terminal sessions. | — |
-| A2 | Topics | 4 | 4 | GitHub returned 8 topics: gnome, multi-monitor, rust, tmux, ubuntu, window-layout, workspace-management, session-restoration. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
-| A4 | Name fit | 3 | 1.5 | `linux_task_workspaces` describes GNOME workspace and tmux snapshot CLI. | Keep the descriptive repository name and README entrypoint. |
-| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Rendered H1s (1): Linux Task Workspaces — GNOME workspace and tmux snapshot CLI. | — |
-| B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
-| B4 | Visual proof | 3 | 0 | No observed above-the-fold project visual. | Use a real screenshot or documented use-case diagram. |
-| B5 | Instant start | 2 | 1 | Published opening includes the component catalog command. The public command and selection export passed in isolated state. Desktop or authenticated runtime tests are recorded separately where available. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 0 | README has 436 lines and 2 rendered section links. | Add compact links to relevant sections. |
-| C1 | Required sections | 3 | 1.5 | Rendered sections include Quick start, Disclaimer, Tmux continuity after reboot, GNOME workspace and tmux snapshot CLI FAQ, Installer lifecycle. | Keep features, installation, usage, settings, troubleshooting, contributing and licensing findable. |
-| C2 | Heading semantics | 3 | 1.5 | Rendered headings: 11 including 1 H1 and 5 H2. | Fix unclear headings and preserve existing anchors. |
-| C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'GNOME workspace and tmux snapshot CLI'. Rendered H1: Linux Task Workspaces — GNOME workspace and tmux snapshot CLI. | Use the phrase naturally in the project introduction and relevant guides. |
-| C4 | Runnable examples | 2 | 1 | 8 rendered fenced blocks, 0 untagged. The checked component discovery and JSON export run against the corresponding installer. Legacy examples keep their owner-specific prerequisites. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 2 | 11 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
-| C6 | Positioning | 2 | 2 | Project scope is described in the README. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | 5 question headings rendered in the README. | — |
+| A1 | About description | 3 | 3 | Current About and published README share this definition: Linux Task Workspaces is a GNOME workspace and tmux snapshot CLI for users who want to save and restore named window layouts, monitors, and terminal sessions. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 10 relevant topics: gnome, linux-desktop, multi-monitor, rust, session-restoration, tmux, ubuntu, window-layout, workspace-management, workspace-snapshots. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to a verified [start section](https://github.com/mikaeltorni/linux_task_workspaces#quick-start). | A standalone canonical distribution would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical directory are both `linux_task_workspaces`. The opening identifies GNOME workspace and tmux snapshots for named task layouts. | — |
+| A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
+| B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux Task Workspaces — GNOME workspace and tmux snapshot CLI. | — |
+| B2 | Value proposition | 3 | 3 | The opening describes GNOME workspace and tmux snapshots for named task layouts. | — |
+| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 0 | The opening has no project diagram or screenshot. | Show the actual component catalog or a representative interface. |
+| B5 | Instant start | 2 | 1 | The installer catalog listed `task_workspaces` in a fresh anonymous clone. The published opening lacks a complete read-only clone-to-catalog example. | Show the clone and component query together. |
+| B6 | Navigation | 2 | 2 | The opening offers navigation and all 2 internal anchors resolve. | — |
+| C1 | Required sections | 3 | 3 | The public guide covers tws commands, GNOME slot assignment, restoring window layouts, tmux continuity and installer lifecycle. | — |
+| C2 | Heading semantics | 3 | 1.5 | The guide uses one top-level title and nested documentation sections. Some section names remain generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 3 | The title, opening and usage content describe GNOME workspace and tmux snapshots for named task layouts. | — |
+| C4 | Runnable examples | 2 | 1 | The README has 8 language-tagged fences. The catalog query passed from a fresh public clone. | Authenticated, GUI and modifying forms were outside this link and catalog audit. |
+| C5 | Accessible references | 2 | 1 | 10 of 11 fetched URLs returned 200. All 2 internal anchors work. The commits browser URL returned 429. The exact branch API returned 200. | Recheck the web destination with a fresh quota. |
+| C6 | Positioning | 2 | 2 | The guide links Linux Workspaces Setup for GNOME behavior and documents tws for named layout capture. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The published README contains 5 concrete question headings. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
-| D4 | Disambiguation | 2 | 2 | GitHub slug and metadata identify GNOME workspace and tmux snapshot CLI. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No confirmed published package or citation metadata aligned to About. | Align project metadata where the package or manifest supports it. |
-| E1 | License | 3 | 3 | GitHub SPDX MIT. Tracked root legal files: LICENSE. | — |
+| D3 | Definitional sentence | 2 | 2 | The exact About definition appears in the published README. | — |
+| D4 | Disambiguation | 2 | 2 | Published metadata and README identify GNOME workspace and tmux snapshots for named task layouts. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No complete canonical project-level citation or manifest metadata was verified. | Add or align project-level machine-readable metadata. |
+| E1 | License | 3 | 3 | GitHub identifies MIT and the published tree contains `LICENSE`. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
@@ -47,48 +48,51 @@
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
-| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
-| H1 | Own-network cross-links | 3 | 0 | No public reciprocal owner-project link was independently verified. | Link genuinely related public owners where the guides complement each other. |
-| H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
-| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
-| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD 15882b2 (2026-11-25, docs: improve public installation discovery) matches origin/main; pushedAt=2026-11-25T09:19:03Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
-| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
-| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and no independently published project artifact was established. | Evaluate a supported artifact. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No project distribution metadata was verified for comparison. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Document notes with a supported release. |
+| G4 | Install parity | 2 | 0 | The source catalog passed. No separately distributed artifact was verified for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 0 | The published README links to MT Stack and Linux Workspaces Setup. No current reciprocal README link was verified. | Use verified published cross-links. |
+| H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | No qualifying project write-up was verified outside the source README. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD 8f21b61 2026-12-08 Merge commit '15882b2512ce35dcfafcdbfb0beda19a6bb6e631' into chore/linux_task_workspaces_stack-publish matches origin/main. GitHub pushedAt=2026-12-07T22:16:28Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
+| I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/main.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/main
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
 ```
 
 ```text
-* 15882b2 2026-11-25 docs: improve public installation discovery
-*   b1edd55 2026-11-25 Merge branch 'docs/linux_task_workspaces_release-readiness'
+*   8f21b61 2026-12-08 Merge commit '15882b2512ce35dcfafcdbfb0beda19a6bb6e631' into chore/linux_task_workspaces_stack-publish
 |\
-| * e98dcef 2026-11-25 docs: prepare installation and release discovery
-|/
-*   edb4120 2026-11-19 Merge branch 'fix/linux_task_workspaces_standalone-stack'
-|\
-| * 09dd2be 2026-11-19 fix: exercise bundled Task Workspaces installer
-|/
-*   7bd76c7 2026-10-25 Merge verified installer documentation
-|\
-| * bfb78ea 2026-10-25 docs: document installer lifecycle and standalone support
-* | ec0f0bf 2026-10-25 Merge verified standalone lifecycle support
-|\|
-| * 28d16f0 2026-10-25 fix: refresh verified standalone selection support
-* | dd59306 2026-10-25 Merge Task Workspaces shared installer lifecycle
-|\|
-| * c21d843 2026-10-25 fix: expose Task Workspaces through the shared installer lifecycle
-* | 2f0ba13 2026-10-25 Merge standalone installer support
-|\|
+| * 15882b2 2026-11-25 docs: improve public installation discovery
+* |   d1bba92 2026-12-07 Merge branch 'fix/linux_task_workspaces_rustup-pin'
+|\ \
+| * | 14341d4 2026-12-07 fix(installer): pin rustup bootstrap to verified rustup-init 1.29.3
+* | |   3133156 2026-12-07 Merge branch 'feat/linux_task_workspaces_loader-pin'
+|\ \ \
+| * | | 8a803ef 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
+| * | | 9676daa 2026-12-07 fix(linux_task_workspaces): pin vendored framework ref and sha256-verify downloaded support files
+| |/ /
+* | |   ad004d5 2026-12-07 Merge branch 'fix/linux_task_workspaces_canonical-repository-names'
+|\ \ \
+| |/ /
+|/| |
+| * | e20ac8f 2026-12-07 docs: use current MT Stack repository names
+|/ /
+* |   5d0df74 2026-12-02 Merge branch 'docs/linux_task_workspaces_stack-dependencies'
+|\ \
+| * | f6ce727 2026-12-02 docs: explain Mt_stack installation prerequisites
+|/ /
+* |   738b8c2 2026-11-28 Merge branch 'fix/linux_task_workspaces_tmux-printable-formats'
+|\ \
 ```
 
 ### Verified local changes
@@ -111,7 +115,7 @@ GitHub default at `15882b251` matches the verified published README and branch g
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| None | None | 0 | All measured destinations resolved or had corroborating branch API evidence. There was no confirmed SEO penalty. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
@@ -125,3 +129,4 @@ GitHub default at `15882b251` matches the verified published README and branch g
 | 1 | 2026-11-25 | 40.5/100 | Measured authenticated GitHub default branch `b1edd55` and verified local release documentation at `e98dcef`. |
 | 2 | 2026-11-25 | 43.8/100 | Reconfirmed public branch, live About and 8 topics, rendered README links, and the local public-discovery update `fc54fafa`. |
 | 3 | 2026-11-25 | 51.2/100 | Verified published README, activity badges, FAQ, relationships and GitHub metadata against the exact delivered revision. |
+| 4 | 2026-12-08 | 56.2/100 | Verified the published graph, catalog, README links and repository health. Set and verified the GitHub About start link and two relevant topics. |

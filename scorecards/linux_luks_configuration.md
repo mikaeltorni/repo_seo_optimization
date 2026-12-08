@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_luks_configuration
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_luks_configuration>
-- Round: 2   Date: 2026-11-25   Score: 36.4/100 (29.5/81 raw, 0 penalty)
+- Round: 3   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `b9c6920c20ae00ae6ba9ed39eeef05d2ecca0c57`. Immutable GitHub ID `R_kgDOTIZmKw`.
+- GitHub default branch: `master` at `968d9b670e0facbc842c29d9cc82da2204b83a9c`. GitHub repository ID `R_kgDOTIZmKw`; visibility public.
 
 ## Keyword model
 
@@ -17,30 +17,30 @@
 ## Criteria
 
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| A1 | About description | 3 | 1.5 | GitHub About: Linux LUKS Configuration is a LUKS provisioning installer that provides opt-in encryption tools and explicit device confirmation for Ubuntu administrators.; exact published README match: False. | Publish the README with the matching definition. |
-| A2 | Topics | 4 | 4 | GitHub topics (9): bash, block-devices, cryptsetup, disk-encryption, encrypted-volumes, linux, luks, ubuntu, volume-provisioning. | — |
-| A3 | Homepage URL | 2 | 1 | GitHub homepage: https://github.com/mikaeltorni/linux_luks_configuration/blob/master/README.md#disposable-vm-usage; HTTP status 200. GitHub README section serves as the start point. | A versioned release or registry page requires an artifact decision. |
-| A4 | Name fit | 3 | 1.5 | Published slug `linux_luks_configuration`; public entrypoint uses install.sh or a separate executable name. | Retain the existing name and describe the entrypoint in the README. |
-| A5 | Social preview | 3 | 0 | GraphQL usesCustomOpenGraphImage=False. | Use the reviewed local preview asset in the repository settings. |
-| B1 | H1 | 3 | 1.5 | Published H1: Linux LUKS Configuration. | Publish the updated descriptive heading. |
-| B2 | Value proposition | 3 | 1.5 | Published README definition and About exact match: False. | Publish the definition at the README opening. |
-| B3 | Badges | 2 | 0 | 0 badge images found: none. Activity snapshot badges can go stale. | Publish the verified dynamic activity badges. |
-| B4 | Visual proof | 3 | 0 | Published visual in first 40 lines: none. | Publish the component catalog preview where it is still local. |
-| B5 | Instant start | 2 | 0 | Read the published opening and Ubuntu VM release checks. The full clone and catalog quickstart is only credited from published docs. | Publish the Ubuntu-verified catalog quickstart. |
-| B6 | Navigation | 2 | 2 | 145 README lines with 0 early anchor links. | — |
-| C1 | Required sections | 3 | 1.5 | Published sections include Safety model, Disposable-VM usage, Disclaimer, Installer lifecycle. | Keep substantive features, setup, usage and help easy to find. |
-| C2 | Heading semantics | 3 | 1.5 | 1 H1 with first heading levels h1, h2, h3, h2, h2, h2. | Improve heading structure while preserving existing anchors. |
-| C3 | Keyword coverage | 3 | 0 | Primary phrase LUKS provisioning installer; exact definition and heading coverage checked separately. | Publish the task-specific wording without repeating terms for ranking. |
-| C4 | Runnable examples | 2 | 1 | 1/1 fences are language-tagged. The Ubuntu VM checked the component query. | Verify examples within their documented installation environments. |
-| C5 | Accessible references | 2 | 2 | 1 rendered references; broken or private: none; inconclusive: none. | — |
-| C6 | Positioning | 2 | 1 | Published scope, setup prerequisites and audience reviewed. | Publish the new use-case guidance. |
-| D1 | Question-shaped FAQ | 3 | 0 | 0 question headings in published README. | Publish the project-specific FAQ where it is still local. |
+| --- | --- | ---: | ---: | --- | --- |
+| A1 | About description | 3 | 3 | Current About and published README share this definition: Linux LUKS Configuration is a LUKS provisioning installer that provides opt-in encryption tools and explicit device confirmation for Ubuntu administrators. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 11 relevant topics: bash, block-devices, cryptsetup, data-at-rest, disk-encryption, encrypted-volumes, linux, linux-administration, luks, ubuntu, volume-provisioning. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to a verified [start section](https://github.com/mikaeltorni/linux_luks_configuration#inspect-the-installer-components). | A standalone canonical distribution would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical directory are both `linux_luks_configuration`. The opening identifies opt-in LUKS tools and explicitly confirmed volume provisioning. | — |
+| A5 | Social preview | 3 | 1.5 | The published `docs/component-catalog.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
+| B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux LUKS Configuration — LUKS provisioning installer. | — |
+| B2 | Value proposition | 3 | 3 | The opening describes opt-in LUKS tools and explicitly confirmed volume provisioning. | — |
+| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 12/month and zero issues. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The opening embeds the published `docs/component-catalog.png` with descriptive alt text. The asset returned 200. | — |
+| B5 | Instant start | 2 | 2 | The published opening has a clone-to-catalog route. The public clone listed `cryptsetup_tools`. | — |
+| B6 | Navigation | 2 | 2 | The opening offers navigation and all 2 internal anchors resolve. | — |
+| C1 | Required sections | 3 | 3 | The public guide covers the opt-in safety model, device confirmation, disposable VM examples and uninstall behavior. | — |
+| C2 | Heading semantics | 3 | 1.5 | The guide uses one top-level title and nested documentation sections. Some section names remain generic. | Use descriptive headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 3 | The title, opening and usage content describe opt-in LUKS tools and explicitly confirmed volume provisioning. | — |
+| C4 | Runnable examples | 2 | 1 | The README has 2 language-tagged fences. The catalog query passed from a fresh public clone. | Authenticated, GUI and modifying forms were outside this link and catalog audit. |
+| C5 | Accessible references | 2 | 1 | 9 of 10 fetched URLs returned 200. All 2 internal anchors work. The commits browser URL returned 429. The exact branch API returned 200. | Recheck the web destination with a fresh quota. |
+| C6 | Positioning | 2 | 2 | The guide distinguishes installing the tools from provisioning a volume and documents the default-off choices. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The published README contains 5 concrete question headings. | — |
 | D2 | `llms.txt` | 2 | N/A | Owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 0 | Full About sentence present in published README: False. | Publish the matching definition. |
-| D4 | Disambiguation | 2 | 1 | Compared against Ubuntu guided full-disk encryption and cryptsetup itself; publisher, purpose and platform were reviewed. | Keep platform and command names consistent in public descriptions. |
-| D5 | Machine-readable metadata | 1 | 0 | Published package description and keywords exact and in scope: False. | Evaluate package or citation metadata that accurately describes the project. |
-| E1 | License | 3 | 3 | GitHub identified MIT License. Root LICENSE.md and DISCLAIMER.md present: True. | — |
+| D3 | Definitional sentence | 2 | 2 | The exact About definition appears in the published README. | — |
+| D4 | Disambiguation | 2 | 2 | Published metadata and README identify opt-in LUKS tools and explicitly confirmed volume provisioning. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No complete canonical project-level citation or manifest metadata was verified. | Add or align project-level machine-readable metadata. |
+| E1 | License | 3 | 3 | GitHub identifies MIT and the published tree contains `LICENSE.md`. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes community and contribution files. | — |
@@ -49,28 +49,45 @@
 | F3 | Share cards | 2 | N/A | Owner policy excludes independent docs sites. | — |
 | F4 | Crawlability | 2 | N/A | Owner policy excludes independent docs sites. | — |
 | F5 | Structured data | 2 | N/A | Owner policy excludes independent docs sites. | — |
-| G1 | Published artifact | 3 | 0 | 0 public GitHub release records; source clone is the supported installation path. | Select and approve a supportable versioned artifact. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No independent registry listing matched under the canonical installation instructions. | Mirror public project details if a registry package is adopted. |
-| G3 | Releases | 2 | 0 | 0 releases and 0 tags from GitHub. | Review an actual release milestone and notes. |
-| G4 | Install parity | 2 | 0 | Source installation checked on Ubuntu; no independently published artifact was available for parity. | Verify the independent artifact after publication. |
-| H1 | Own-network cross-links | 3 | 1.5 | The MT Stack guide links to the owner: True. Published return link: False. | Publish the MT Stack return and complementary owner links. |
-| H2 | Directories and lists | 3 | 0 | Relevant competitor and directory search ran. External listings and submissions remain unverified. | Check listing eligibility before any external submission. |
-| H3 | Canonical write-up | 2 | 1 | The published MT Stack guide describes and links to the project. | Approve a project walkthrough or pinned onboarding reference. |
-| H4 | Profile surfaces | 2 | 0 | The GitHub profile pins four other repos; profile README returned HTTP 404. | Choose profile pins with the owner. |
-| I1 | Activity | 2 | 2 | Published HEAD b9c6920 2026-11-19 Merge branch 'fix/linux_luks_configuration_standalone-stack'; pushedAt=2026-11-25T10:15:03Z. See checked origin graph below. | — |
-| I2 | Release cadence | 1 | 0 | 0 release records; no verified stable milestone. | Decide whether to publish a stable milestone. |
-| I3 | Triage | 1 | 1 | GitHub REST listed 0 open issues/PRs. | — |
-| I4 | Entry point | 1 | 0 | GitHub GraphQL pinned issues: 0; discussions enabled: False. | Approve and publish a pinned installation reference. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and no independently published project artifact was established. | Evaluate a supported artifact. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No project distribution metadata was verified for comparison. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and zero tags. | Document notes with a supported release. |
+| G4 | Install parity | 2 | 0 | The source catalog passed. No separately distributed artifact was verified for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | Verified reciprocal public README links with the MT Stack guide. | Use verified published cross-links. |
+| H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
+| H3 | Canonical write-up | 2 | 1 | The MT Stack guide describes the provisioning component and links to its device checks. | Assess a dedicated guide if needed. |
+| H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD 968d9b6 2026-12-07 Merge branch 'feat/linux_luks_configuration_luks-env' matches origin/master. GitHub pushedAt=2026-12-07T22:15:45Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
+| I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The fetched origin/master and GitHub commits API both returned `b9c6920c20ae00ae6ba9ed39eeef05d2ecca0c57`.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
 ```
 
 ```text
+*   968d9b6 2026-12-07 Merge branch 'feat/linux_luks_configuration_luks-env'
+|\
+| * c047051 2026-12-07 fix(luks): keep the passphrase out of the process environment
+* |   5995591 2026-12-07 Merge branch 'feat/linux_luks_configuration_loader-pin'
+|\ \
+| |/
+|/|
+| * 378cdd0 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+|/
+*   21664f2 2026-12-01 Merge branch 'docs/linux_luks_configuration_membership-links'
+|\
+| * 1656182 2026-12-01 docs: link to Mt_stack from README
+|/
+*   319d85a 2026-11-25 Merge branch 'docs/linux_luks_configuration_seven-owner-seo'
+|\
+| * 3e28315 2026-11-25 docs: improve luks provisioning installer discovery
+|/
 *   b9c6920 2026-11-19 Merge branch 'fix/linux_luks_configuration_standalone-stack'
 |\
 | * 6b1b201 2026-11-19 docs: describe disposable LUKS installer verification
@@ -78,18 +95,6 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 |\|
 | * 575f8bc 2026-11-19 fix: enforce explicit LUKS format consent
 |/
-*   8233f99 2026-10-25 Merge verified installer documentation
-|\
-| * 137ede2 2026-10-25 docs: document installer lifecycle and standalone support
-* | ca3fe50 2026-10-25 Merge verified standalone lifecycle support
-|\|
-| * 8c198f9 2026-10-25 fix: refresh verified standalone selection support
-* | 94bf9a4 2026-10-25 Merge validated standalone installer support
-|\|
-| * 72cd576 2026-10-25 fix: retain clean cancellation in standalone installer menus
-* | a100cef 2026-10-25 Merge validated standalone installer support
-|\|
-| * fa05a82 2026-10-25 fix: apply validated shared installer lifecycle requests
 ```
 
 ### Verified local improvements
@@ -114,14 +119,13 @@ The prior About description was “(empty)”. Previous topics were empty. Previ
 
 | ID | Penalty | Points | Evidence |
 | --- | --- | --- | --- |
-| None | None | 0 | No confirmed penalty. |
+| None | None | 0 | All measured destinations resolved or had corroborating branch API evidence. There was no confirmed SEO penalty. |
 
 ## Pending user actions
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/linux_luks_configuration push origin master` |
-| Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
+| Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 published asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Linux LUKS Configuration is a LUKS provisioning installer that provides opt-in encryption tools and explicit device confirmation for Ubuntu administrators. |
 
@@ -131,3 +135,4 @@ The prior About description was “(empty)”. Previous topics were empty. Previ
 | --- | --- | --- | --- |
 | 1 | 2026-11-25 | 27.2/100 | Measured public baseline at b9c6920 after the MT Stack release. |
 | 2 | 2026-11-25 | 36.4/100 | Applied GitHub metadata and verified local documentation at 3e28315; GitHub source measured at b9c6920. |
+| 3 | 2026-12-08 | 64.2/100 | Verified the published graph, catalog, README links and repository health. Set and verified the GitHub About start link and two relevant topics. |
