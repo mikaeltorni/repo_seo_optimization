@@ -1,9 +1,9 @@
 # SEO Scorecard — programming_prompts
 
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
-- Round: 12   Date: 2026-11-25   Score: 71.0/100 (57.5/81 raw, 0 penalty)
+- Round: 13   Date: 2026-12-08   Score: 72.2/100 (58.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `9cd7adf7aee4188f4e3d6a47dfdd8e20e8f238e1`. GitHub repository ID `R_kgDOOL21WQ`; visibility public.
+- GitHub default branch: `master` at `5e13d1371123b110cab2effaba2af473e37c14c6`. GitHub repository ID `R_kgDOOL21WQ`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,29 +16,29 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Programming Prompts is a prompt library that provides reusable AI coding-agent prompts and engineering guidance for Codex and Claude Code users. | — |
-| A2 | Topics | 4 | 4 | GitHub returned 14 topics: ai-agents, claude-code, codex, prompts, skills, prompt-engineering, coding-standards, plugins, refactoring, developer-tools, ai-coding-agents, claude-code-plugins, codex-skills, coding-agent-prompts. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
-| A4 | Name fit | 3 | 1.5 | `programming_prompts` describes AI coding-agent prompts. | Keep the descriptive repository name and README entrypoint. |
-| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Rendered H1s (1): Programming Prompts — AI Coding-Agent Prompts. | — |
-| B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
-| B4 | Visual proof | 3 | 3 | The opening includes the project’s source-to-skill flow diagram with descriptive alt text. | — |
-| B5 | Instant start | 2 | 2 | The opening’s three-line anonymous clone and sed quickstart produced the testing skill. This library’s first result is reading the source skill. | — |
-| B6 | Navigation | 2 | 2 | README has 1262 lines and 7 rendered section links. | — |
-| C1 | Required sections | 3 | 3 | Rendered sections include Quickstart, Contents, Repository dependencies, AI coding-agent prompt features, Repository Structure, Installation and usage of AI coding-agent prompts. | — |
-| C2 | Heading semantics | 3 | 3 | Rendered headings: 38 including 1 H1 and 18 H2. | — |
-| C3 | Keyword coverage | 3 | 3 | Measured keyword is 'AI coding-agent prompts'. Rendered H1: Programming Prompts — AI Coding-Agent Prompts. | — |
-| C4 | Runnable examples | 2 | 1 | 12 rendered fenced blocks, 0 untagged. The first-result quickstart passed in a fresh clone. Other commands keep the prerequisites described alongside them. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 2 | 40 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
-| C6 | Positioning | 2 | 2 | Project scope is described in the README. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | 6 question headings rendered in the README. | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README use the same definition: Programming Prompts is a prompt library that provides reusable AI coding-agent prompts and engineering guidance for Codex and Claude Code users. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 16 relevant topics: ai-agents, ai-coding-agents, claude-code, claude-code-plugins, codex, codex-skills, coding-agent-prompts, coding-standards, developer-tools, plugins, prompt-engineering, prompts, refactoring, skills, software-engineering, software-testing. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About homepage points to the verified published README section [quickstart](https://github.com/mikaeltorni/programming_prompts#quickstart). | A standalone canonical distribution would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | GitHub slug and physical directory are both `programming_prompts`. The README title identifies the project and its audience. | — |
+| A5 | Social preview | 3 | 1.5 | GitHub has no custom preview. The published `docs/social-card.png` is 1280 × 640. | Set the reviewed card as the preview. |
+| B1 | H1 | 3 | 3 | The rendered README opens with one H1, Programming Prompts — AI Coding-Agent Prompts. | — |
+| B2 | Value proposition | 3 | 3 | The opening defines the reusable prompt library and names Codex and Claude Code users. | — |
+| B3 | Badges | 2 | 1 | All three activity badge images resolved with yesterday, 87/month and zero issues. The graph and issue pages returned 200. The branch commits web page returned 429 and the branch API returned 200. | Recheck the web destination with a fresh quota. |
+| B4 | Visual proof | 3 | 3 | The published opening has the source-to-skill diagram with descriptive alt text. Its asset returned 200. | — |
+| B5 | Instant start | 2 | 2 | The published clone and sed commands printed the testing skill in a fresh anonymous clone. | — |
+| B6 | Navigation | 2 | 2 | The 1301-line guide has 7 verified navigation anchors. | — |
+| C1 | Required sections | 3 | 3 | The README covers quickstart, prompt features, layout, dependencies, installation, plugin use, direct skills, FAQ and license. | — |
+| C2 | Heading semantics | 3 | 3 | The rendered guide has one H1 and nested H2 and H3 sections. | — |
+| C3 | Keyword coverage | 3 | 3 | The title, installation and feature headings, opening and FAQ use AI coding-agent prompts and related skill terminology. | — |
+| C4 | Runnable examples | 2 | 1 | The README has 13 language-tagged fences. The published clone and testing skill preview passed from fresh state. | Check commands that need an installed environment separately. |
+| C5 | Accessible references | 2 | 1 | 32 of 33 external or file destinations returned HTTP 200 and all 7 internal navigation anchors were verified. The branch commits web page returned 429 while the branch API returned the exact head. | Recheck the web destination with a fresh quota. |
+| C6 | Positioning | 2 | 2 | The guide identifies the source library and explains which components are installed as plugins and direct skills. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | The published README contains 6 question headings in the FAQ. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
-| D4 | Disambiguation | 2 | 2 | GitHub slug and metadata identify AI coding-agent prompts. | — |
-| D5 | Machine-readable metadata | 1 | 1 | Published CITATION.cff matches the README and About definition, canonical repository URL, and MIT license. | — |
-| E1 | License | 3 | 3 | GitHub SPDX MIT. Tracked root legal files: LICENSE.md. | — |
+| D3 | Definitional sentence | 2 | 2 | The same project definition appears in the published README and current About description. | — |
+| D4 | Disambiguation | 2 | 2 | README, About and topics identify a prompt source library for coding agents. | — |
+| D5 | Machine-readable metadata | 1 | 1 | Published CITATION.cff matches About, canonical URL, owner and MIT license. | — |
+| E1 | License | 3 | 3 | GitHub recognizes MIT and publishes LICENSE.md and citation metadata. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
@@ -47,46 +47,49 @@
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
-| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
-| H1 | Own-network cross-links | 3 | 1.5 | The published CLI Setup guide and this library’s Programming Prompts quickstart link to one another. | Link genuinely related public owners where the guides complement each other. |
-| H2 | Directories and lists | 3 | 3 | Fetched live ClaudeAtlas and Awesome Claude Skills listings containing the public project URL. | — |
-| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
-| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD 9cd7adf (2026-11-25, docs: improve public installation discovery) matches origin/master; pushedAt=2026-11-25T09:18:46Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
-| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
-| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and no separately published project artifact was verified. | Evaluate a supported artifact. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No independently published registry metadata was verified for comparison. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and 0 tags. No project release notes were found. | Record notes with a supported release. |
+| G4 | Install parity | 2 | 0 | The published source preview was verified. No separate distribution artifact was available for installation parity. | Verify parity for an approved artifact. |
+| H1 | Own-network cross-links | 3 | 3 | The published hub, CLI Setup, Coding Tools, Prompt Challenge Generator and software-development prompt research guides link to Programming Prompts and are linked from it. | — |
+| H2 | Directories and lists | 3 | 1.5 | The AgentsCLI directory names the canonical project. Its advertised skill path is absent from the published tree. | Verify or correct the directory entry before counting full credit. |
+| H3 | Canonical write-up | 2 | 1 | The MT Stack guide explains the project’s role and links to the canonical repository. | Evaluate a dedicated write-up if needed. |
+| H4 | Profile surfaces | 2 | 1 | The project appears in the public profile pins. The profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD 5e13d13 2026-12-07 Merge branch 'feat/programming_prompts_loader-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:45Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no current project release milestone was verified. | Review cadence on a supported release. |
+| I3 | Triage | 1 | 1 | GitHub shows zero open issue and pull request records. Issues are enabled. | — |
+| I4 | Entry point | 1 | 0 | GitHub shows zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/master.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
 ```
 
 ```text
-* 9cd7adf 2026-11-25 docs: improve public installation discovery
-*   53a7f18 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
+*   5e13d13 2026-12-07 Merge branch 'feat/programming_prompts_loader-pin'
 |\
-| * 03c7afa 2026-11-24 fix: align shared workflow installation metadata
-* | 1f9a75a 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
-|\|
-| * 6aa4927 2026-11-24 docs: explain policy backfill delivery
-* | 87bca0c 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
-|\|
-| * 62fef87 2026-11-24 fix: defer delivery of policy backfills
-* | 19dee41 2026-11-24 Merge branch 'fix/programming_prompts_separate-policy-backfills'
-|\|
-| * 80b7346 2026-11-24 fix: commit policy backfills separately
+| * 9e43f16 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
+| * 25ec17c 2026-12-07 fix(programming_prompts): pin vendored framework ref and sha256-verify downloaded support files
+* |   cb31bfe 2026-12-07 Merge branch 'fix/programming_prompts_canonical-repository-names'
+|\ \
+| |/
+|/|
+| * 6ab8f5d 2026-12-07 docs: use current MT Stack repository names
 |/
-*   5349c50 2026-11-24 Merge external workflow documentation
+*   a2c0ddf 2026-12-07 Merge branch 'feat/programming_prompts_no-transcript-push'
 |\
-| * 46d9d44 2026-11-24 docs: explain where workflow plans are stored
-* | 011ca88 2026-11-24 Merge external workflow plan guidance
+| * 934f8a5 2026-12-07 docs: document global transcript handling
+* | a73df8d 2026-12-07 Merge branch 'feat/programming_prompts_no-transcript-push'
+|\|
+| * 5d97bcf 2026-12-07 feat: prevent pushing session transcripts in global instructions
+|/
+*   6004d22 2026-12-07 Merge branch 'fix/programming_prompts_visible-investigation'
+|\
+| * a0d14ac 2026-12-07 docs(workflow): describe the visible investigation phase
+* | 0e3321f 2026-12-07 Merge branch 'fix/programming_prompts_visible-investigation'
 |\|
 ```
 
@@ -110,7 +113,7 @@ GitHub default at `9cd7adf7a` matches the verified published README and branch g
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| None | None | 0 | Of 33 external or file destinations, 32 returned HTTP 200. GitHub rate-limited the branch history web page. The corresponding API returned the exact branch head. No confirmed broken link. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
@@ -133,3 +136,4 @@ GitHub default at `9cd7adf7a` matches the verified published README and branch g
 | 10 | 2026-09-24 | 73.5/100 | Fresh audit corrected the directory-listing evidence from two live catalogs and refreshed the social-preview and activity evidence; no target-repository files changed. |
 | 11 | 2026-11-25 | 69.8/100 | Rechecked public metadata, exact default-branch graph, rendered links, directory entries, and quickstart. Verified local README improvement at `790b363`. |
 | 12 | 2026-11-25 | 71.0/100 | Verified published README, activity badges, FAQ, relationships and GitHub metadata against the exact delivered revision. |
+| 13 | 2026-12-08 | 72.2/100 | Re-audited the published branch, quickstart, graph, links and health. Set and verified the GitHub About quickstart link and two relevant topics. |
