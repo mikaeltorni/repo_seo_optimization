@@ -115,6 +115,13 @@ The [published README](https://github.com/mikaeltorni/linux_codex_claude_code_tt
 documents lifecycle hooks for all four providers and local Kokoro synthesis. GitHub confirmed the new description and retained the homepage
 and existing topics. The scored round retains its originally measured evidence.
 
+### Local README About alignment
+
+Local commit `c81c137` aligns the rendered README opening with GitHub
+About. Isolated review `ef66a3d` applies to GitHub default head
+`03758f38197b` and changes only `README.md`.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
@@ -139,6 +146,7 @@ and existing topics. The scored round retains its originally measured evidence.
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the isolated README review | Review `ef66a3d` changes only `README.md`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_codex_claude_code_tts_announcements/linux_codex_claude_code_tts_announcements_docs-provider-publication push origin ef66a3d174faedd6fd718192248fb5a295ff4fe7:refs/heads/master`. |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 published asset `docs/social-card.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents. |
