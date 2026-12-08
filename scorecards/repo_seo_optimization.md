@@ -123,6 +123,15 @@ The isolated branch `docs/repo_seo_optimization_seo-publication` at `3520c84`
 contains only `README.md` changes relative to the verified published head.
 The published score remains tied to GitHub's current README.
 
+### Local checker publication review
+
+Review branch `fix/repo_seo_optimization_checker-publication` at `cdc82fe`
+is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It carries the
+registry identity checks and optional public checkout verifier. The outgoing
+commits change `scripts/check_scorecards.py`, `tests/test_check_scorecards.py`,
+and `README.md`. All 21 tests passed on the review branch, along with the
+documented checkout check against all 34 active public repositories.
+
 ## Not applicable
 
 | ID | Reason |
@@ -148,7 +157,7 @@ The published score remains tied to GitHub's current README.
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 
-| Publish the registry identity checker update | Local source fix `4a68f0b` and README commit `736356c` await publication approval. | Recheck published main and review those exact changes before any push. |
+| Publish the isolated checker review | Branch `fix/repo_seo_optimization_checker-publication` awaits publication approval. Verify the base and reviewed paths above. | In the review worktree, inspect `git diff origin/main..HEAD` and publish with `git push origin HEAD:refs/heads/main` after approval. |
 
 ## Round history
 
