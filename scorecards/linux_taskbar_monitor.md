@@ -104,6 +104,15 @@ GitHub master at `e83d82c` contains README commit `57d5c4f`. All 24 rendered des
 Verified with `gh repo view mikaeltorni/linux_taskbar_monitor --json repositoryTopics`.
 The historical round score stays tied to its measured evidence.
 
+### GitHub About link (2026-12-08)
+
+GitHub's homepage field changed from empty to <https://github.com/mikaeltorni/linux_taskbar_monitor#ubuntu-gnome-system-monitor-quickstart>.
+The public page returned HTTP 200 and rendered the quickstart anchor.
+A fresh public clone ran `bash install.sh --list-components` from that
+quickstart and returned the owner catalog. GitHub returned the new homepage
+and the same branch, description and topics. Earlier scores remain tied to
+their measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
