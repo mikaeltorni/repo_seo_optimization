@@ -121,6 +121,14 @@ documents both commit counts and the marker for confirmed public GitHub origins.
 GitHub readback confirmed the description and `repository-visibility` topic. All existing
 topics were retained. The scored round retains its originally measured evidence.
 
+### Git branch topic
+
+The [published README](https://github.com/mikaeltorni/linux_git_folder_counts/blob/392a5864c803fe9503dc2e75334fc85ecf2af6a0/README.md)
+documents a folder badge that counts commits absent from the known primary
+branch tips. GitHub confirmed the added `git-branch` topic alongside the
+existing topics, and owner-scoped search returned the repository. The scored
+round retains its original evidence.
+
 ## Not applicable
 
 | ID | Reason |
