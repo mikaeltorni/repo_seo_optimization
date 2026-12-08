@@ -37,6 +37,7 @@ active_public_repositories:
   - linux_kitty_terminal_description
   - linux_coding_agents_status_bar
   - linux_keyboard_workflows
+  - linux_discord_rich_presence
 
 active_private_repositories:
   - scripts
@@ -462,5 +463,17 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_keyboard_workflows
     scorecard: scorecards/linux_keyboard_workflows.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOWJhyNg
+    name: linux_discord_rich_presence
+    full_name: mikaeltorni/linux_discord_rich_presence
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_discord_rich_presence
+    scorecard: scorecards/linux_discord_rich_presence.md
     continuous_seo_review: true
     rename_history: []

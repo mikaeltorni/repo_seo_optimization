@@ -86,6 +86,7 @@ changes.
 | `linux_kitty_terminal_description` | `master` | `scorecards/linux_kitty_terminal_description.md` |
 | `linux_coding_agents_status_bar` | `master` | `scorecards/linux_coding_agents_status_bar.md` |
 | `linux_keyboard_workflows` | `master` | `scorecards/linux_keyboard_workflows.md` |
+| `linux_discord_rich_presence` | `master` | `scorecards/linux_discord_rich_presence.md` |
 
 ## Active private repositories by explicit request
 
