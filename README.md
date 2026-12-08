@@ -29,6 +29,11 @@ carried the installer framework and TTS announcement histories into the public
 inventory. `pxpipe` and `ARC-AGI-3-Agents` retain their scorecards and history
 outside continuous review.
 
+Browse the [repositories tagged
+`mt-stack` on GitHub](https://github.com/search?q=user%3Amikaeltorni+topic%3Amt-stack+is%3Apublic+fork%3Atrue&type=repositories).
+The [published MT Stack manifest](https://github.com/mikaeltorni/mt_stack/blob/master/repositories.json)
+lists every component by name, GitHub ID, URL, and branch.
+
 Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
 to correlate a renamed repository without losing its scorecard history.
