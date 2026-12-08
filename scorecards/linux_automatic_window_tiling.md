@@ -106,6 +106,13 @@ GitHub topics changed from automatic-window-tiling, gnome, gnome-shell, gnome-sh
 The description and default branch remained the same. The scored round
 records the pre-change baseline.
 
+### Verified local clone and preview (2026-12-08)
+
+Local commit `5fda134` adds the canonical clone, checkout, and read-only
+component catalog commands. The complete preview ran in a fresh clone at
+the measured GitHub head. The existing desktop installation commands remain
+in a separate block. The published B5 measurement uses the GitHub README.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -127,6 +134,7 @@ records the pre-change baseline.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified local quickstart | Commit `5fda134` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_automatic_window_tiling push origin master` |
 | Set the social preview | The prepared card is distinct and visually verified. | Upload `docs/social-card.png` in GitHub Settings → General → Social preview. |
 
 ## Round history
