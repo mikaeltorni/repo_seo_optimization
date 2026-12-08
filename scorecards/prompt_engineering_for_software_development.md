@@ -121,6 +121,12 @@ Exported the published `docs/research-flow.svg` at `1f9367fec10e` as a
 SHA-256 is `489ea54adb3f97387b6e247db6727e29a60045f6b5cd155efd0369bea504198a`. GitHub still reports
 no custom social preview, so the published score is unchanged.
 
+### Python topic follow-up
+
+The [published README](https://github.com/mikaeltorni/prompt_engineering_for_software_development/blob/1f9367fec10e3a347321eefe1782d0e412b2e702/README.md)
+documents installing Python dependencies for the multi-agent research prototype. GitHub readback confirmed the additional `python` topic and all
+previous topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
