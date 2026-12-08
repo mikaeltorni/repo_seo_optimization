@@ -97,6 +97,12 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `9cd7adf7a` matches the verified published README and branch graph. Link audit passed all 40 distinct destinations, including activity badges.
 
+### Python topic follow-up
+
+The [published README](https://github.com/mikaeltorni/programming_prompts/blob/5e13d1371123b110cab2effaba2af473e37c14c6/README.md)
+documents Python policy checks and a pytest suite for the prompt library. GitHub readback confirmed the additional `python` topic and all
+previous topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
