@@ -98,6 +98,16 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 | * a249e6f 2026-11-19 feat: show public repository badges
 ```
 
+### GitHub About and topics (2026-12-08)
+
+- Before topics: none.
+- After topics: bash, file-manager, git, git-status, git-worktree, gnome, linux, nautilus, python, unpushed-commits.
+- Before About: Show unpushed and off-master Git commit counts in GNOME folder views
+- After About: Git folder count badges for GNOME Files show unpushed and off-default-branch commits alongside repository visibility.
+
+Verified with `gh repo view mikaeltorni/linux_git_folder_counts --json description,repositoryTopics`.
+The round score above stays tied to its measured evidence until a complete re-audit.
+
 ## Not applicable
 
 | ID | Reason |
