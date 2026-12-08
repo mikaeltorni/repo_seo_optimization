@@ -114,11 +114,22 @@ The published score remains tied to GitHub's measured revision.
 
 ### Shared installer framework reference
 
-Isolated README review `83113f1` is based on GitHub head `6bc35775ed02`.
+Isolated README review `dae7efc` is based on GitHub head `6bc35775ed02`.
 It links the current public shared framework and retains the MT Stack
 backlink. GitHub rendered the new link, and its destination returned HTTP 200.
 The local default checkout has an existing staged README edit. The review
 remains isolated so the staged and unstaged work stays intact.
+
+### GitHub About follow-up
+
+GitHub now shows the installer scope documented in the published README.
+The description reads:
+
+> Linux Codex and Claude Code Setup installs coding-agent CLIs on Linux, including Codex, Claude Code, Cline, Grok, OpenCode, and Mistral Vibe. It supports selectable Codex sources, isolated accounts, and Programming Prompts plugins.
+
+All 20 existing topics and the homepage were verified after the edit. The
+isolated README review includes the same description. The measured round
+retains its original evidence.
 
 ## Not applicable
 | ID | Reason |
@@ -141,7 +152,7 @@ remains isolated so the staged and unstaged work stays intact.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the framework reference review | README-only review `83113f1` links the canonical framework owner. | After approval, run `git -C /home/mk/projects/.worktrees/linux_codex_claude_code_setup/linux_codex_claude_code_setup_docs-framework-reference push origin 83113f1fd0c67c222996b75bf2b0ed7d6c1e74b8:refs/heads/main`. |
+| Publish the framework reference review | README-only review `dae7efc` links the canonical framework owner. | After approval, run `git -C /home/mk/projects/.worktrees/linux_codex_claude_code_setup/linux_codex_claude_code_setup_docs-framework-reference push origin dae7efc128f4d671c8ef3c2184f4847eb460438f:refs/heads/main`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
