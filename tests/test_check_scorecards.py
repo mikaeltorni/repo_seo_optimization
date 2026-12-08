@@ -302,6 +302,50 @@ class CheckScorecardsTest(unittest.TestCase):
                 self.assertIn(message, result.stdout)
         print(None)
 
+    def test_cli_reconciles_public_github_inventory_by_id(self) -> None:
+        """Check GitHub snapshot drift through the public checker.
+
+        Parameters: self - test case with isolated registry and scorecards.
+        Returns: None.
+        """
+        print(f"self={self}")
+        snapshot = self.root / "github.json"
+        alpha = {
+            "id": "R_alpha", "name": "alpha", "nameWithOwner": "mikaeltorni/alpha",
+            "url": "https://github.com/mikaeltorni/alpha", "defaultBranchRef": {"name": "main"},
+            "isPrivate": False, "isArchived": False, "isFork": False,
+        }
+        renamed = dict(
+            alpha, name="new-alpha", nameWithOwner="mikaeltorni/new-alpha",
+            url="https://github.com/mikaeltorni/new-alpha",
+        )
+        cases = (
+            ([alpha], 0, "OK: GitHub public inventory"),
+            ([renamed], 1, "R_alpha name differs"),
+            ([dict(alpha, nameWithOwner="other/alpha")], 1, "R_alpha full_name differs"),
+            ([dict(alpha, url="https://github.com/mikaeltorni/old-alpha")], 1, "R_alpha canonical_url differs"),
+            ([dict(alpha, defaultBranchRef={"name": "master"})], 1, "R_alpha default_branch differs"),
+            ([dict(alpha, isFork=True)], 1, "R_alpha is_fork differs"),
+            ([dict(alpha, isArchived=True)], 1, "R_alpha archived differs"),
+            ([dict(alpha, isPrivate=True)], 1, "snapshot contains a private repository"),
+            ([dict(alpha, id="R_new")], 1, "unregistered public GitHub ID R_new"),
+            ([alpha, alpha], 1, "duplicate GitHub ID R_alpha"),
+            ([dict(alpha, defaultBranchRef=None)], 1, "R_alpha has invalid defaultBranchRef"),
+            ([], 1, "active public GitHub ID R_alpha is missing"),
+            ({}, 1, "expected a JSON list"),
+        )
+        command = [
+            sys.executable, str(Path(check_scorecards.__file__).resolve()),
+            "--repo-root", str(self.root), "--github-inventory", str(snapshot),
+        ]
+        for data, status, message in cases:
+            with self.subTest(data=data):
+                snapshot.write_text(json.dumps(data), encoding="utf-8")
+                result = subprocess.run(command, capture_output=True, text=True, check=False)
+                self.assertEqual(result.returncode, status, msg=result.stdout + result.stderr)
+                self.assertIn(message, result.stdout)
+        print(None)
+
     def test_parse_registry_reads_entries_and_active_list(self) -> None:
         registry = check_scorecards.parse_registry(self.root / "repositories.yaml")
         self.assertEqual(registry["active"], ["alpha"])
