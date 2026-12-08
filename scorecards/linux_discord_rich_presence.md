@@ -139,6 +139,12 @@ The source review changes `install.sh`, `lib/presence_setup.sh` and
 `tests/acc_checkout.sh`. The documentation-only branch remains independently
 reviewable. Both publication decisions remain pending.
 
+### Agent Command Center discovery topic
+
+The [published README](https://github.com/mikaeltorni/linux_discord_rich_presence/blob/12d493716d5e409da216b67b646fa91eda55959e/README.md)
+links to the canonical Agent Command Center repository and explains how the daemon reads its tracker state. GitHub confirmed `agent-command-center` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
