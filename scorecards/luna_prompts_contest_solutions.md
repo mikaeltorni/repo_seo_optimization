@@ -109,6 +109,10 @@ identifies GPT-4.1 and Kimi K2 as models used in the published contest solutions
 `gpt-4-1`, `kimi-k2` and preservation of all existing topics. The scored round retains its
 originally measured evidence.
 
+### Prompt library topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/luna_prompts_contest_solutions/blob/c21bc9c9568fef4da7985bdd6e4e1e4991dbe229/README.md) documents a reference collection of LunaPrompts contest solutions with model information, test pass rates, and token counts. GitHub lists `prompt-library` alongside all 13 previous topics. GitHub search also returns this project for the `topic:prompt-library` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
