@@ -112,6 +112,14 @@ quickstart and returned the owner catalog. GitHub returned the new homepage
 and the same branch, description and topics. Earlier scores remain tied to
 their measured evidence.
 
+### Local package and quickstart metadata (2026-12-08)
+
+Commit `f291429` aligns the private development package's description,
+keywords, homepage and MIT license with public GitHub metadata. All 35 existing
+Node tests passed. Commit `1e99534` adds the canonical clone, checkout and
+component-catalog commands to the README. A fresh public clone returned the
+catalog using those commands. The changes are merged into local master.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -133,6 +141,7 @@ their measured evidence.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified quickstart and package metadata | Local commits `f291429` and `1e99534` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_taskbar_window_count push origin master` |
 | Set custom social preview | Prepared and visually checked diagram export. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 
 ## Round history
