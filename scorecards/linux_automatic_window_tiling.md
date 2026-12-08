@@ -97,6 +97,15 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub master at `67a2853` contains README commit `e3b4eff`. All 22 rendered destinations resolve and the tracked tiling diagram preview is 1280×640.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_automatic_window_tiling#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from automatic-window-tiling, gnome, gnome-shell, gnome-shell-extension, javascript, keyboard-shortcuts, linux, same-application-tiling, tiling-window-manager, ubuntu, window-management, window-tiling to automatic-window-tiling, gnome, gnome-shell, gnome-shell-extension, javascript, keyboard-shortcuts, linux, multi-monitor, rust, same-application-tiling, tiling-window-manager, ubuntu, window-management, window-tiling.
+The description and default branch remained the same. The scored round
+records the pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
