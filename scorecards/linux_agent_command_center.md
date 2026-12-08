@@ -110,6 +110,14 @@ The earlier round scanned 247 GitHub branch heads with redacted Gitleaks output.
 
 Local `master` contains `ee91ca2` with canonical MT Stack references, a dynamic activity badge block, and the current ACC selector. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
 
+### Verified GitHub homepage (2026-12-08)
+
+GitHub About now links to the [installer preview](https://github.com/mikaeltorni/linux_agent_command_center#inspect-the-coding-agent-installer).
+The field was previously empty. The rendered anchor resolved and a fresh public
+clone returned 18 components using the preview command. GitHub returned the
+same description, topics and branch after the update. Round 7 records the
+pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
