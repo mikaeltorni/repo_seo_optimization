@@ -102,6 +102,14 @@ Exported the published `docs/generation-flow.svg` at `cca1906a4eee` as a
 SHA-256 is `86c323ab73c74711d89fabc6bc719a19118cfd023363ad19e44338a6beb9a40e`. GitHub still reports
 no custom social preview, so the published score is unchanged.
 
+### Prompt generation topic
+
+The [published README](https://github.com/mikaeltorni/FluxImageGenerationAgentSystem/blob/cca1906a4eee6f05e20c845cd6183eaf3c9fa3fd/README.md)
+documents an LLM agent that turns natural-language requests into FLUX image
+prompts. GitHub confirmed the added `prompt-generation` topic and retained
+all existing topics. Owner-scoped search returned this repository for the
+new topic. The scored round retains its original evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
