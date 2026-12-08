@@ -113,6 +113,14 @@ current About description and existing topics. The isolated review at
 `e1efee4` contains only `CITATION.cff` and `README.md` on top of published
 head `b414b3d7c784`. The measured score remains tied to GitHub.
 
+### GitHub platform topics
+
+The [published README](https://github.com/mikaeltorni/linux_active_monitor_placement/blob/b414b3d7c78499aca39f2ccff8217dbf21afe1d2/README.md)
+documents the GNOME Shell extension and a separate X11 helper that uses
+`xrandr`. GitHub confirmed the added `gnome-shell` and `xrandr` topics,
+and owner-scoped repository search returned the project for both.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
