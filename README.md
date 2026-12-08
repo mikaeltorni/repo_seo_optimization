@@ -66,6 +66,14 @@ python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects
 This checks each expected directory and its Git `origin` against the registry
 on disk. Use the GitHub identity check above when reconciling changes on GitHub.
 
+Include `--stack-manifest` to verify every entry in the local MT Stack manifest
+against the registry by GitHub ID. It checks each component's current name,
+source URL, default branch, and public visibility.
+
+```bash
+python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects --stack-manifest /home/mk/projects/mt_stack/repositories.json
+```
+
 ## Operating model
 
 1. Read [AGENTS.md](AGENTS.md) before doing any work.
