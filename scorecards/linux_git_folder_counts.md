@@ -145,7 +145,7 @@ topics were retained. The scored round retains its originally measured evidence.
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | Branch `docs/linux_git_folder_counts_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
+| Publish the isolated documentation review | The current review includes the three verified README badges and the CFF 1.2.0 citation synced to GitHub About in `0f073bb`. It starts from published head `392a5864c803` and changes only `README.md` and `CITATION.cff`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_git_folder_counts/linux_git_folder_counts_docs-seo-publication push origin e6764dbb5a92e8dd11b7d4f757ca8bd31324990a:refs/heads/master`. |
 
 ## Round history
 
