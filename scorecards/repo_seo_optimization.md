@@ -125,25 +125,13 @@ The published score remains tied to GitHub's current README.
 
 ### Local checker publication review
 
-Review branch `fix/repo_seo_optimization_checker-publication` at `e0c0f40`
-is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It carries the
-registry identity checks, public checkout verifier, and MT Stack manifest
-comparison. The outgoing commits change `scripts/check_scorecards.py`,
-`tests/test_check_scorecards.py`, and `README.md`. All 22 tests passed on
-the review branch, along with verification of all 34 active public checkouts
-and the 25 components in the published MT Stack manifest.
-
-### GitHub search verification
-
-The GitHub repository search query `user:mikaeltorni repo_seo_optimization in:name is:public`
-returned only the canonical repository. The owner-scoped query
-`user:mikaeltorni topic:readme-audit is:public` returned it at position
-1 of 1. This measures GitHub search within the
-owner's public repositories.
-
-GitHub metadata confirmed the additional `repository-audit` topic. The first
-search immediately after the change did not return this repository for that
-topic. The existing published score still describes its measured round.
+Review branch `fix/repo_seo_optimization_checker-publication` at `bae5d45`
+is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It checks registry
+identities, physical public checkouts, the MT Stack manifest, and a public
+GitHub inventory snapshot. The outgoing commits change only the checker,
+its tests, and `README.md`. All 23 tests passed on the review branch, along
+with the combined check of 34 verified public GitHub entries and checkout
+paths and the 25 MT Stack components.
 
 ## Not applicable
 
