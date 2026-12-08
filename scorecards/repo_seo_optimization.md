@@ -108,6 +108,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 Verified with `gh repo view mikaeltorni/repo_seo_optimization --json description,repositoryTopics`.
 The round score above stays tied to its measured evidence until a complete re-audit.
 
+### GitHub description verification (2026-12-08)
+
+- Before: GitHub repository SEO scorecards and a Python checker for canonical names, repository topics, README evidence, and audit history.
+- After: GitHub repository SEO scorecards track topics and README evidence, with a Python checker for inventory and score consistency.
+
+Verified with `gh repo view mikaeltorni/repo_seo_optimization --json description`.
+The historical round score stays tied to its measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
