@@ -111,6 +111,16 @@ Local `master` contains `120bc66` with a dynamic activity badge block. The three
 
 The local default branch carries citation commit `a65898d`. Its `CITATION.cff` passed the CFF 1.2.0 schema check and matches the current GitHub About description, canonical repository URL, and existing MIT license. Review branch `docs/linux_git_folder_counts_seo-publication` at `9d6f3c9` contains only the reviewed `README.md` and `CITATION.cff` changes on top of the exact published head. Published points still reflect GitHub.
 
+### GitHub About and topic follow-up
+
+- Previous description: Git folder count badges for GNOME Files show unpushed and off-default-branch commits alongside repository visibility.
+- Current description: Git Folder Counts shows unpushed and off-default-branch Git commits and marks public GitHub repositories with folder badges in GNOME Files.
+
+The [published README](https://github.com/mikaeltorni/linux_git_folder_counts/blob/392a5864c803fe9503dc2e75334fc85ecf2af6a0/README.md)
+documents both commit counts and the marker for confirmed public GitHub origins.
+GitHub readback confirmed the description and `repository-visibility` topic. All existing
+topics were retained. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
