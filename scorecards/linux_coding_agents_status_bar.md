@@ -97,6 +97,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “(empty)”. Previous topics were claude-code, cli, python, status-bar. Previous homepage was empty. Source commit `ab10656` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://github.com/mikaeltorni/claude_code_status_bar/commits/master (inconclusive).
 
+### GitHub homepageUrl verification (2026-12-08)
+
+- Before: https://github.com/mikaeltorni/claude_code_status_bar/blob/master/README.md#installation
+- After: https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/master/README.md#installation
+
+Verified with `gh repo view mikaeltorni/linux_coding_agents_status_bar --json homepageUrl`.
+The historical round score stays tied to its measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
