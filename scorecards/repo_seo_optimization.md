@@ -123,7 +123,7 @@ diverges from the current GitHub default and is retained for history.
 
 ### Local checker publication review
 
-Review branch `fix/repo_seo_optimization_checker-publication` at `c39cc00`
+Review branch `fix/repo_seo_optimization_checker-publication` at `62ae89f`
 is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It checks registry
 identities, physical public checkouts and their effective fetch and push URLs,
 the MT Stack manifest, and a public
@@ -178,6 +178,11 @@ branch without that upstream. It now tracks the matching `origin` ref,
 which already matched GitHub's published SHA. The branch tips, registered
 worktrees, and working files were preserved.
 
+The rename guide now includes the commands for repairing and verifying linked
+worktrees after a physical move. The README commands recovered an isolated
+linked worktree and preserved its uncommitted edit. The checkout move used a
+physical rename.
+
 ## Not applicable
 
 | ID | Reason |
@@ -203,7 +208,7 @@ worktrees, and working files were preserved.
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 
-| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin c39cc00f4c46ad96eed14abd27d53beabb17b9a0:refs/heads/main`. |
+| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin 62ae89f31fa3f57910933442564dae017384a20c:refs/heads/main`. |
 
 ## Round history
 
