@@ -113,6 +113,10 @@ Local commit `be17bc6` adds clone and catalog commands using the canonical
 checkout name. The read-only preview ran from a fresh clone at the measured
 GitHub revision. The README and ownership notes also use the verified current Taskbar Monitor repository name.
 
+### Live topic verification
+
+GitHub lists `linux` among the repository's 15 topics. The published guide documents Ubuntu GNOME workspace rules and navigation on a Linux workstation. The README evidence comes from `e89ff3807ef5e23f332867379d5388b4b0b3406c`. This metadata follow-up leaves the published score and round history intact.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
