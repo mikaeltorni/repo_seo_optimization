@@ -126,6 +126,15 @@ The isolated branch `docs/linux_keyboard_workflows_seo-publication` at `22e3330`
 contains only `README.md` changes relative to the verified published head.
 The published score remains tied to GitHub's current README.
 
+### Local citation and publication review
+
+Local citation commit `08b1bf4` passed the CFF 1.2.0 schema check. Its
+description and canonical URL match GitHub, its keywords are existing project
+topics, and its license matches the published MIT license. The isolated review
+branch `docs/linux_keyboard_workflows_seo-publication` at `3aedf8a` changes only `CITATION.cff`, `README.md`
+relative to the exact published head. The published score still reflects the
+GitHub branch.
+
 ## Not applicable
 
 | ID | Reason |
