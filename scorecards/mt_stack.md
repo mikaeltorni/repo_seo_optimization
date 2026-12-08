@@ -249,6 +249,15 @@ documents the workstation setup and matching CLIs for coding-agent components, i
 
 The scored round retains its originally measured evidence.
 
+### Canonical checkout guidance
+
+Local hub commit `a782083` describes canonical checkout directory names and
+links to the current registry's rename verification guide. The migration note
+distinguishes the public hub from its archived predecessor. The legacy
+status-bar origin found in the linked-install test remains a fixture for
+checkout reuse. Independent review `ae9d84b` is based on GitHub head
+`d23b781371bd` and changes only `MIGRATION.md` and `README.md`.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -273,6 +282,7 @@ The scored round retains its originally measured evidence.
 | Publish the `mt_stack` documentation review | Publish the complete 25-component catalog and citation. The checked GitHub base is `d23b781371bd`. | After approval, run `git -C /home/mk/projects/.worktrees/mt_stack/mt_stack_docs-seo-publication push origin 500713032577faa6b234ff1fa579ee3cf6c27371:refs/heads/master`. |
 | Publish the `linux_active_monitor_placement` documentation review | Publish the backlink and citation for Active Monitor Placement. The checked GitHub base is `b414b3d7c784`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_active_monitor_placement/linux_active_monitor_placement_docs-seo-publication push origin e1efee447a5a25d4d1bda3868acc2e395fad5885:refs/heads/feat/linux_active_monitor_placement_standalone-placement`. |
 | Publish the `linux_monitor_window_hotkeys` documentation review | Publish the backlink and citation for Monitor Window Hotkeys. The checked GitHub base is `dd39668c225b`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_monitor_window_hotkeys/linux_monitor_window_hotkeys_docs-seo-publication push origin a446a2a86d7e423ec85d0bcaf0a33c1d971bf831:refs/heads/feat/super-up-only-tile`. |
+| Publish the independent checkout naming review | The current review covers the migration note and checkout verification guidance. | After approval, run `git -C /home/mk/projects/.worktrees/mt_stack/mt_stack_docs-checkout-naming-review push origin ae9d84b066d99dbe27e3aa4779320be140599070:refs/heads/master`. |
 | Add the final component to the shared topic | `linux_codex_claude_code_setup` already has 20 topics. `cli` and `cli-installer` cover the existing `cli-tools` label. | After approval, run `gh repo edit mikaeltorni/linux_codex_claude_code_setup --remove-topic cli-tools --add-topic mt-stack` and verify the resulting topic set. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |
