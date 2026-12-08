@@ -97,6 +97,24 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “(empty)”. Previous topics were claude-code, cli, python, status-bar. Previous homepage was empty. Source commit `ab10656` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://github.com/mikaeltorni/claude_code_status_bar/commits/master (inconclusive).
 
+### GitHub homepageUrl verification (2026-12-08)
+
+- Before: https://github.com/mikaeltorni/claude_code_status_bar/blob/master/README.md#installation
+- After: https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/master/README.md#installation
+
+Verified with `gh repo view mikaeltorni/linux_coding_agents_status_bar --json homepageUrl`.
+The historical round score stays tied to its measured evidence.
+
+### GitHub About verification (2026-12-08)
+
+- Before: Claude Code Status Bar is a terminal status line toolkit that lets developers configure and preview fields for Claude Code and Codex-based launchers on Ubuntu.
+- After: Linux Coding Agents Status Bar is a terminal status line toolkit that lets developers configure and preview fields for Claude Code and Codex-based launchers on Ubuntu.
+
+GitHub returned the canonical project name. The new description matches the
+published README definition verbatim. Commit `dddcddf` also fixes the local
+README's checkout example. A fresh canonical clone returned the component
+catalog with `bash install.sh --list-components`.
+
 ## Not applicable
 
 | ID | Reason |
@@ -121,7 +139,7 @@ The prior About description was “(empty)”. Previous topics were claude-code,
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/claude_code_status_bar push origin master` |
+| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/linux_coding_agents_status_bar push origin master` |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Claude Code Status Bar is a terminal status line toolkit that lets developers configure and preview fields for Claude Code and Codex-based launchers on Ubuntu. |

@@ -108,6 +108,18 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 Verified with `gh repo view mikaeltorni/repo_seo_optimization --json description,repositoryTopics`.
 The round score above stays tied to its measured evidence until a complete re-audit.
 
+### GitHub description verification (2026-12-08)
+
+- Before: GitHub repository SEO scorecards and a Python checker for canonical names, repository topics, README evidence, and audit history.
+- After: GitHub repository SEO scorecards track topics and README evidence, with a Python checker for inventory and score consistency.
+
+Verified with `gh repo view mikaeltorni/repo_seo_optimization --json description`.
+The historical round score stays tied to its measured evidence.
+
+### Local README verification (2026-12-08)
+
+Local `main` contains `62329a3` with public inventory wording, the explicit checker root form, and a dynamic activity badge block. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
+
 ## Not applicable
 
 | ID | Reason |
@@ -132,7 +144,7 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish canonical README wording | The current GitHub README still calls the repository private. Inspect the complete outgoing history before publishing. | `git push origin main` |
+| Publish the verified local README | Local commit `62329a3` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/repo_seo_optimization push origin main` |
 
 ## Round history
 

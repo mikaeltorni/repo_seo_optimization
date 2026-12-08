@@ -167,6 +167,10 @@ The published score reflects GitHub's revision above.
 Verified with `gh repo view mikaeltorni/mt_stack --json description,repositoryTopics`.
 The round score above stays tied to its measured evidence until a complete re-audit.
 
+### Local README verification (2026-12-08)
+
+Local `master` contains `7bf8cfd` with links to all 25 manifest owners. All nine newly added repository destinations returned HTTP 200. The published score above remains tied to its measured revision.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -188,6 +192,7 @@ The round score above stays tied to its measured evidence until a complete re-au
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified local README | Local commit `7bf8cfd` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/mt_stack push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review topic coverage | GitHub metadata is public. | `gh repo edit mikaeltorni/mt_stack --add-topic bash --add-topic python --add-topic workstation-setup` |
 | Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |

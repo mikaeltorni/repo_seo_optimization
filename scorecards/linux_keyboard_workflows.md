@@ -106,6 +106,10 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 Verified with `gh repo view mikaeltorni/linux_keyboard_workflows --json description,repositoryTopics`.
 The round score above stays tied to its measured evidence until a complete re-audit.
 
+### Local README verification (2026-12-08)
+
+Local `master` contains `3763c06` with canonical MT Stack references and a dynamic activity badge block. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
+
 ## Not applicable
 
 | ID | Reason |
@@ -130,6 +134,7 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
+| Publish the verified local README | Local commit `3763c06` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_keyboard_workflows push origin master` |
 
 ## Round history
 

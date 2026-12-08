@@ -101,6 +101,10 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 Verified with `gh repo view mikaeltorni/linux_discord_rich_presence --json description,repositoryTopics`.
 The round score above stays tied to its measured evidence until a complete re-audit.
 
+### Local README verification (2026-12-08)
+
+Local `master` contains `02a306c` with a dynamic activity badge block and the canonical ACC link from local master. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
+
 ## Not applicable
 
 | ID | Reason |
@@ -125,6 +129,7 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
+| Publish the verified local README | Local commit `02a306c` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_discord_rich_presence push origin master` |
 
 ## Round history
 
