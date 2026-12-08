@@ -33,6 +33,28 @@ Each scorecard is stored as `scorecards/<current-repository-name>.md`. The
 immutable GitHub repository ID in `repositories.yaml` is the identity key used
 to correlate a renamed repository without losing its scorecard history.
 
+## Verify a renamed checkout
+
+Check GitHub's immutable ID before moving a checkout or reusing its scorecard.
+The same ID under a new name is a rename. A different ID identifies a separate
+repository, even when both projects share history. Keep any archive under its
+own name.
+
+For example, from the directory that holds the checkouts:
+
+```bash
+gh repo view mikaeltorni/mt_stack --json id,name,url,isPrivate,isArchived,isFork,defaultBranchRef
+test -d mt_stack && test ! -L mt_stack
+git -C mt_stack remote get-url origin
+```
+
+Compare the GitHub identity and default branch with [the SEO registry](repositories.yaml).
+For an MT Stack component, also check the name, source URL, GitHub ID, and
+branch in the [MT Stack manifest](https://github.com/mikaeltorni/mt_stack/blob/master/repositories.json).
+The physical directory should match GitHub's current name exactly, and
+`origin` should point to the same repository. SSH and HTTPS URLs are both
+valid. Linked Git worktrees can use task-specific directory names.
+
 ## Operating model
 
 1. Read [AGENTS.md](AGENTS.md) before doing any work.
