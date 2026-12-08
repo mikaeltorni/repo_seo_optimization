@@ -187,6 +187,13 @@ The public repository returned HTTP 200 and rendered the quickstart anchor.
 GitHub returned the new homepage and the same description, topics and default
 branch. Round 4 above records the pre-change baseline.
 
+### Local citation metadata (2026-12-08)
+
+Commit `f93a375` adds `CITATION.cff` to local master. It passed validation
+against the official CFF 1.2.0 schema. Its source URL, description and MIT
+license match the public GitHub repository. The shown D5 score still reflects
+the measured GitHub revision.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -208,7 +215,7 @@ branch. Round 4 above records the pre-change baseline.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local README | Local commit `7bf8cfd` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/mt_stack push origin master` |
+| Publish the verified local README and citation | Local commits `7bf8cfd` and `f93a375` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/mt_stack push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
