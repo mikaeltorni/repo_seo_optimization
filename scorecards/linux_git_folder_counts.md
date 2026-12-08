@@ -107,6 +107,10 @@ The round score above stays tied to its measured evidence until a complete re-au
 
 Local `master` contains `120bc66` with a dynamic activity badge block. The three badge images and the issue and activity destinations returned HTTP 200. GitHub's web commit-list endpoint returned HTTP 429; the default branch was verified through the GitHub API. The published score above remains tied to its measured revision.
 
+### Local citation and documentation review
+
+The local default branch carries citation commit `a65898d`. Its `CITATION.cff` passed the CFF 1.2.0 schema check and matches the current GitHub About description, canonical repository URL, and existing MIT license. Review branch `docs/linux_git_folder_counts_seo-publication` at `9d6f3c9` contains only the reviewed `README.md` and `CITATION.cff` changes on top of the exact published head. Published points still reflect GitHub.
+
 ## Not applicable
 
 | ID | Reason |
@@ -131,7 +135,7 @@ Local `master` contains `120bc66` with a dynamic activity badge block. The three
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the isolated README review | The review branch `docs/linux_git_folder_counts_seo-publication` carries only README changes. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
+| Publish the isolated documentation review | Branch `docs/linux_git_folder_counts_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
 
 ## Round history
 
