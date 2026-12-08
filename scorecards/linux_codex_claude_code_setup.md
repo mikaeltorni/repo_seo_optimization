@@ -131,6 +131,10 @@ All 20 existing topics and the homepage were verified after the edit. The
 isolated README review includes the same description. The measured round
 retains its original evidence.
 
+### MT Stack topic verification (2026-12-08)
+
+With owner approval, the CLI installer replaced `cli-tools` with `mt-stack`. GitHub metadata confirms that all 19 other topics, including `cli` and `cli-installer`, were preserved. GitHub repository search returns this project under `topic:mt-stack`.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
