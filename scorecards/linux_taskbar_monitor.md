@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_taskbar_monitor
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
-- Round: 7   Date: 2026-11-25   Score: 64.8/100 (52.5/81 raw, 0 penalty)
+- Round: 8   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `e83d82c8597e44f86bc21f0dcf286ad344588032`. GitHub repository ID `R_kgDOStN3Ow`; visibility public.
+- GitHub default branch: `master` at `1e353bb27fbca96f65690e7009eb3138533d88fb`. GitHub repository ID `R_kgDOStN3Ow`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,80 +16,81 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Linux Taskbar Monitor is an Ubuntu GNOME system monitor installer that adds CPU, memory, disk, network, and GPU metrics to the GNOME panel. | — |
-| A2 | Topics | 4 | 4 | GitHub returned 13 topics: gnome-shell-extension, gpu-monitoring, system-monitor, taskbar, ubuntu, gnome-shell, linux, resource-monitor, system-monitoring, taskbar-monitor, ubuntu-desktop, gnome-panel, system-metrics. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
-| A4 | Name fit | 3 | 3 | `linux_taskbar_monitor` describes Ubuntu GNOME system monitor. | — |
-| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Rendered H1s (1): Linux Taskbar Monitor — Ubuntu GNOME System Monitor. | — |
-| B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
-| B4 | Visual proof | 3 | 3 | Opening README has a real 805×50 GNOME panel screenshot from its project attachment, with descriptive alt text; the image fetched successfully. | — |
-| B5 | Instant start | 2 | 1 | The published opening shows the standalone component query, verified without network downloads. Live metrics and the process popup were previously verified on the Ubuntu X11 VM. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 2 | README has 531 lines and 15 rendered section links. | — |
-| C1 | Required sections | 3 | 3 | Rendered sections include Ubuntu GNOME system monitor quickstart, Contents, Supported platforms, What it installs, Technology Stack, Installation. | — |
-| C2 | Heading semantics | 3 | 3 | Rendered headings: 26 including 1 H1 and 17 H2. | — |
-| C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'Ubuntu GNOME system monitor'. Rendered H1: Linux Taskbar Monitor — Ubuntu GNOME System Monitor. | Use the phrase naturally in the project introduction and relevant guides. |
-| C4 | Runnable examples | 2 | 1 | 8 rendered fenced blocks, 0 untagged. Verification remains limited to listed project checks. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 2 | 24 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
-| C6 | Positioning | 2 | 2 | README identifies upstream Resource Monitor ownership and separately describes the patches, panel behavior and platform support. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | 5 question headings rendered in the README. | — |
+| A1 | About description | 3 | 3 | GitHub About matches the published README definition: Linux Taskbar Monitor is an Ubuntu GNOME system monitor installer that adds CPU, memory, disk, network, and GPU metrics to the GNOME panel. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 15 relevant topics: bash, gnome-panel, gnome-shell, gnome-shell-extension, gpu-monitoring, linux, resource-monitor, rust, system-metrics, system-monitor, system-monitoring, taskbar, taskbar-monitor, ubuntu, ubuntu-desktop. Bash and Rust match the published installer and helper. | — |
+| A3 | Homepage URL | 2 | 1 | The GitHub About link https://github.com/mikaeltorni/linux_taskbar_monitor#ubuntu-gnome-system-monitor-quickstart resolves to the rendered, tested component quickstart. | A separately published release or registry entry would meet the broader criterion. |
+| A4 | Name fit | 3 | 3 | The canonical GitHub name and clone directory describe the taskbar monitor installer. | — |
+| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the existing card as the preview. |
+| B1 | H1 | 3 | 3 | One published H1 reads Linux Taskbar Monitor — Ubuntu GNOME System Monitor. | — |
+| B2 | Value proposition | 3 | 3 | Opening prose explains the CPU, memory, disk, network and GPU metrics before the quickstart. | — |
+| B3 | Badges | 2 | 2 | All three opening activity badges and their destinations returned HTTP 200. SVG labels show yesterday, 21/month and zero open. | — |
+| B4 | Visual proof | 3 | 3 | The opening attachment returned HTTP 200. Its descriptive alt text identifies compact Resource Monitor metrics in the GNOME panel. | — |
+| B5 | Instant start | 2 | 1 | The published component command ran in a clean clone and listed refresh interval and gradient color controls. The published example starts from an existing checkout. | Publish the local three-command clone-and-preview guide. |
+| B6 | Navigation | 2 | 2 | The 551-line README includes contents and 15 verified section anchors. | — |
+| C1 | Required sections | 3 | 3 | The README covers supported platforms, installation, component selection, configuration, troubleshooting FAQs and MIT licensing. | — |
+| C2 | Heading semantics | 3 | 1.5 | Heading levels are consecutive. Most sections indicate their purpose; generic labels such as Extended Features and Technology Stack are less specific. | Use more specific headings when modifying those sections. |
+| C3 | Keyword coverage | 3 | 1.5 | The primary term appears in the H1, first project sentence and quickstart H2. Additional headings and prose cover panel spacing, low-resource flashing and process popups. | Keep reader-facing terms in related task guides. |
+| C4 | Runnable examples | 2 | 1 | All eight fences use language tags. The component query and 177 Rust tests passed from the published clone. Applying live GNOME desktop changes was not exercised. | Verify applied examples in a disposable Ubuntu session. |
+| C5 | Accessible references | 2 | 2 | Ten unique Markdown/image destinations returned HTTP 200, and all 15 section anchors matched. The screenshot has descriptive alt text. | — |
+| C6 | Positioning | 2 | 2 | The README identifies the upstream Resource Monitor extension, Ubuntu/GNOME version support and the patcher's optional configuration. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Five question-shaped FAQ headings cover privileges, supported platforms, component inspection, selection and reconfiguration. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
-| D4 | Disambiguation | 2 | 2 | GitHub slug and metadata identify Ubuntu GNOME system monitor. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No confirmed published package or citation metadata aligned to About. | Align project metadata where the package or manifest supports it. |
-| E1 | License | 3 | 3 | GitHub SPDX MIT. Tracked root legal files: LICENSE.md. | — |
+| D3 | Definitional sentence | 2 | 2 | GitHub About and the published README use the same definition. | — |
+| D4 | Disambiguation | 2 | 2 | The README distinguishes this installer from upstream Resource Monitor, which appeared in the Ubuntu GNOME system monitor search on GNOME Extensions. | — |
+| D5 | Machine-readable metadata | 1 | 0 | Published Cargo metadata describes the installer helper but lacks project links and keywords. The validated canonical fields are on local master. | Publish the verified local helper metadata. |
+| E1 | License | 3 | 3 | GitHub recognizes MIT, the README names it and the published Cargo manifest declares MIT. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
-| E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | GitHub community profile reports 42%. Community files are excluded by owner policy. | — |
 | F1 | Published site | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
-| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
-| H1 | Own-network cross-links | 3 | 1.5 | The published Window Count guide reciprocates this guide’s descriptive Window Count link. The Automatic Window Tiling guide links to Monitor. | Link genuinely related public owners where the guides complement each other. |
-| H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
-| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
-| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD e83d82c (2026-11-25, Merge branch 'docs/linux_taskbar_monitor_mt-stack-seo') matches origin/master; pushedAt=2026-11-25T04:36:20Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
-| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
-| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub returned zero releases or tags. No separately published installer artifact was verified. | Review a supported artifact if requested. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No verified registry or release metadata to compare with About. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero releases and tags, and the published tree has no CHANGELOG. | Prepare release notes after choosing a release. |
+| G4 | Install parity | 2 | 0 | The component catalog ran from source. No independently published artifact was verified. | Verify the release if an artifact is published. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published hub and Linux Taskbar Window Count link reciprocally. Linux Automatic Window Tiling links to Monitor; the Monitor README links to the window-count project and the hub. | Review whether the tiling guide helps monitor users. |
+| H2 | Directories and lists | 3 | 0 | An exact canonical-slug directory search did not establish a qualifying listing. The upstream GNOME Extensions listing belongs to Resource Monitor. | Evaluate relevant installer directories before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | The published README contains the installation guide. No separate canonical write-up was verified. | Evaluate a distinct guide if readers need one. |
+| H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD 1e353bb 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_build-pins' matches origin/master. GitHub pushedAt=2026-12-07T21:24:11Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | No GitHub releases and no published stable-release statement. | Recheck after an approved release. |
+| I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues and zero discussions. | Publishing a pinned quickstart requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/master.
+GitHub's API head matched the fetched origin/master.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   e83d82c 2026-11-25 Merge branch 'docs/linux_taskbar_monitor_mt-stack-seo'
+*   1e353bb 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_build-pins'
 |\
-| * 57d5c4f 2026-11-25 docs: improve GNOME system monitor discovery
+| * 63a8919 2026-12-07 fix(scripts): pin rust:1.99.1-bookworm image in build_rm_monitor.sh
+* |   db12746 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_loader-pin'
+|\ \
+| |/
+|/|
+| * d95cd20 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
+| * 6b5bd26 2026-12-07 fix(linux_taskbar_monitor): pin vendored framework ref and sha256-verify downloaded support files
 |/
-*   fb58321 2026-11-14 Merge obsolete test configuration cleanup
+*   38093d6 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_hub-trust-and-pins'
 |\
-| * 4d10772 2026-11-14 chore: remove empty pytest configuration
-* | ee9f8db 2026-11-14 Merge monitor documentation cleanup
-|\|
-| * 3efba72 2026-11-14 docs: remove obsolete publication note
+| * 0017c22 2026-12-07 fix(linux_taskbar_monitor): make Resource Monitor zip SHA-256 verification mandatory
 |/
-*   df7be93 2026-10-25 Merge verified installer documentation
+*   142c18d 2026-12-07 Merge branch 'fix/linux_taskbar_monitor_flash-scope-dim'
 |\
-| * d99e4f8 2026-10-25 docs: document installer lifecycle and standalone support
-* | ff19898 2026-10-25 Merge verified standalone lifecycle support
-|\|
-| * 1486a59 2026-10-25 fix: refresh verified standalone selection support
-* | a7c239b 2026-10-25 Merge shared monitor lifecycle parsing
-|\|
-| * 096cfac 2026-10-25 fix: route monitor lifecycle through maintained installer parsing
+| * 0ced812 2026-12-07 docs: document disk-only flash scope and --dim-opacity for patch-flash
+| * 3a2c8ef 2026-12-07 fix: flash only the disk free-space readout, raise dim opacity to 128
 |/
+*   7f1d66e 2026-12-03 Merge branch 'feat/linux_taskbar_monitor_low-resource-flash-alerts'
+|\
+| * 7c106c9 2026-12-03 docs: document the low-resource flashing component and patch-flash subcommand
 ```
 
 ### Verified local changes
@@ -137,7 +138,7 @@ catalog using those commands. Both commits are merged into local master.
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| None | None | 0 | All ten Markdown/image destinations and three badges resolved; no penalty was established in this round. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
@@ -155,3 +156,4 @@ catalog using those commands. Both commits are merged into local master.
 | 5 | 2026-10-04 | 57.4/100 | Refreshed published metadata, README links and structure, repository health, registry, and commit-graph evidence; activity badges published on master now earn 2 B3 points. |
 | 6 | 2026-11-25 | 53.1/100 | Recorded live About and 13 relevant topics, refreshed GitHub measurement, and verified local README and preview commit 57d5c4f. |
 | 7 | 2026-11-25 | 64.8/100 | Verified the revised default-branch README, linked quickstart, screenshot-based preview and reciprocal Window Count link. |
+| 8 | 2026-12-08 | 64.2/100 | Re-audited the published branch, homepage, 15 topics, three badges, ten URLs and 177 Rust tests in an isolated clone. |
