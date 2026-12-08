@@ -86,8 +86,8 @@ checkouts.
 python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects
 ```
 
-This checks each expected directory, its Git `origin` fetch URL, and every
-effective push URL against the registry on disk. A configured push URL can
+This checks each expected directory and every effective Git `origin` fetch
+and push URL against the registry on disk. A configured push URL can
 still point to the former repository name after the fetch URL is corrected.
 Use the GitHub identity check above when reconciling changes on GitHub.
 

@@ -399,7 +399,7 @@ def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> li
             problems.append(f"checkouts: {name} is not a Git checkout root")
             continue
         origin = subprocess.run(
-            [git, "-C", str(path), "remote", "get-url", "origin"],
+            [git, "-C", str(path), "remote", "get-url", "--all", "origin"],
             capture_output=True, text=True, check=False,
         )
         canonical_origins = {
@@ -407,7 +407,8 @@ def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> li
             f"git@github.com:{entry['full_name']}",
             f"ssh://git@github.com/{entry['full_name']}",
         }
-        if origin.returncode or origin.stdout.strip().removesuffix(".git") not in canonical_origins:
+        fetch_urls = {url.removesuffix(".git") for url in origin.stdout.splitlines()}
+        if origin.returncode or not fetch_urls or not fetch_urls <= canonical_origins:
             problems.append(f"checkouts: {name} origin does not match {entry['canonical_url']}")
             continue
 

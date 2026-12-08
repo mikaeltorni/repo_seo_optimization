@@ -249,6 +249,23 @@ class CheckScorecardsTest(unittest.TestCase):
         self.assertIn("alpha origin push URL does not match", result.stdout)
 
         subprocess.run(git + ["config", "--unset-all", "remote.origin.pushurl"], check=True)
+        subprocess.run(git + ["config", "--add", "remote.origin.pushurl",
+                              "https://github.com/mikaeltorni/alpha"], check=True)
+        subprocess.run(git + ["config", "--add", "remote.origin.url",
+                              "git@github.com:mikaeltorni/alpha.git"], check=True)
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+
+        stale_url = "https://github.com/mikaeltorni/old-alpha"
+        subprocess.run(git + ["config", "--add", "remote.origin.url", stale_url], check=True)
+        result = subprocess.run(command, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
+        self.assertIn("alpha origin does not match", result.stdout)
+
+        subprocess.run(git + ["config", "--unset-all", "remote.origin.url"], check=True)
+        subprocess.run(git + ["config", "--add", "remote.origin.url",
+                              "https://github.com/mikaeltorni/alpha"], check=True)
+        subprocess.run(git + ["config", "--unset-all", "remote.origin.pushurl"], check=True)
 
         subprocess.run(
             ["git", "-C", str(alpha), "remote", "set-url", "origin", "https://github.com/mikaeltorni/old-alpha"],
