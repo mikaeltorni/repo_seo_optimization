@@ -108,6 +108,33 @@ Diagnostics go to stderr; stdout carries only the report. Set
 `SEO_LOG_LEVEL=DEBUG` for the call trace, or `SEO_LOG_FILE=1` to mirror records
 into `.log/`.
 
+## Frequently asked questions
+
+### Where are the repository scorecards?
+
+Look in [scorecards](scorecards/) for the current GitHub repository name.
+The [registry](repositories.yaml) maps the immutable GitHub ID to that file.
+
+### How do I verify a scorecard change?
+
+Run the checker from the repository root using the [quickstart](#quickstart).
+It checks the registry, rubric arithmetic, and round history.
+
+### What happens when a repository is renamed?
+
+The registry keeps the same GitHub ID, records the previous name, and moves
+the scorecard to the new name with its full round history.
+
+### What does an SEO score measure?
+
+It measures the repository evidence documented in the rubric. Search rankings
+and AI citations need their own checks. See [what a score can establish](#what-a-score-can-establish).
+
+### Does the score include local commits?
+
+A public score uses the published default branch and live GitHub metadata.
+A scorecard can also record a locally verified change awaiting publication.
+
 ## Migration history
 
 The scorecards were originally tracked at `docs/seo-scorecard.md` in the
