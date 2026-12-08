@@ -118,6 +118,10 @@ clone returned 18 components using the preview command. GitHub returned the
 same description, topics and branch after the update. Round 7 records the
 pre-change baseline.
 
+### Verified local discovery update (2026-12-08)
+
+Local commit `46c7aee` adds a complete clone-and-preview example. A fresh public checkout returned 18 components. The existing unstaged README edit was preserved. The published score remains tied to GitHub's measured revision.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -139,7 +143,7 @@ pre-change baseline.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local README | Local commit `ee91ca2` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_agent_command_center push origin master` |
+| Publish the verified local README | Local commits `ee91ca2` and `46c7aee` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_agent_command_center push origin master` |
 | Social preview and pinned entry point | GitHub has no custom social image or pinned quickstart. | Social preview caption: Agent Command Center, a Linux coding-agent workspace. Quickstart draft: Preview the installer components, choose standalone or Mt_stack installation, then run acc sessions list. |
 
 | Release authorization | The repository is public. GitHub still serves zero tags and releases. | Review the 0.1.0 release candidate and CHANGELOG.md when selecting the first release. |
