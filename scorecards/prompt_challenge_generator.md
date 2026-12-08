@@ -108,6 +108,10 @@ documents the four-agent generation workflow and links the companion LunaPrompts
 `multi-agent-systems`, `lunaprompts` and preservation of all existing topics. The scored round retains its
 originally measured evidence.
 
+### CLI topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/prompt_challenge_generator/blob/91fcbe05814281f3e21910ae4ac30c597ba2345a/README.md) documents a Python command-line interface for generating prompt engineering evaluation challenges. GitHub lists `cli` alongside all 15 previous topics. GitHub search also returns this project for the `topic:cli` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
