@@ -100,6 +100,12 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents.”. Previous topics were ai-agents, claude-code, codex, kokoro, text-to-speech, tts, agent-hooks, claude-code-hooks, codex-cli, linux, python, rust, voice-notifications. Previous homepage was empty. Source commit `6b77730` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements/commits/master (inconclusive).
 
+### GitHub hook and platform topics
+
+The [published README](https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements/blob/03758f38197b7932a8ca2a8971b50df0145bd305/README.md)
+documents Cline and Grok lifecycle hooks, the Ubuntu quickstart, and local Kokoro playback. GitHub readback confirmed `cline`, `grok`, `ubuntu`, `coding-agents` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
