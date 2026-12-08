@@ -28,6 +28,8 @@ from __future__ import annotations
 
 import argparse
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 from typing import Any
@@ -357,21 +359,71 @@ def _check_history(name: str, text: str, current_round: int, total: float) -> li
     return []
 
 
-@traced
-def run_checks(root: Path) -> list[str]:
-    """Run every check group against the repository at ``root``.
+def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> list[str]:
+    """Verify active public repository checkout roots and GitHub origins.
 
-    Parameters
-    ----------
-    root:
-        The ``seo_optimization`` repository root.
-
-    Returns
-    -------
-    A flat list of human-readable problems; empty means everything passed.
+    Parameters: checkouts_root - directory containing the checkouts; registry - validated registry.
+    Returns: the checkout problems, or an empty list when all checkouts agree.
     """
+    print(f"checkouts_root={checkouts_root}, registry={registry}", file=sys.stderr)
+    git = shutil.which("git")
+    if git is None:
+        problems = ["checkouts: Git is required for --checkouts-root"]
+        print(problems, file=sys.stderr)
+        return problems
+
+    root = checkouts_root.resolve()
+    problems = []
+    active = set(registry["active_public"])
+    for entry in registry["repositories"]:
+        name = entry["name"]
+        if name not in active:
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", name) or name in {".", ".."}:
+            problems.append(f"checkouts: {name!r} is not a valid GitHub checkout name")
+            continue
+        path = root / name
+        if path.is_symlink():
+            problems.append(f"checkouts: {name} is a symlink")
+            continue
+        if not path.is_dir():
+            problems.append(f"checkouts: {name} checkout is missing at {path}")
+            continue
+
+        checkout = subprocess.run(
+            [git, "-C", str(path), "rev-parse", "--show-toplevel"],
+            capture_output=True, text=True, check=False,
+        )
+        if checkout.returncode or checkout.stdout.rstrip("\n") != str(path):
+            problems.append(f"checkouts: {name} is not a Git checkout root")
+            continue
+        origin = subprocess.run(
+            [git, "-C", str(path), "remote", "get-url", "origin"],
+            capture_output=True, text=True, check=False,
+        )
+        canonical_origins = {
+            entry["canonical_url"],
+            f"git@github.com:{entry['full_name']}",
+            f"ssh://git@github.com/{entry['full_name']}",
+        }
+        if origin.returncode or origin.stdout.strip().removesuffix(".git") not in canonical_origins:
+            problems.append(f"checkouts: {name} origin does not match {entry['canonical_url']}")
+    print(problems, file=sys.stderr)
+    return problems
+
+
+@traced
+def run_checks(root: Path, checkouts_root: Path | None = None) -> list[str]:
+    """Check registry files and optionally verify active public checkouts.
+
+    Parameters: root - SEO repository root; checkouts_root - checkout directory, or None.
+    Returns: a list of check failures, or an empty list on success.
+    """
+    print(f"root={root}, checkouts_root={checkouts_root}", file=sys.stderr)
     registry = parse_registry(root / "repositories.yaml")
     problems = check_registry(root, registry)
+    if checkouts_root is not None and not problems:
+        problems += check_public_checkouts(checkouts_root, registry)
     problems += check_agents_table(root, registry)
     problems += check_agents_private_table(root, registry)
 
@@ -383,21 +435,17 @@ def run_checks(root: Path) -> list[str]:
         problems += check_scorecard(scorecard, entry.get("canonical_url") if entry else None)
 
     log.info("checks finished with %d problem(s)", len(problems))
+    print(problems, file=sys.stderr)
     return problems
 
 
 def main(argv: list[str] | None = None) -> int:
-    """CLI entry point.
+    """Run the requested verification and report its exit status.
 
-    Parameters
-    ----------
-    argv:
-        Argument list, defaulting to ``sys.argv[1:]``.
-
-    Returns
-    -------
-    ``0`` when every check passed, ``1`` otherwise.
+    Parameters: argv - command arguments, or None to read the process arguments.
+    Returns: 0 on success or 1 when a consistency check fails.
     """
+    print(f"argv={argv}", file=sys.stderr)
     parser = argparse.ArgumentParser(description="Verify the SEO registry and scorecards.")
     parser.add_argument(
         "--repo-root",
@@ -405,15 +453,23 @@ def main(argv: list[str] | None = None) -> int:
         default=Path(__file__).resolve().parent.parent,
         help="Path to the seo_optimization repository root (default: this script's repository).",
     )
+    parser.add_argument(
+        "--checkouts-root", type=Path,
+        help="Also check the physical paths and GitHub origins of active public checkouts under this directory.",
+    )
     args = parser.parse_args(argv)
 
-    problems = run_checks(args.repo_root)
+    problems = run_checks(args.repo_root, args.checkouts_root)
     if problems:
         print(f"FAIL: {len(problems)} problem(s)")
         for problem in problems:
             print(f"  - {problem}")
+        print(1, file=sys.stderr)
         return 1
     print("OK: registry, active AGENTS.md tables, and every scorecard are consistent")
+    if args.checkouts_root is not None:
+        print("OK: active public checkout paths and GitHub origins match the registry")
+    print(0, file=sys.stderr)
     return 0
 
 
