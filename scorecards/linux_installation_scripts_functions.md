@@ -129,6 +129,14 @@ The [published README](https://github.com/mikaeltorni/linux_installation_scripts
 documents reusable Python hotkey capture and configuration helpers for Bash installers. GitHub readback confirmed the additional `python` topic and all
 previous topics. The scored round retains its originally measured evidence.
 
+### Installer idempotency topic
+
+The [published README](https://github.com/mikaeltorni/linux_installation_scripts_functions/blob/3f13782f742228dfe242af81909ec938c8552be6/README.md)
+documents its idempotent installer core contract and component reconfiguration.
+GitHub confirmed the added `idempotency` topic alongside the existing topics,
+and owner-scoped search returned the project. The scored round retains its
+original evidence.
+
 ## Not applicable
 
 | ID | Reason |
