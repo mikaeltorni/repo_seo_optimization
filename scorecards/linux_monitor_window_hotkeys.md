@@ -124,6 +124,10 @@ catalog commands before the desktop setup steps. The new preview ran from a
 fresh public clone at the measured GitHub head. The change is merged into
 the local default branch. The published B5 score reflects the GitHub README.
 
+### Live topic verification
+
+GitHub lists `window-management` among the repository's 12 topics. The published guide documents moving the focused window across monitors and tiling it by screen half. The README evidence comes from `dd39668c225b247381a0a2ca70638e422f92b196`. This metadata follow-up leaves the published score and round history intact.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
