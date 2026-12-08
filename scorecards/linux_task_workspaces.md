@@ -127,6 +127,10 @@ state after reboot. GitHub confirmed the added `tmux-session` topic alongside
 the existing topics, and owner-scoped search returned the repository. The
 scored round retains its original evidence.
 
+### Linux platform topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md) describes saving GNOME workspaces and tmux sessions. GitHub metadata showed all 15 previous topics plus `linux` after the addition. GitHub repository search returned this project for `user:mikaeltorni topic:linux is:public fork:true`.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
