@@ -361,7 +361,7 @@ def _check_history(name: str, text: str, current_round: int, total: float) -> li
 
 
 def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> list[str]:
-    """Verify active public repository checkout roots and GitHub origins.
+    """Verify public checkout roots and their effective fetch and push destinations.
 
     Parameters: checkouts_root - directory containing the checkouts; registry - validated registry.
     Returns: the checkout problems, or an empty list when all checkouts agree.
@@ -409,6 +409,15 @@ def check_public_checkouts(checkouts_root: Path, registry: dict[str, Any]) -> li
         }
         if origin.returncode or origin.stdout.strip().removesuffix(".git") not in canonical_origins:
             problems.append(f"checkouts: {name} origin does not match {entry['canonical_url']}")
+            continue
+
+        push_origin = subprocess.run(
+            [git, "-C", str(path), "remote", "get-url", "--push", "--all", "origin"],
+            capture_output=True, text=True, check=False,
+        )
+        push_urls = {url.removesuffix(".git") for url in push_origin.stdout.splitlines()}
+        if push_origin.returncode or not push_urls or not push_urls <= canonical_origins:
+            problems.append(f"checkouts: {name} origin push URL does not match {entry['canonical_url']}")
     print(problems, file=sys.stderr)
     return problems
 
@@ -619,7 +628,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--checkouts-root", type=Path,
-        help="Also check the physical paths and GitHub origins of active public checkouts under this directory.",
+        help="Also check physical paths and effective GitHub fetch and push destinations for active public checkouts.",
     )
     parser.add_argument(
         "--stack-manifest", type=Path,
