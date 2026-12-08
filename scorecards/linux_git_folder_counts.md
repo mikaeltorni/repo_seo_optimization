@@ -133,6 +133,10 @@ round retains its original evidence.
 
 The [published README](https://github.com/mikaeltorni/linux_git_folder_counts/blob/392a5864c803fe9503dc2e75334fc85ecf2af6a0/README.md) documents native GTK 3 and GTK 4 file chooser integrations. GitHub lists `gtk` alongside all 14 previous topics, and the repository appears in GitHub search with the `topic:gtk` filter.
 
+### File chooser topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_git_folder_counts/blob/392a5864c803fe9503dc2e75334fc85ecf2af6a0/README.md) documents Git badges in GTK file choosers and explains when their launcher or a GTK portal is required. GitHub lists `file-chooser` alongside all 15 previous topics. GitHub search also returns this project for the `topic:file-chooser` filter.
+
 ## Not applicable
 
 | ID | Reason |
