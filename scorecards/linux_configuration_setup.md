@@ -132,6 +132,12 @@ The [published README](https://github.com/mikaeltorni/linux_configuration_setup/
 documents the X11 session component and GNOME Shell integration. GitHub readback confirmed `x11`, `gnome-shell` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Installer component selection topic
+
+The [published README](https://github.com/mikaeltorni/linux_configuration_setup/blob/5860ca3f9158d1349b0c3cd92ef8760685f734ab/README.md)
+documents the desktop configuration catalog and selection of individual components such as dark mode or favorites. GitHub confirmed `component-selection` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
