@@ -113,6 +113,14 @@ published title, author, year, institution and persistent URL. The isolated
 `docs/prompt_engineering_for_software_development_seo-publication` review at
 `19d2914` contains only `README.md` and `CITATION.cff` changes.
 
+### Local social preview export
+
+Exported the published `docs/research-flow.svg` at `1f9367fec10e` as a
+1280 × 640 PNG with the project name in the heading. The image is
+89,244 bytes and its heading was legible at 320 × 160. The export's
+SHA-256 is `489ea54adb3f97387b6e247db6727e29a60045f6b5cd155efd0369bea504198a`. GitHub still reports
+no custom social preview, so the published score is unchanged.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -134,7 +142,7 @@ published title, author, year, institution and persistent URL. The isolated
 ## Pending user actions
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Set the custom GitHub social preview | GitHub reports no custom preview. | Export the reviewable opening diagram to a 1280 × 640 PNG and upload it in Settings → General → Social preview. |
+| Set the custom GitHub social preview | GitHub reports no custom preview. | Upload the reviewed `prompt_engineering_for_software_development.png` in Settings → General → Social preview after approval. |
 | Publish directory/profile surfaces where appropriate | External submissions and profile edits require the owner's accounts and approval. The canonical thesis publication is already recorded under H3. | Record each accepted URL and status in this scorecard before counting it. |
 | Publish the isolated thesis documentation review | Publication requires explicit approval. Check that the isolated README and citation review is still based on the published head. | From the review worktree, inspect `git diff origin/main..HEAD` and use `git push origin HEAD:refs/heads/main` after approval. |
 
