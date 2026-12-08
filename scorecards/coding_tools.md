@@ -102,6 +102,13 @@ Exported the published `docs/commit-flow.svg` at `c08481097f32` as a
 SHA-256 is `b39e0a759135f6dc87d9739803e4bb99466dd590385ca011e426a5ba5941b98a`. GitHub still reports
 no custom social preview, so the published score is unchanged.
 
+### GitHub topic follow-up
+
+The [published README](https://github.com/mikaeltorni/coding_tools/blob/c08481097f3264b0500429d6241cc1a7e4726323/README.md)
+documents a fine-tuned Gemma 3 1B model served locally via llama.cpp. GitHub readback confirmed the additional topics
+`gemma-3` and preservation of all existing topics. The scored round retains its
+originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
