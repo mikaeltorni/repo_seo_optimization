@@ -135,6 +135,14 @@ branch `docs/linux_keyboard_workflows_seo-publication` at `3aedf8a` changes only
 relative to the exact published head. The published score still reflects the
 GitHub branch.
 
+### GitHub search verification
+
+The GitHub repository search query `user:mikaeltorni linux_keyboard_workflows in:name is:public`
+returned only the canonical repository. The owner-scoped query
+`user:mikaeltorni topic:git-worktree is:public` returned it at position
+1 of 2. This measures GitHub search within the
+owner's public repositories.
+
 ## Not applicable
 
 | ID | Reason |

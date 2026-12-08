@@ -126,6 +126,14 @@ Local commit `46c7aee` adds a complete clone-and-preview example. A fresh public
 
 GitHub lists `codex-cli` among the repository's 12 topics. The published guide names Codex CLI as a supported session provider. The README evidence comes from `de33025f9eb36a0c125810f4a96ea1f3355a1f2d`. This metadata follow-up leaves the published score and round history intact.
 
+### GitHub search verification
+
+The GitHub repository search query `user:mikaeltorni linux_agent_command_center in:name is:public`
+returned only the canonical repository. The owner-scoped query
+`user:mikaeltorni topic:codex-cli is:public` returned it at position
+5 of 6. This measures GitHub search within the
+owner's public repositories.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |

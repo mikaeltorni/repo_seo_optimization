@@ -133,6 +133,18 @@ comparison. The outgoing commits change `scripts/check_scorecards.py`,
 the review branch, along with verification of all 34 active public checkouts
 and the 25 components in the published MT Stack manifest.
 
+### GitHub search verification
+
+The GitHub repository search query `user:mikaeltorni repo_seo_optimization in:name is:public`
+returned only the canonical repository. The owner-scoped query
+`user:mikaeltorni topic:readme-audit is:public` returned it at position
+1 of 1. This measures GitHub search within the
+owner's public repositories.
+
+GitHub metadata confirmed the additional `repository-audit` topic. The first
+search immediately after the change did not return this repository for that
+topic. The existing published score still describes its measured round.
+
 ## Not applicable
 
 | ID | Reason |
