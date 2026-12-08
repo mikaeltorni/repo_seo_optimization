@@ -127,6 +127,10 @@ The [published README](https://github.com/mikaeltorni/prompt_engineering_for_sof
 documents installing Python dependencies for the multi-agent research prototype. GitHub readback confirmed the additional `python` topic and all
 previous topics. The scored round retains its originally measured evidence.
 
+### LLM evaluation topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/prompt_engineering_for_software_development/blob/1f9367fec10e3a347321eefe1782d0e412b2e702/README.md) documents a promptfoo harness for evaluating prompts in the thesis's multi-agent LLM system and points to instructions for reproducing the evaluations. GitHub lists `llm-evaluation` alongside all 14 previous topics. GitHub search also returns this project for the `topic:llm-evaluation` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
