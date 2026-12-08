@@ -105,6 +105,14 @@ the local default branch. The published B5 score reflects the GitHub README.
 
 GitHub lists `window-management` among the repository's 11 topics. The published guide describes pointer-monitor placement, explicit per-application monitor rules, and moving an existing window. The README evidence comes from `b414b3d7c78499aca39f2ccff8217dbf21afe1d2`. This metadata follow-up leaves the published score and round history intact.
 
+### Local citation and publication review
+
+Local commit `2e7d46a` adds `CITATION.cff`, validated against the CFF 1.2.0
+schema. The citation uses the verified MIT attribution, canonical GitHub URL,
+current About description and existing topics. The isolated review at
+`e1efee4` contains only `CITATION.cff` and `README.md` on top of published
+head `b414b3d7c784`. The measured score remains tied to GitHub.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -126,7 +134,7 @@ GitHub lists `window-management` among the repository's 11 topics. The published
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified MT Stack backlink and quickstart | The reconciled local branch contains the current published head and `3cb6abf`. Review and isolate the approved changes before publishing. | `git -C /home/mk/projects/linux_active_monitor_placement push origin feat/linux_active_monitor_placement_standalone-placement` |
+| Publish the isolated documentation review | The review contains the MT Stack backlink, quickstart and validated citation metadata. | After approval, run `git -C /home/mk/projects/.worktrees/linux_active_monitor_placement/linux_active_monitor_placement_docs-seo-publication push origin e1efee447a5a25d4d1bda3868acc2e395fad5885:refs/heads/feat/linux_active_monitor_placement_standalone-placement`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
