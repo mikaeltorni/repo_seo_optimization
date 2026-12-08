@@ -97,6 +97,12 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `f001842bf` matches the verified published README and branch graph. Link audit passed all 13 distinct destinations, including activity badges.
 
+### GitHub setup topics
+
+The [published README](https://github.com/mikaeltorni/linux_programming_setup/blob/d80f71f2ef76d6643a906646395282dc89a686e0/README.md)
+documents Ubuntu setup and the Cursor skills component that installs assets from Programming Prompts. GitHub confirmed `linux`, `skills` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
