@@ -111,6 +111,15 @@ the measured GitHub head. The existing installation and verification
 commands remain in a separate block. The published B5 measurement uses the
 GitHub README.
 
+### Local citation and publication review
+
+Local citation commit `abbaeb6` passed the CFF 1.2.0 schema check. Its
+description and canonical URL match GitHub, its keywords are existing project
+topics, and its license matches the published MIT license. The isolated review
+branch `docs/linux_installations_setup_seo-publication` at `94a6fe6` changes only `CITATION.cff`
+relative to the exact published head. The published score still reflects the
+GitHub branch.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
