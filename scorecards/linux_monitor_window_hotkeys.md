@@ -105,9 +105,8 @@ GitHub default at `dd39668c2` matches the verified published README and branch g
 
 GitHub's default-branch README at `dd39668c225b247381a0a2ca70638e422f92b196` lacks the hub backlink.
 The local `feat/super-up-only-tile` README at `8337ec1e19ead7c241ca432bc5b361ef5b507b42` contains it.
-The published branch and local branch diverge. A merge preflight found a README
-conflict, so a direct push of the local branch would fail. Reconcile both README
-versions before authorizing publication.
+Local `adadabb7569e43641985a75ca1ff059283949607` now contains both histories and preserves the local README
+and every other file. The hub backlink awaits publication.
 
 ## Not applicable
 | ID | Reason |
@@ -130,6 +129,7 @@ versions before authorizing publication.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified MT Stack backlink | The reconciled local branch contains the current published head. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_monitor_window_hotkeys push origin feat/super-up-only-tile` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
