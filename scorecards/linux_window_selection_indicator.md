@@ -110,6 +110,13 @@ GitHub topics changed from accessibility, focused-window, gnome, gnome-shell-ext
 The description and default branch remained the same. The scored round
 records the pre-change baseline.
 
+### Verified local clone and preview (2026-12-08)
+
+Local commit `5c7eaa3` adds the canonical clone, checkout, and read-only
+component catalog commands. The complete preview ran in a fresh clone at
+the measured GitHub head. The existing desktop installation commands remain
+in a separate block. The published B5 measurement uses the GitHub README.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -131,6 +138,7 @@ records the pre-change baseline.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
+| Publish the verified local quickstart | Commit `5c7eaa3` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_window_selection_indicator push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
