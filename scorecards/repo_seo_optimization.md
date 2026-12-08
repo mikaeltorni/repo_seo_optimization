@@ -125,12 +125,13 @@ The published score remains tied to GitHub's current README.
 
 ### Local checker publication review
 
-Review branch `fix/repo_seo_optimization_checker-publication` at `cdc82fe`
+Review branch `fix/repo_seo_optimization_checker-publication` at `e0c0f40`
 is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It carries the
-registry identity checks and optional public checkout verifier. The outgoing
-commits change `scripts/check_scorecards.py`, `tests/test_check_scorecards.py`,
-and `README.md`. All 21 tests passed on the review branch, along with the
-documented checkout check against all 34 active public repositories.
+registry identity checks, public checkout verifier, and MT Stack manifest
+comparison. The outgoing commits change `scripts/check_scorecards.py`,
+`tests/test_check_scorecards.py`, and `README.md`. All 22 tests passed on
+the review branch, along with verification of all 34 active public checkouts
+and the 25 components in the published MT Stack manifest.
 
 ## Not applicable
 
