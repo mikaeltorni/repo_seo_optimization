@@ -115,6 +115,14 @@ against the official CFF 1.2.0 schema. The source URL, definition, MIT license,
 author credit and keywords match the verified repository metadata. The
 published score remains tied to GitHub's measured revision.
 
+### GitHub About homepage follow-up
+
+The About link now uses the [repository landing page and README heading](https://github.com/mikaeltorni/linux_installation_scripts_functions#bash-installer-component-framework-quickstart).
+The previous link used `https://github.com/mikaeltorni/linux_installation_scripts_functions/blob/master/README.md#bash-installer-component-framework-quickstart`. GitHub rendered the same anchor on
+the canonical landing page and in the README at published head `3f13782f742228dfe242af81909ec938c8552be6`.
+GitHub About readback confirmed the new URL and the existing description and
+topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
