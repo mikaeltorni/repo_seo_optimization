@@ -157,6 +157,16 @@ extensions and all three linked skill components. The new live runner rejects
 a missing Cursor pin. Both profile catalogs and 210 invalid selections passed.
 The published score reflects GitHub's revision above.
 
+### GitHub About and topics (2026-12-08)
+
+- Before topics: codex, desktop-configuration, developer-tools, gnome, gnome-shell, installer, linux, linux-setup, setup-script, ubuntu, workstation.
+- After topics: bash, codex, desktop-configuration, developer-tools, gnome, gnome-shell, installer, linux, linux-setup, python, setup-script, ubuntu, ubuntu-gnome, workstation, workstation-setup.
+- Before About: MT Stack is an Ubuntu GNOME workstation installer that lets users select desktop tools and coding-agent setup from separate Git repositories.
+- After About: MT Stack is an Ubuntu GNOME workstation installer that lets users select desktop tools and coding-agent setup from separate Git repositories.
+
+Verified with `gh repo view mikaeltorni/mt_stack --json description,repositoryTopics`.
+The round score above stays tied to its measured evidence until a complete re-audit.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
