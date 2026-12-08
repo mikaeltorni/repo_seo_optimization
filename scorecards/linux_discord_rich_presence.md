@@ -104,6 +104,15 @@ Local `master` contains `02a306c` with a dynamic activity badge block and the ca
 
 The local default branch carries citation commit `9d55fef`. Its `CITATION.cff` passed the CFF 1.2.0 schema check and matches the current GitHub About description, canonical repository URL, and existing MIT license. Review branch `docs/linux_discord_rich_presence_seo-publication` at `2a4c657` contains only the reviewed `README.md` and `CITATION.cff` changes on top of the exact published head. Published points still reflect GitHub.
 
+### Local reader documentation review
+
+Local README commit `c1fb3ac` adds five reader questions with verified
+internal links. The opening uses the live About definition. The review documents direct setup from the canonical ACC checkout because the published automatic fallback still uses the former directory name. The catalog listed `startup` in a fresh clone.
+
+The isolated branch `docs/linux_discord_rich_presence_seo-publication` at `997fc0c`
+contains only `CITATION.cff`, `README.md` changes relative to the verified published head.
+The published score remains tied to GitHub's current README.
+
 ## Not applicable
 
 | ID | Reason |
