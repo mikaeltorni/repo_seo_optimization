@@ -139,7 +139,7 @@ owner's public repositories.
 The [published README](https://github.com/mikaeltorni/linux_agent_command_center/blob/de33025f9eb36a0c125810f4a96ea1f3355a1f2d/README.md)
 documents launching Cline and OpenCode through project-aware commands. GitHub readback confirmed the additional topics
 `cline`, `opencode` and preservation of all existing topics.
-Search indexing for the full set is still pending. The scored round retains its originally measured evidence.
+The follow-up owner-scoped GitHub search returned the repository for both topics. The scored round retains its originally measured evidence.
 
 ## Not applicable
 | ID | Reason |
