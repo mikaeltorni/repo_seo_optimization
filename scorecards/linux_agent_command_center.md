@@ -147,6 +147,10 @@ The [published README](https://github.com/mikaeltorni/linux_agent_command_center
 identifies the project as the Agent Command Center coding-agent workspace. GitHub confirmed `agent-command-center` alongside the existing topics.
 The scored round retains its originally measured evidence.
 
+### Git worktree topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_agent_command_center/blob/de33025f9eb36a0c125810f4a96ea1f3355a1f2d/README.md) documents how Agent Command Center tracks linked worktree paths, unpushed and behind counts, and the time of the last file change. GitHub lists `git-worktree` alongside all 16 previous topics.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
