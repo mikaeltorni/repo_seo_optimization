@@ -155,7 +155,7 @@ owner's public repositories.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local README | Local commits `ee91ca2` and `46c7aee` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_agent_command_center push origin master` |
+| Publish the isolated documentation review | The isolated review changes README.md only. The review removes links to the old installer repository and builds on published head `de33025f9eb3`. | Inspect the isolated diff with `git -C /home/mk/projects/.worktrees/linux_agent_command_center/linux_agent_command_center_docs-seo-publication diff de33025f9eb3..2648099c0327`. After approval, publish with `git -C /home/mk/projects/.worktrees/linux_agent_command_center/linux_agent_command_center_docs-seo-publication push origin 2648099c0327da1270a5ec2110bf60cb78ef7ce9:refs/heads/master`. |
 | Social preview and pinned entry point | GitHub has no custom social image or pinned quickstart. | Social preview caption: Agent Command Center, a Linux coding-agent workspace. Quickstart draft: Preview the installer components, choose standalone or Mt_stack installation, then run acc sessions list. |
 
 | Release authorization | The repository is public. GitHub still serves zero tags and releases. | Review the 0.1.0 release candidate and CHANGELOG.md when selecting the first release. |
