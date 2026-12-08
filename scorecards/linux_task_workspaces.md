@@ -119,6 +119,14 @@ current About description, and selected live topics. The isolated review
 `00118da` starts from published head `8f21b611c165` and changes `CITATION.cff`.
 The scored round retains its originally measured evidence.
 
+### tmux session topic
+
+The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob/8f21b611c165794e663f5069547a45071787ec5e/README.md)
+documents saving tmux sessions and restoring supported pane output and terminal
+state after reboot. GitHub confirmed the added `tmux-session` topic alongside
+the existing topics, and owner-scoped search returned the repository. The
+scored round retains its original evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
