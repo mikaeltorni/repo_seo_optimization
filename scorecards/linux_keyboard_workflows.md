@@ -96,6 +96,16 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 | * ee49ef2 2026-12-07 fix(review): review consecutive deliveries from one worktree
 ```
 
+### GitHub About and topics (2026-12-08)
+
+- Before topics: none.
+- After topics: command-launcher, desktop-automation, hotkeys, keyboard-shortcuts, linux, notes, python, text-expansion, worktree-review.
+- Before About: Keyboard-first hotkeys, commands, notes and tasks for Linux
+- After About: Keyboard-first hotkeys, text expansion, saved commands, notes, and Git worktree review for Linux desktops.
+
+Verified with `gh repo view mikaeltorni/linux_keyboard_workflows --json description,repositoryTopics`.
+The round score above stays tied to its measured evidence until a complete re-audit.
+
 ## Not applicable
 
 | ID | Reason |

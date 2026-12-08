@@ -98,6 +98,16 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 |\
 ```
 
+### GitHub About and topics (2026-12-08)
+
+- Before topics: none.
+- After topics: documentation, github, github-topics, python, readme, repository-discoverability, repository-management, scorecards, seo.
+- Before About: (empty)
+- After About: GitHub repository SEO scorecards and a Python checker for canonical names, repository topics, README evidence, and audit history.
+
+Verified with `gh repo view mikaeltorni/repo_seo_optimization --json description,repositoryTopics`.
+The round score above stays tied to its measured evidence until a complete re-audit.
+
 ## Not applicable
 
 | ID | Reason |
