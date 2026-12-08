@@ -302,6 +302,45 @@ class CheckScorecardsTest(unittest.TestCase):
                 self.assertIn(message, result.stdout)
         print(None)
 
+    def test_cli_checks_stack_membership_against_reference(self) -> None:
+        """Check exact MT Stack membership without requiring a fixed inventory size.
+
+        Parameters: self - test case with isolated registry and scorecards.
+        Returns: None.
+        """
+        print(f"self={self}")
+        manifest = self.root / "repositories.json"
+        reference = self.root / "published-stack.json"
+        component = {
+            "github_id": "R_alpha", "name": "alpha", "branch": "main",
+            "source": "https://github.com/mikaeltorni/alpha", "visibility": "public",
+        }
+        published_component = dict(component, name="former-alpha")
+        command = [
+            sys.executable, str(Path(check_scorecards.__file__).resolve()),
+            "--repo-root", str(self.root),
+        ]
+        options = ["--stack-manifest", str(manifest), "--stack-reference", str(reference)]
+        cases = (
+            ([component], [published_component], 0, "matches the reference"),
+            ([], [component], 1, "missing GitHub ID R_alpha"),
+            ([component], [], 1, "unexpected GitHub ID R_alpha"),
+            ([component], [component, component], 1, "duplicate GitHub ID R_alpha"),
+            ([component], [{}], 1, "invalid github_id"),
+            ([component], {}, 1, "expected a JSON list"),
+        )
+        for current, expected, status, message in cases:
+            with self.subTest(current=current, reference=expected):
+                manifest.write_text(json.dumps(current), encoding="utf-8")
+                reference.write_text(json.dumps(expected), encoding="utf-8")
+                result = subprocess.run(command + options, capture_output=True, text=True, check=False)
+                self.assertEqual(result.returncode, status, msg=result.stdout + result.stderr)
+                self.assertIn(message, result.stdout)
+        result = subprocess.run(command + options[2:], capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 2, msg=result.stdout + result.stderr)
+        self.assertIn("--stack-reference requires --stack-manifest", result.stderr)
+        print(None)
+
     def test_cli_reconciles_public_github_inventory_by_id(self) -> None:
         """Check GitHub snapshot drift through the public checker.
 
