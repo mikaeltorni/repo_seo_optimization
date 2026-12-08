@@ -49,7 +49,7 @@ the public inventory by being reviewed.
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-12-01 and must be
+continuous SEO review. It was checked against GitHub on 2026-12-08 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -85,6 +85,10 @@ changes.
 | `linux_luks_configuration` | `master` | `scorecards/linux_luks_configuration.md` |
 | `linux_kitty_terminal_description` | `master` | `scorecards/linux_kitty_terminal_description.md` |
 | `linux_coding_agents_status_bar` | `master` | `scorecards/linux_coding_agents_status_bar.md` |
+| `linux_keyboard_workflows` | `master` | `scorecards/linux_keyboard_workflows.md` |
+| `linux_discord_rich_presence` | `master` | `scorecards/linux_discord_rich_presence.md` |
+| `linux_git_folder_counts` | `master` | `scorecards/linux_git_folder_counts.md` |
+| `repo_seo_optimization` | `main` | `scorecards/repo_seo_optimization.md` |
 
 ## Active private repositories by explicit request
 

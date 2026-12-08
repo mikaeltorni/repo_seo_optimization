@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-12-01
+inventory_checked_on: 2026-12-08
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -36,6 +36,10 @@ active_public_repositories:
   - linux_luks_configuration
   - linux_kitty_terminal_description
   - linux_coding_agents_status_bar
+  - linux_keyboard_workflows
+  - linux_discord_rich_presence
+  - linux_git_folder_counts
+  - repo_seo_optimization
 
 active_private_repositories:
   - scripts
@@ -451,3 +455,51 @@ repositories:
     scorecard: scorecards/linux_coding_agents_status_bar.md
     continuous_seo_review: true
     rename_history: [claude_code_status_bar]
+
+  - id: R_kgDOWH7msw
+    name: linux_keyboard_workflows
+    full_name: mikaeltorni/linux_keyboard_workflows
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_keyboard_workflows
+    scorecard: scorecards/linux_keyboard_workflows.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOWJhyNg
+    name: linux_discord_rich_presence
+    full_name: mikaeltorni/linux_discord_rich_presence
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_discord_rich_presence
+    scorecard: scorecards/linux_discord_rich_presence.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOVznghw
+    name: linux_git_folder_counts
+    full_name: mikaeltorni/linux_git_folder_counts
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_git_folder_counts
+    scorecard: scorecards/linux_git_folder_counts.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOUFuCdA
+    name: repo_seo_optimization
+    full_name: mikaeltorni/repo_seo_optimization
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: main
+    canonical_url: https://github.com/mikaeltorni/repo_seo_optimization
+    scorecard: scorecards/repo_seo_optimization.md
+    continuous_seo_review: true
+    rename_history: [seo_optimization]
