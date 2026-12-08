@@ -96,6 +96,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub master at `e83d82c` contains README commit `57d5c4f`. All 24 rendered destinations resolve and the tracked 1280×640 preview uses the published GNOME panel screenshot.
 
+### GitHub topics verification (2026-12-08)
+
+- Before: gnome-panel, gnome-shell, gnome-shell-extension, gpu-monitoring, linux, resource-monitor, system-metrics, system-monitor, system-monitoring, taskbar, taskbar-monitor, ubuntu, ubuntu-desktop
+- After: bash, gnome-panel, gnome-shell, gnome-shell-extension, gpu-monitoring, linux, resource-monitor, rust, system-metrics, system-monitor, system-monitoring, taskbar, taskbar-monitor, ubuntu, ubuntu-desktop
+
+Verified with `gh repo view mikaeltorni/linux_taskbar_monitor --json repositoryTopics`.
+The historical round score stays tied to its measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
