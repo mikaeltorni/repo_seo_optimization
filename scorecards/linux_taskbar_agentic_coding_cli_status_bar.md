@@ -106,6 +106,10 @@ Current About description: Linux Taskbar Agentic Coding CLI Status Bar is a GNOM
 
 The scored round retains its originally measured evidence.
 
+### systemd topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar/blob/a6e43511d585ce7f0a8caa254319e9ed2d0effe6/README.md) documents how the panel monitor runs its Rust rate-limit poller as a systemd user service that starts at login. GitHub lists `systemd` alongside all 18 previous topics. GitHub search also returns this project for the `topic:systemd` filter.
+
 ## Not applicable
 
 | ID | Reason |
