@@ -1,9 +1,9 @@
 # SEO Scorecard — linux_agent_command_center
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_agent_command_center>
-- Round: 6   Date: 2026-12-05   Score: 66.2/100 (49/74 raw, 0 penalty)
+- Round: 7   Date: 2026-12-08   Score: 56.8/100 (48/81 raw, 2 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `544370bf0ea11f6d3af4efd3613d3bba9dad77dd`. GitHub repository ID `R_kgDOSlSPLA`. Visibility private.
+- GitHub default branch: `master` at `de33025f9eb36a0c125810f4a96ea1f3355a1f2d`. GitHub repository ID `R_kgDOSlSPLA`; visibility public.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -16,80 +16,80 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | Authenticated GitHub About and rendered README opening share the same 137-character Linux coding-agent workspace definition. | — |
-| A2 | Topics | 4 | 4 | GitHub shows 11 topics including linux, coding-agent-workspace, python, tmux, codex, claude-code, session-management and terminal-workspace. | — |
-| A3 | Homepage URL | 2 | 0 | The GitHub homepage field is empty; there is no release or eligible registry landing page. | Use the first release as the entry point when available. |
-| A4 | Name fit | 3 | 1.5 | The repository slug matches project naming and the primary command agent-command-center, though the name by itself does not identify tmux or coding agents. | Keep the Linux coding-agent descriptor at the opening. |
-| A5 | Social preview | 3 | 0 | GitHub usesCustomOpenGraphImage=false. | A GitHub Settings social image is needed to earn this criterion. |
-| B1 | H1 | 3 | 3 | Rendered README has one H1, Agent Command Center — Linux coding-agent workspace. | — |
-| B2 | Value proposition | 3 | 3 | The standalone definition appears immediately after the stack attribution, before badges and the feature list. | — |
-| B3 | Badges | 2 | 2 | All three linked badge sources are served from private HEAD. The December 5 snapshot shows last commit 2026-12-05, 1011 commits in 30 days at 67af4b1 and zero open issues at measurement. | Refresh the dated snapshot in a future maintenance round. |
-| B4 | Visual proof | 3 | 3 | GitHub HTML contains the above-the-fold Mermaid session lifecycle with a title and description. It shows launch, tracking and reopening in three steps. | — |
-| B5 | Instant start | 2 | 1 | The opening links to installation and shows the verified component discovery command. The workstation section documents the default setup verified on real Ubuntu GNOME. | Full credit requires the complete install and first-result example near the opening. |
-| B6 | Navigation | 2 | 2 | The 3314-line README begins with working links to installation, usage, configuration, FAQ and the legal files. | — |
-| C1 | Required sections | 3 | 3 | GitHub headings now include the Linux coding-agent workspace feature overview, installation prerequisites, Usage, Configuration, Troubleshooting, Contributing and linked license. | — |
-| C2 | Heading semantics | 3 | 3 | GitHub HTML contains 46 headings including one H1. Source parsing found no skipped levels. | — |
-| C3 | Keyword coverage | 3 | 1.5 | The exact primary phrase is in the H1, first product paragraph and one H2. Natural terms cover tmux sessions, Codex CLI, provider setup, session listing and tracking. | Use the primary term where it clarifies a section. |
-| C4 | Runnable examples | 2 | 1 | Verified standalone discovery, selected stack install and reconfiguration, and the default native workstation install from the source distribution. | The README still includes path examples that need local values, and the native test covers version probes without provider credentials. |
-| C5 | Accessible references | 2 | 1 | 46 distinct rendered hrefs and three accessible badge sources. Relative files and navigation targets exist. Two external links returned 403; private GitHub destinations require authenticated access. | Recheck unauthenticated external access when publishing. |
-| C6 | Positioning | 2 | 2 | README explains who should use ACC and separates tracked sessions, native CLI provisioning and optional Notes integration by owner. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | Five rendered questions answer whether ACC needs Phrase Automation, how to preview setup, who installs provider CLIs, how to reopen sessions and which desktop features are supported. | — |
+| A1 | About description | 3 | 3 | Current GitHub About and the published README use the same definition: Agent Command Center is a Linux coding-agent workspace for launching, tracking, and resuming tmux sessions across projects and providers. | — |
+| A2 | Topics | 4 | 4 | GitHub returned 11 relevant topics: ai-agents, automation, claude-code, codex, coding-agent-workspace, coding-agents, linux, python, session-management, terminal-workspace, tmux. Matches the published platform and implementation. | — |
+| A3 | Homepage URL | 2 | 0 | The public GitHub About homepage field is empty. | Point it to the verified read-only installer preview. |
+| A4 | Name fit | 3 | 1.5 | GitHub and the clean checkout use linux_agent_command_center. The H1 and command examples disambiguate Agent Command Center. | Keep the descriptive H1 and canonical Git path. |
+| A5 | Social preview | 3 | 0 | GitHub usesCustomOpenGraphImage is false. No project social card was found in the published tree. | Prepare and set a reviewed social preview. |
+| B1 | H1 | 3 | 3 | The rendered README has one H1: Agent Command Center — Linux coding-agent workspace. | — |
+| B2 | Value proposition | 3 | 3 | The opening describes Linux coding-agent launch, tracking and resumption before the installation guide. | — |
+| B3 | Badges | 2 | 1 | Three opening badge images and destinations resolved. Last commit and commit-activity badges still display the December 5 snapshot, preceding this default head. | Publish the locally verified current activity block. |
+| B4 | Visual proof | 3 | 3 | The opening README includes a labeled Mermaid flow of launch, tracking and reopening. | — |
+| B5 | Instant start | 2 | 1 | A new unauthenticated clone returned 18 components with bash install.sh --list-components. The published preview starts from an existing checkout. | Make the preview self-contained. |
+| B6 | Navigation | 2 | 2 | The 3418-line README has useful navigation before the main examples. Its 5 distinct internal links match published heading IDs. | — |
+| C1 | Required sections | 3 | 3 | Published sections explain requirements, install options, usage, configuration, FAQ and the MIT license. | — |
+| C2 | Heading semantics | 3 | 1.5 | Rendered Markdown has 46 headings without skipped levels. Generic Usage and Configuration headings give little context. | Improve generic headings when editing those sections. |
+| C3 | Keyword coverage | 3 | 1.5 | The headline, opening definition, and feature headings use Linux coding-agent workspace plus tmux and provider terms. | Keep reader-facing terms in task guides. |
+| C4 | Runnable examples | 2 | 1 | A fresh public clone ran the catalog. The published MT Stack example still uses the retired agent_command_center selection ID. | Publish and verify the corrected example before applying it. |
+| C5 | Accessible references | 2 | 1 | 41 of 45 destinations returned HTTP 200. Two private legacy setup URLs returned 404. Cursor auth and npm webpages returned 403; the pxpipe-proxy registry metadata returned 200. | Publish the corrected legacy references. |
+| C6 | Positioning | 2 | 2 | The README describes project-aware launch and tracked tmux sessions, and identifies the separate CLI setup and optional notes owners. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Five FAQ headings cover standalone installation, preview, provider CLIs, reopening sessions and desktop requirements. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact current GitHub About sentence matches the rendered README and package summary. | — |
-| D4 | Disambiguation | 2 | 2 | The README and About identify Linux, coding agents and tmux explicitly. The current platform and workspace topics reinforce that meaning. | — |
-| D5 | Machine-readable metadata | 1 | 1 | Source package metadata sets the About summary, project URL and six aligned keywords. Parsed the built wheel METADATA to verify the identical summary and keywords. | — |
-| E1 | License | 3 | 3 | GitHub license API returns MIT. The README links LICENSE and the stack DISCLAIMER.md. The built distribution declares License-Expression: MIT and includes both files. | — |
+| D3 | Definitional sentence | 2 | 2 | The same project definition appears in the published README and the GitHub About field. | — |
+| D4 | Disambiguation | 2 | 2 | The H1, About and topics identify a Linux tmux workspace for coding agents. Search surfaced multiple similarly named runners and terminal workspaces. | — |
+| D5 | Machine-readable metadata | 1 | 1 | Published pyproject.toml sets the canonical GitHub URL, exact About description and six aligned workspace/provider keywords. | — |
+| E1 | License | 3 | 3 | GitHub identifies MIT. LICENSE is linked from the README and the published pyproject.toml declares MIT. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
-| E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | GitHub community profile reports 42%. The owner's policy excludes community files. | — |
 | F1 | Published site | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | Authenticated GitHub lists zero releases and no published artifact. uv build produced local source and wheel distributions only. | Use the local source candidate for owner review before publishing. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No published registry or release metadata to compare. The built source candidate metadata agrees with GitHub About. | Check the release page once the source candidate is authorized. |
-| G3 | Releases | 2 | 1 | CHANGELOG.md contains the initial unreleased notes. GitHub serves zero tags and releases. | Set a release version and tag after the owner approves. |
-| G4 | Install parity | 2 | 0 | The local 0.1.0 source archive passed both Ubuntu 24.04 fixture runs and a native GNOME workstation installation with the repaired local dependencies. GitHub has no published release artifact. | Verify the published archive with the released dependencies once available. |
-| H1 | Own-network cross-links | 3 | 0 | Authenticated private ACC links to public mt_stack. Published mt_stack 7f77f94 mentions ACC and shows the workstation command, but ACC is private and automatic dependency staging is in the local hub. | Verify admission and reciprocal links after visibility approval and after the hub changes are released. |
-| H2 | Directories and lists | 3 | N/A | Public promotion would disclose a private repository. | — |
-| H3 | Canonical write-up | 2 | N/A | Public promotion would disclose a private repository. | — |
-| H4 | Profile surfaces | 2 | N/A | Public promotion would disclose a private repository. | — |
-| I1 | Activity | 2 | 2 | HEAD 544370b (2026-12-05, Merge branch chore/agent_command_center_release-readiness) matches origin/master. GitHub pushedAt=2026-12-05T16:45:13Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | Zero GitHub release records. | Date the first release when authorized. |
-| I3 | Triage | 1 | 1 | Authenticated GraphQL reports zero open issues and pull requests; Issues enabled. | — |
-| I4 | Entry point | 1 | 0 | Authenticated GraphQL reports zero pinned issues and Discussions disabled. | Pin a quickstart when public publishing is authorized. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and tags. No separately published artifact from this repository was verified. | Decide whether to publish a release or package. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | There is no verified published package or release from this repository to compare with About. | Verify parity if an artifact is published. |
+| G3 | Releases | 2 | 1 | Published CHANGELOG.md exists and GitHub reports zero releases or tags. | Tag a verified milestone only after owner authorization. |
+| G4 | Install parity | 2 | 0 | The source installer catalog ran from a fresh clone. Independent release installation parity could not be measured. | Verify the artifact if one is published. |
+| H1 | Own-network cross-links | 3 | 1.5 | The published ACC README links to MT Stack and the published hub links to the current ACC name. Broader related-repository coverage was not exhaustively audited. | Keep reciprocal setup links aligned. |
+| H2 | Directories and lists | 3 | 0 | Searches for the exact canonical slug and independent directory listings did not establish a qualifying listing. | Review a relevant directory before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | No separate discoverability write-up with a canonical backlink was verified. The published incident notes do not serve this purpose. | Evaluate an onboarding guide for a distinct reader need. |
+| H4 | Profile surfaces | 2 | 0 | GitHub shows four other profile pins. The profile README API returned 404. | Profile promotion needs the owner’s approval. |
+| I1 | Activity | 2 | 2 | Published HEAD de33025 2026-12-07 Merge branch 'docs/linux_agent_command_center_canonical-readme-references' matches origin/master. GitHub pushedAt=2026-12-07T22:15:48Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub reports zero releases and the README makes no current stable-release claim. | Recheck after an approved release. |
+| I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issues and pull requests. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | Publishing a pinned quickstart requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/master.
+GitHub's API head matched the fetched origin/master.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   544370b 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
+*   de33025 2026-12-07 Merge branch 'docs/linux_agent_command_center_canonical-readme-references'
 |\
-| * 5d390a0 2026-12-05 test: await X11 help overlay window state
+| * c2cf818 2026-12-07 docs(acc): use the canonical repository name
 |/
-*   35a2560 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
+*   829eb6e 2026-12-07 Merge branch 'feat/agent_command_center_acc-pins2'
 |\
-| * b2fee46 2026-12-05 docs: document native ACC workstation prerequisites
-* | 29cbe6c 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
-|\|
-| * 7ee14ce 2026-12-05 test: model Node 22 in Mt_stack release smoke
+| * bed0d24 2026-12-07 fix(acc): restrict NVIDIA proxy bind host to loopback, fail closed
+| * b7a840a 2026-12-07 fix(acc): pin graphify uv tool to graphifyy==0.9.124 and drop default --upgrade
+| * 450f150 2026-12-07 fix(acc): pin kokoro TTS model downloads with sha256 and fail closed
+* |   68ab2cf 2026-12-07 Merge branch 'feat/agent_command_center_loader-pin'
+|\ \
+| * | 8fb18ff 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+| |/
+* |   9212b12 2026-12-07 Merge branch 'fix/agent_command_center_canonical-repository-names'
+|\ \
+| |/
+|/|
+| * 46df9f4 2026-12-07 docs: use current MT Stack repository names
+| * 4a4c4d1 2026-12-07 fix: prefer current checkout paths for ACC workspace helpers
+| * 3b1fa8f 2026-12-07 fix: use canonical ACC and status bar repository references
 |/
-*   0fcdde4 2026-12-05 Merge branch 'fix/agent_command_center_afk-monitor-standby'
-|\
-| * bbfb027 2026-12-05 docs: describe AFK monitor standby
-* | f2a3707 2026-12-05 Merge branch 'fix/agent_command_center_afk-monitor-standby'
-|\|
-| * 87f8c4f 2026-12-05 fix(afk): put monitors in standby after the idle timeout
-|/
-*   5b7f69f 2026-12-05 Merge branch 'chore/agent_command_center_release-readiness'
-|\
-| * 6a0ed61 2026-12-05 docs: explain ACC checkout discovery with Mt_stack
 ```
 
 ### Verified local changes
@@ -122,23 +122,19 @@ Local `master` contains `ee91ca2` with canonical MT Stack references, a dynamic 
 | F3 | Central owner policy excludes independent documentation websites. |
 | F4 | Central owner policy excludes independent documentation websites. |
 | F5 | Central owner policy excludes independent documentation websites. |
-| H2 | Public promotion would disclose a private repository. |
-| H3 | Public promotion would disclose a private repository. |
-| H4 | Public promotion would disclose a private repository. |
 
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| P6 | Broken public references | 2 | The published README links to the now-private installation_scripts repository and DEPENDENCIES.md. Both returned HTTP 404. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
 | Publish the verified local README | Local commit `ee91ca2` awaits publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/linux_agent_command_center push origin master` |
-| Release authorization | ACC is private and GitHub serves zero tags or releases. Selecting a source snapshot and changing visibility are owner decisions. | Suggested first release title: Agent Command Center 0.1.0. Use the tested 0.1.0 candidate and CHANGELOG.md when authorizing the release. |
-| Public hub publication | The local hub contains checkout staging and Node.js routing. Linux CLI Setup has the fresh Codex home fix locally. | Publish both dependency fixes with the ACC release to reproduce the native path from current default branches. |
 | Social preview and pinned entry point | GitHub has no custom social image or pinned quickstart. | Social preview caption: Agent Command Center, a Linux coding-agent workspace. Quickstart draft: Preview the installer components, choose standalone or Mt_stack installation, then run acc sessions list. |
-| Public reach | The published artifact, reciprocal links, and public indexing need a public ACC release. | Verify the public release URL, publish the reciprocal link, and measure discoverability after anonymous access works. |
+
+| Release authorization | The repository is public. GitHub still serves zero tags and releases. | Review the 0.1.0 release candidate and CHANGELOG.md when selecting the first release. |
 
 ## Round history
 | Round | Date | Score | What changed |
@@ -149,3 +145,4 @@ Local `master` contains `ee91ca2` with canonical MT Stack references, a dynamic 
 | 4 | 2026-12-05 | 66.2/100 | Verified private GitHub metadata and rendered README, source package and legal metadata, clean archive smoke and current GitHub release state. |
 | 5 | 2026-12-05 | 66.2/100 | Checked the current private GitHub revision and verified the source archive on both mt_stack revisions after adding adjacent-checkout discovery. The remote release and public visibility are still pending. |
 | 6 | 2026-12-05 | 66.2/100 | Rebuilt and verified the source candidate on Ubuntu GNOME with repaired dependencies. Updated install evidence for the authenticated private default. Publication-dependent criteria remain unchanged. |
+| 7 | 2026-12-08 | 56.8/100 | Re-audited the public canonical name, exact published graph, project metadata, rendered links and a fresh unauthenticated installer catalog. |
