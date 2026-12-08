@@ -127,6 +127,12 @@ The reviewed clone-to-catalog quickstart returned 2 components in a fresh public
 
 GitHub lists `gnome-shell` among the repository's 11 topics. The published guide describes the focused-window outline and the GNOME Shell window stack. The README evidence comes from `7fb406af633bc9384adb3be5b5d5594d60ef4e6b`. This metadata follow-up leaves the published score and round history intact.
 
+### GNOME session topics
+
+The [published README](https://github.com/mikaeltorni/linux_window_selection_indicator/blob/7fb406af633bc9384adb3be5b5d5594d60ef4e6b/README.md)
+documents X11 verification of the outline and how it activates on either session. GitHub readback confirmed `x11`, `wayland` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
