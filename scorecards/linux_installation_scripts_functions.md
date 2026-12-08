@@ -100,6 +100,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 The prior About description was “Linux Installation Scripts Functions is a Bash installer component framework for building terminal menus, selecting setup modules, and packaging offline support.”. Previous topics were bash, cli, installer-framework, tui, ubuntu, component-selection, offline-installation, shell-installer, terminal-menu. Previous homepage was empty. Source commit `270b16b` is on local `master`; score above uses only GitHub-served source and observed public metadata. The local Markdown rendered and includes the dynamic activity badge block and the Ubuntu-verified catalog query. Remaining local reference results: https://github.com/mikaeltorni/linux_installation_scripts_functions/commits/master (inconclusive).
 
+### Verified GitHub discovery metadata (2026-12-08)
+
+The existing verified framework quickstart homepage remains in place. GitHub topics changed from bash, cli, component-selection, installer-framework, offline-installation, shell-installer, terminal-menu, tui, ubuntu to bash, cli, component-selection, installer, installer-framework, linux, offline-installation, shell-installer, terminal-menu, tui, ubuntu.
+
+A fresh public clone listed the expected installer component. GitHub retained
+the description and default branch. The scored round records the pre-change
+baseline.
+
 ## Not applicable
 
 | ID | Reason |
