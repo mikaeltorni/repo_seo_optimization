@@ -114,6 +114,14 @@ The [published README](https://github.com/mikaeltorni/linux_lmstudio_local_agent
 documents the Python menu and model selector alongside the Rust implementation. GitHub readback confirmed the additional `python` topic and all
 previous topics. The scored round retains its originally measured evidence.
 
+### Headless serving topic
+
+The [published README](https://github.com/mikaeltorni/linux_lmstudio_local_agents/blob/6b19faff0819677defdb69f8a5776f39c4f4e51f/README.md)
+documents serving local models through the headless LM Studio service without
+the desktop application. GitHub confirmed the added `headless` topic
+alongside the existing topics, and owner-scoped search returned the project.
+The scored round retains its original evidence.
+
 ## Not applicable
 
 | ID | Reason |
