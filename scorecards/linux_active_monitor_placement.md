@@ -121,6 +121,10 @@ documents the GNOME Shell extension and a separate X11 helper that uses
 and owner-scoped repository search returned the project for both.
 The scored round retains its originally measured evidence.
 
+### Pointer topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_active_monitor_placement/blob/b414b3d7c78499aca39f2ccff8217dbf21afe1d2/README.md) describes opening new windows on the monitor under the pointer and moving existing windows there with the X11 helper. GitHub lists `pointer` alongside all 14 previous topics. GitHub repository search also returns this project for the `topic:pointer` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
