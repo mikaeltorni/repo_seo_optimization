@@ -1,7 +1,7 @@
 # SEO Scorecard — linux_monitor_window_hotkeys
 
 - Canonical URL: <https://github.com/mikaeltorni/linux_monitor_window_hotkeys>
-- Round: 3   Date: 2026-11-25   Score: 55.6/100 (45/81 raw, 0 penalty)
+- Round: 4   Date: 2026-12-08   Score: 56.8/100 (46/81 raw, 0 penalty)
 - Verdict: in progress
 - GitHub default branch: `feat/super-up-only-tile` at `dd39668c225b247381a0a2ca70638e422f92b196`. GitHub repository ID `R_kgDOTaSqkw`; visibility public.
 
@@ -16,56 +16,56 @@
 ## Criteria
 | ID | Criterion | Max | Score | Evidence | Gap / next action |
 | --- | --- | ---: | ---: | --- | --- |
-| A1 | About description | 3 | 3 | GitHub About: Linux Monitor & Window Hotkeys is a GNOME monitor and tiling shortcuts extension for users who move windows between displays, screen halves, and workspaces. | — |
-| A2 | Topics | 4 | 4 | GitHub returned 9 topics: dbus, gnome, gnome-shell-extension, javascript, keyboard-shortcuts, multi-monitor, rust, window-tiling, workspace-management. | — |
-| A3 | Homepage URL | 2 | 0 | GitHub homepage field: empty. | Use a canonical start URL when there is an eligible published release or registry page. |
-| A4 | Name fit | 3 | 1.5 | `linux_monitor_window_hotkeys` describes GNOME monitor and tiling shortcuts. | Keep the descriptive repository name and README entrypoint. |
-| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage=False; repository preview file present=True. | Set a reviewed 1280×640 image in GitHub Settings. |
-| B1 | H1 | 3 | 3 | Rendered H1s (1): Linux Monitor & Window Hotkeys — GNOME monitor and tiling shortcuts. | — |
-| B2 | Value proposition | 3 | 3 | README opening is present. | — |
-| B3 | Badges | 2 | 2 | Published README has all three activity badge kinds. | — |
-| B4 | Visual proof | 3 | 0 | No observed above-the-fold project visual. | Use a real screenshot or documented use-case diagram. |
-| B5 | Instant start | 2 | 1 | Published opening includes the component catalog command. The public command and selection export passed in isolated state. Desktop or authenticated runtime tests are recorded separately where available. | Add a short verified setup example near the top. |
-| B6 | Navigation | 2 | 2 | README has 225 lines and 4 rendered section links. | — |
-| C1 | Required sections | 3 | 1.5 | Rendered sections include Quick start, Repository dependencies, Install, Component contract, Tests, Layout. | Keep features, installation, usage, settings, troubleshooting, contributing and licensing findable. |
-| C2 | Heading semantics | 3 | 1.5 | Rendered headings: 15 including 1 H1 and 8 H2. | Fix unclear headings and preserve existing anchors. |
-| C3 | Keyword coverage | 3 | 1.5 | Measured keyword is 'GNOME monitor and tiling shortcuts'. Rendered H1: Linux Monitor & Window Hotkeys — GNOME monitor and tiling shortcuts. | Use the phrase naturally in the project introduction and relevant guides. |
-| C4 | Runnable examples | 2 | 1 | 6 rendered fenced blocks, 0 untagged. The checked component discovery and JSON export run against the corresponding installer. Legacy examples keep their owner-specific prerequisites. | Keep candidate commands runnable and document their prerequisites. |
-| C5 | Accessible references | 2 | 2 | 14 rendered links. Confirmed inaccessible to the intended reader: none. Inconclusive: none. | — |
-| C6 | Positioning | 2 | 2 | Project scope is described in the README. | — |
-| D1 | Question-shaped FAQ | 3 | 3 | 5 question headings rendered in the README. | — |
+| A1 | About description | 3 | 3 | Current GitHub About and published README opening use the same definition: Linux Monitor & Window Hotkeys is a GNOME monitor and tiling shortcuts extension for users who move windows between displays, screen halves, and workspaces. | — |
+| A2 | Topics | 4 | 4 | GitHub lists 11 relevant topics: dbus, gnome, gnome-shell-extension, javascript, keyboard-shortcuts, linux, multi-monitor, rust, ubuntu, window-tiling, workspace-management. JavaScript and Ubuntu describe the extension and tested platform. | — |
+| A3 | Homepage URL | 2 | 1 | GitHub About points to <https://github.com/mikaeltorni/linux_monitor_window_hotkeys#quick-start>. The rendered anchor resolves and its catalog command ran from a fresh clone. | A published independent release or registry entry would meet the broader criterion. |
+| A4 | Name fit | 3 | 1.5 | The GitHub slug and physical clone use linux_monitor_window_hotkeys; the README title supplies the GNOME context. | Keep canonical source paths and the descriptive title. |
+| A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
+| B1 | H1 | 3 | 3 | The README opens with one H1, Linux Monitor & Window Hotkeys — GNOME monitor and tiling shortcuts. | — |
+| B2 | Value proposition | 3 | 3 | The first prose sentence describes moving focused windows, tiling screen halves, and workspace send-mode and identifies the GNOME audience. | — |
+| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read november, 3/month and zero open. | — |
+| B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
+| B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
+| B6 | Navigation | 2 | 2 | The 225-line guide has a navigation row and 4 verified internal links. | — |
+| C1 | Required sections | 3 | 1.5 | Published setup, verification, FAQ and licensing are documented. Configuration and troubleshooting are covered only partly. | Expand guidance for relevant failure cases. |
+| C2 | Heading semantics | 3 | 1.5 | The heading levels are consecutive. Install and Quick start are generic captions. | Keep stable anchors where useful. |
+| C3 | Keyword coverage | 3 | 1.5 | The exact primary phrase appears in the title, opening and FAQ heading. A second task-specific H2 does not use it. | Use project-specific wording in useful sections. |
+| C4 | Runnable examples | 2 | 1 | All 6 fenced blocks use language tags. The component query passed in a new public clone. Desktop-changing commands were not applied. | Verify desktop application separately. |
+| C5 | Accessible references | 2 | 2 | All 10 external or relative-file destinations returned HTTP 200. All 4 rendered internal anchors resolved. | — |
+| C6 | Positioning | 2 | 2 | The README distinguishes moving focused windows, tiling screen halves, and workspace send-mode from the workflows of adjacent window tools. | — |
+| D1 | Question-shaped FAQ | 3 | 3 | Five question-shaped FAQ headings describe user-facing behavior, installation verification and related setup. | — |
 | D2 | llms.txt | 2 | N/A | Central owner policy excludes llms.txt. | — |
-| D3 | Definitional sentence | 2 | 2 | Exact About definition occurs in the rendered README. | — |
-| D4 | Disambiguation | 2 | 2 | GitHub slug and metadata identify GNOME monitor and tiling shortcuts. | — |
-| D5 | Machine-readable metadata | 1 | 0 | No confirmed published package or citation metadata aligned to About. | Align project metadata where the package or manifest supports it. |
-| E1 | License | 3 | 3 | GitHub SPDX MIT. Tracked root legal files: LICENSE.md. | — |
+| D3 | Definitional sentence | 2 | 2 | The published README and About share the project definition. | — |
+| D4 | Disambiguation | 2 | 2 | The README and topics describe moving focused windows, tiling screen halves, and workspace send-mode on GNOME. Current searches surfaced other window placement or tiling projects, with different command surfaces. | — |
+| D5 | Machine-readable metadata | 1 | 0 | No published citation metadata or whole-project package description with aligned keywords was verified. | Add canonical project metadata where appropriate. |
+| E1 | License | 3 | 3 | GitHub recognizes MIT, the published README links the root license, and the license returned HTTP 200. | — |
 | E2 | Community files | 2 | N/A | Owner policy excludes public community and contribution files. | — |
 | E3 | Templates | 2 | N/A | Owner policy excludes public community and contribution files. | — |
-| E4 | Community Standards | 3 | N/A | Owner policy excludes public community and contribution files. | — |
+| E4 | Community Standards | 3 | N/A | GitHub community profile reports 42%. Owner policy excludes public community files. | — |
 | F1 | Published site | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F2 | Titles and descriptions | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F3 | Share cards | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F4 | Crawlability | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
 | F5 | Structured data | 2 | N/A | Central owner policy excludes independent documentation websites. | — |
-| G1 | Published artifact | 3 | 0 | GitHub released artifacts: 0. No separate eligible fork/product artifact was verified. | Assess a source release only with a supported distribution and owner approval. |
-| G2 | Registry metadata mirrors the repo | 3 | 0 | No separately verified artifact metadata to compare with GitHub About. | Check description and support links if an artifact is adopted. |
-| G3 | Releases | 2 | 0 | GitHub output: 0 release records and 0 tag records in the measured page. | Prepare release notes for a supported milestone. |
-| G4 | Install parity | 2 | 0 | No independent published artifact was available for a parity run. | Verify a release end to end once approved. |
-| H1 | Own-network cross-links | 3 | 1.5 | Verified reciprocal public README references with linux_hotkey_setup, linux_hotkey_window_tools, linux_workspaces_setup. | Link genuinely related public owners where the guides complement each other. |
-| H2 | Directories and lists | 3 | 0 | No relevant listing or reviewed submissions were recorded. | Draft only relevant submissions under an in-scope directory’s rules. |
-| H3 | Canonical write-up | 2 | 0 | No canonical project write-up outside the README was verified. | Prepare a guide for a distinct reader need if publication is authorized. |
-| H4 | Profile surfaces | 2 | 0 | No confirmed owner-profile placement was recorded. | Record profile evidence if the owner selects this for promotion. |
-| I1 | Activity | 2 | 2 | HEAD dd39668 (2026-11-25, docs: improve public installation discovery) matches origin/feat/super-up-only-tile; pushedAt=2026-11-25T09:19:11Z. See graph below. | — |
-| I2 | Release cadence | 1 | 0 | GitHub shows 0 releases; no verified current stable milestone. | Evaluate cadence on an approved release. |
-| I3 | Triage | 1 | 1 | Open issue/PR records: 0; Issues enabled=True. | — |
-| I4 | Entry point | 1 | 0 | Pinned issues: 0; Discussions enabled=False. | A pinned quickstart requires an explicit external publication decision. |
+| G1 | Published artifact | 3 | 0 | GitHub reports zero releases and tags. No separately published extension artifact was verified. | Assess a supported artifact if requested. |
+| G2 | Registry metadata mirrors the repo | 3 | 0 | No canonical registry or release metadata was verified for comparison. | Verify metadata parity if an artifact is published. |
+| G3 | Releases | 2 | 0 | GitHub reports zero tags and releases. No changelog was found in the published tree. | Prepare notes if a release is selected. |
+| G4 | Install parity | 2 | 0 | The source catalog was verified. No independent distribution artifact was available for installation parity. | Verify parity on an approved release. |
+| H1 | Own-network cross-links | 3 | 1.5 | Published Workspaces Setup, Hotkey Setup and Hotkey Window Tools link back to this README. The hub backlink is local. | Publish the verified hub backlink after approval. |
+| H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
+| H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
+| H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
+| I1 | Activity | 2 | 2 | Published HEAD dd39668 2026-11-25 docs: improve public installation discovery matches origin/feat/super-up-only-tile. GitHub pushedAt=2026-12-07T22:15:45Z. See graph below. | — |
+| I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
+| I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
+| I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-Matched the authenticated GitHub API commit and fetched origin/feat/super-up-only-tile.
+The GitHub API head matches the fetched remote-tracking ref.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/feat/super-up-only-tile
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/feat/super-up-only-tile'
 ```
 
 ```text
@@ -133,7 +133,7 @@ The default branch and description remained the same.
 ## Penalties
 | ID | Penalty | Points | Evidence |
 | --- | --- | ---: | --- |
-| None | None | 0 | No confirmed penalty instance in the measured checkout. |
+| None | None | 0 | All 10 external or file destinations and all three activity badges resolved. No penalty was established in this round. |
 
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
@@ -148,3 +148,4 @@ The default branch and description remained the same.
 | 1 | 2026-11-25 | 27.0/100 | Measured authenticated GitHub default branch `fdb053f` and verified local release documentation at `babc9c3`. |
 | 2 | 2026-11-25 | 25.9/100 | Reconfirmed public branch, live About and 9 topics, rendered README links, and the local public-discovery update `38d99df5`. |
 | 3 | 2026-11-25 | 55.6/100 | Verified published README, activity badges, FAQ, relationships and GitHub metadata against the exact delivered revision. |
+| 4 | 2026-12-08 | 56.8/100 | Re-audited the published branch, live homepage and topics, activity badges, links, FAQ and anonymous component catalog. |
