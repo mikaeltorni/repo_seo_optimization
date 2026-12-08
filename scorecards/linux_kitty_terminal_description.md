@@ -107,6 +107,12 @@ The [published README](https://github.com/mikaeltorni/linux_kitty_terminal_descr
 documents the Ubuntu quickstart and Kitty prompt titles from Claude Code and Codex hooks. GitHub readback confirmed `ubuntu`, `coding-agents` alongside
 the existing topics. The scored round retains its originally measured evidence.
 
+### Agent Command Center discovery topic
+
+The [published README](https://github.com/mikaeltorni/linux_kitty_terminal_description/blob/da8792a58f5ed769d036ca356a7515428e3022f2/README.md)
+documents the optional Agent Command Center tracker integration for Codex prompt titles and the standalone Claude Code hook. GitHub confirmed `agent-command-center` alongside the existing topics.
+The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
