@@ -129,6 +129,14 @@ returned only the canonical repository. The owner-scoped query
 1 of 1. This measures GitHub search within the
 owner's public repositories.
 
+### GitHub About homepage follow-up
+
+The About link now uses the [repository landing page and README heading](https://github.com/mikaeltorni/linux_coding_agents_status_bar#installation).
+The previous link used `https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/master/README.md#installation`. GitHub rendered the same anchor on
+the canonical landing page and in the README at published head `9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f`.
+GitHub About readback confirmed the new URL and the existing description and
+topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
