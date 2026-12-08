@@ -206,8 +206,8 @@ citation validates against CFF 1.2.0 and matches its current About description.
 | Repository | Isolated review branch | Head | Outgoing paths |
 | --- | --- | --- | --- |
 | MT Stack | `docs/mt_stack_seo-publication` | `e37d8f9` | `README.md`, `CITATION.cff` |
-| Active Monitor Placement | `docs/linux_active_monitor_placement_seo-publication` | `297252b` | `README.md` |
-| Monitor Window Hotkeys | `docs/linux_monitor_window_hotkeys_seo-publication` | `a220127` | `README.md` |
+| Active Monitor Placement | `docs/linux_active_monitor_placement_seo-publication` | `e1efee4` | `README.md`, `CITATION.cff` |
+| Monitor Window Hotkeys | `docs/linux_monitor_window_hotkeys_seo-publication` | `a446a2a` | `README.md`, `CITATION.cff` |
 
 This supplemental review records local proposals. The published score remains
 tied to the measured GitHub branch.
