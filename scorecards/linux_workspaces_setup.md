@@ -98,6 +98,15 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `80192db61` matches the verified published README and branch graph. Link audit passed all 14 distinct destinations, including activity badges.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_workspaces_setup#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from desktop-automation, gnome, gsettings, hotkeys, javascript, multi-monitor, rust, ubuntu, window-management, window-rules, workspace-management, workspaces to desktop-automation, gnome, gsettings, hotkeys, javascript, multi-monitor, rust, ubuntu, window-management, window-rules, workspace-management, workspace-navigation, workspace-rules, workspaces.
+The description and default branch remained the same. Round 4 records the
+pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
