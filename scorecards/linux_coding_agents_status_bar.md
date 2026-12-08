@@ -160,6 +160,10 @@ About. Isolated review `efa712c` applies to GitHub default head
 The review also corrects the former checkout name in the clone example and project path examples. All seven catalog entries were returned from a fresh checkout of the reviewed tree.
 The scored round retains its originally measured evidence.
 
+### Linux platform topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_coding_agents_status_bar/blob/9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f/README.md) describes configuring terminal status lines on Ubuntu. GitHub metadata showed all 15 previous topics plus `linux` after the addition. GitHub repository search returned this project for `user:mikaeltorni topic:linux is:public fork:true`.
+
 ## Not applicable
 
 | ID | Reason |
