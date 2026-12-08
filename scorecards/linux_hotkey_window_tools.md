@@ -126,6 +126,10 @@ GitHub retained the existing topics and added `pointer`. Owner-scoped
 search returned this project and Window Selection Indicator for the topic.
 The scored round retains its original evidence.
 
+### xdotool topic verification (2026-12-08)
+
+The [published README](https://github.com/mikaeltorni/linux_hotkey_window_tools/blob/f63463a6c761ea8d4513f633ae4acc156308e46c/README.md) documents how the X11 Kitty launcher uses `xdotool` when available to detect the new window and trigger the sort shortcut. GitHub lists `xdotool` alongside all 15 previous topics. GitHub search also returns this project for the `topic:xdotool` filter.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
