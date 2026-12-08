@@ -102,6 +102,13 @@ Exported the published `docs/reference-flow.svg` at `c21bc9c9568f` as a
 SHA-256 is `4b1c9f852b82b5037adb20485c4f18f9e9c4d6636181ad50ba284cdc06ff30b6`. GitHub still reports
 no custom social preview, so the published score is unchanged.
 
+### GitHub topic follow-up
+
+The [published README](https://github.com/mikaeltorni/luna_prompts_contest_solutions/blob/c21bc9c9568fef4da7985bdd6e4e1e4991dbe229/README.md)
+identifies GPT-4.1 and Kimi K2 as models used in the published contest solutions. GitHub readback confirmed the additional topics
+`gpt-4-1`, `kimi-k2` and preservation of all existing topics. The scored round retains its
+originally measured evidence.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
