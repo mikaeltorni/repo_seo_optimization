@@ -117,6 +117,12 @@ component catalog commands. The complete preview ran in a fresh clone at
 the measured GitHub head. The existing desktop installation commands remain
 in a separate block. The published B5 measurement uses the GitHub README.
 
+### Local citation and documentation review
+
+The local default branch carries citation commit `cf24b69`. Its `CITATION.cff` passed the CFF 1.2.0 schema check and matches the current GitHub About description, canonical repository URL, and existing MIT license. Review branch `docs/linux_window_selection_indicator_seo-publication` at `0bc1d39` contains only the reviewed `README.md` and `CITATION.cff` changes on top of the exact published head. Published points still reflect GitHub.
+
+The reviewed clone-to-catalog quickstart returned 2 components in a fresh public clone.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -138,7 +144,7 @@ in a separate block. The published B5 measurement uses the GitHub README.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local quickstart | Commit `5c7eaa3` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_window_selection_indicator push origin master` |
+| Publish the isolated documentation review | Branch `docs/linux_window_selection_indicator_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
