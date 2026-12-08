@@ -109,6 +109,15 @@ The public installer fixture checked missing and reordered pins, a failed
 write, reconfigure and removal. Local README commit `0c5262f` documents
 those commands.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_configuration_setup#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from autostart, bash, dconf, desktop-configuration, gnome, gsettings, kitty-terminal, themes, tmux, ubuntu to autostart, bash, dconf, desktop-configuration, gnome, gnome-desktop, gsettings, kitty-terminal, linux, themes, tmux, ubuntu.
+The description and default branch remained the same. The scored round
+records the pre-change baseline.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
