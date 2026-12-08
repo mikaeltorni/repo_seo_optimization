@@ -108,6 +108,15 @@ The local `feat/super-up-only-tile` README at `8337ec1e19ead7c241ca432bc5b361ef5
 Local `adadabb7569e43641985a75ca1ff059283949607` now contains both histories and preserves the local README
 and every other file. The hub backlink awaits publication.
 
+### Verified GitHub quickstart and topics (2026-12-08)
+
+The homepage changed from empty to <https://github.com/mikaeltorni/linux_monitor_window_hotkeys#quick-start>. The rendered quickstart anchor
+resolved and a fresh public checkout listed the documented component.
+
+GitHub topics changed from dbus, gnome, gnome-shell-extension, javascript, keyboard-shortcuts, multi-monitor, rust, window-tiling, workspace-management to dbus, gnome, gnome-shell-extension, javascript, keyboard-shortcuts, linux, multi-monitor, rust, ubuntu, window-tiling, workspace-management.
+The published README records verification on Ubuntu 24.04.5 with GNOME 46.
+The default branch and description remained the same.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
