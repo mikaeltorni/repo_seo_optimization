@@ -194,6 +194,24 @@ against the official CFF 1.2.0 schema. Its source URL, description and MIT
 license match the public GitHub repository. The shown D5 score still reflects
 the measured GitHub revision.
 
+### Reciprocal link publication review
+
+At published hub head `d23b781371bdc2350beb034929e34d2a62d51e88`, the hub README links to 16 of 25 component
+repositories. Twenty-three component READMEs link to the hub, for 16 reciprocal
+pairs. The reviewed hub README and the two component README patches give 25
+reciprocal pairs when checked against the exact published owner READMEs. The two
+component clone-and-catalog commands passed from fresh checkouts. The hub's
+citation validates against CFF 1.2.0 and matches its current About description.
+
+| Repository | Isolated review branch | Head | Outgoing paths |
+| --- | --- | --- | --- |
+| MT Stack | `docs/mt_stack_seo-publication` | `e37d8f9` | `README.md`, `CITATION.cff` |
+| Active Monitor Placement | `docs/linux_active_monitor_placement_seo-publication` | `297252b` | `README.md` |
+| Monitor Window Hotkeys | `docs/linux_monitor_window_hotkeys_seo-publication` | `a220127` | `README.md` |
+
+This supplemental review records local proposals. The published score remains
+tied to the measured GitHub branch.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
@@ -215,7 +233,7 @@ the measured GitHub revision.
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local README and citation | Local commits `7bf8cfd` and `f93a375` await publication authorization. Review outgoing commits before pushing. | `git -C /home/mk/projects/mt_stack push origin master` |
+| Publish the three isolated documentation reviews | Explicit authorization is required. Verify each base and outgoing path against the review above. | From the respective review worktrees: `git push origin HEAD:refs/heads/master`, `git push origin HEAD:refs/heads/feat/linux_active_monitor_placement_standalone-placement`, and `git push origin HEAD:refs/heads/feat/super-up-only-tile`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
