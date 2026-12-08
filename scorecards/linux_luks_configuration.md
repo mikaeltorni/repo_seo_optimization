@@ -110,6 +110,12 @@ branch `docs/linux_luks_configuration_seo-publication` at `36c45f3` changes only
 relative to the exact published head. The published score still reflects the
 GitHub branch.
 
+### GitHub feature topics
+
+The [published README](https://github.com/mikaeltorni/linux_luks_configuration/blob/968d9b670e0facbc842c29d9cc82da2204b83a9c/README.md)
+documents LUKS2 volumes and persistent crypttab entries. GitHub readback confirmed `luks2`, `crypttab` alongside
+the existing topics. The scored round retains its originally measured evidence.
+
 ## Not applicable
 
 | ID | Reason |
