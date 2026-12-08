@@ -78,6 +78,14 @@ git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s'
 
 GitHub default at `b414b3d7c` matches the verified published README and branch graph. Link audit passed all 13 distinct destinations, including activity badges.
 
+### MT Stack backlink verification (2026-12-08)
+
+GitHub's default-branch README at `b414b3d7c78499aca39f2ccff8217dbf21afe1d2` lacks the hub backlink.
+The local `feat/linux_active_monitor_placement_standalone-placement` README at `e04e708bbc762dc1909383e87dbe278309f19553` contains it.
+The published branch and local branch diverge. A merge preflight found a README
+conflict, so a direct push of the local branch would fail. Reconcile both README
+versions before authorizing publication.
+
 ## Not applicable
 | ID | Reason |
 | --- | --- |
