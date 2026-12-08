@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-12-01
+inventory_checked_on: 2026-12-08
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -36,6 +36,7 @@ active_public_repositories:
   - linux_luks_configuration
   - linux_kitty_terminal_description
   - linux_coding_agents_status_bar
+  - linux_keyboard_workflows
 
 active_private_repositories:
   - scripts
@@ -451,3 +452,15 @@ repositories:
     scorecard: scorecards/linux_coding_agents_status_bar.md
     continuous_seo_review: true
     rename_history: [claude_code_status_bar]
+
+  - id: R_kgDOWH7msw
+    name: linux_keyboard_workflows
+    full_name: mikaeltorni/linux_keyboard_workflows
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_keyboard_workflows
+    scorecard: scorecards/linux_keyboard_workflows.md
+    continuous_seo_review: true
+    rename_history: []
