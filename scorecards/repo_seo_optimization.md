@@ -125,13 +125,19 @@ The published score remains tied to GitHub's current README.
 
 ### Local checker publication review
 
-Review branch `fix/repo_seo_optimization_checker-publication` at `bae5d45`
+Review branch `fix/repo_seo_optimization_checker-publication` at `3fdd785`
 is based on the exact GitHub default head `9150aa589c69e57895cf83fbcab0aa09540551a7`. It checks registry
 identities, physical public checkouts, the MT Stack manifest, and a public
 GitHub inventory snapshot. The outgoing commits change only the checker,
-its tests, and `README.md`. All 23 tests passed on the review branch, along
+its tests, `README.md`, and `CITATION.cff`. All 23 tests passed on the review branch, along
 with the combined check of 34 verified public GitHub entries and checkout
 paths and the 25 MT Stack components.
+
+
+Local commit `a0e0ef9` adds CFF 1.2.0 metadata for the registry. It matches
+the published GitHub author, canonical URL, About description, and selected
+topics. The file omits a license field because the repository has no declared
+license. Schema validation passed. The published score remains tied to GitHub.
 
 ### GitHub topic search
 
@@ -165,7 +171,7 @@ The scored round retains its original evidence and measured head.
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 
-| Publish the isolated checker review | Branch `fix/repo_seo_optimization_checker-publication` awaits publication approval. Verify the base and reviewed paths above. | In the review worktree, inspect `git diff origin/main..HEAD` and publish with `git push origin HEAD:refs/heads/main` after approval. |
+| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin 3fdd7851f693c13252e39792187651224006b156:refs/heads/main`. |
 
 ## Round history
 
