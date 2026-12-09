@@ -2,15 +2,15 @@
 
 This repository is part of [Mt_stack](https://github.com/mikaeltorni/mt_stack), a collection of independent Linux setup projects.
 
-[![Last commit](https://img.shields.io/github/last-commit/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/commits/master)
 [![Commit activity](https://img.shields.io/github/commit-activity/m/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/graphs/commit-activity)
 [![Issues](https://img.shields.io/github/issues/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/issues)
 
 GitHub repository SEO scorecards track topics and README evidence, with a Python checker for inventory and score consistency.
 
-The registry tracks Mikael Törni's public repositories and explicitly opted-in private repositories. The scorecards are deliberately kept out of the front-facing
-project repositories so those repositories remain focused on their actual
-software, prompts, research, or examples.
+The registry covers repositories that are public on Mikael Törni's GitHub
+or are listed in the MT Stack manifest. Scorecards live here alongside the
+SEO audit evidence.
 
 ## Quickstart
 
@@ -24,12 +24,9 @@ python3 scripts/check_scorecards.py
 
 ## Current inventory
 
-`repositories.yaml` records the current public inventory, the date it was
-checked against GitHub, and the private repositories the owner has opted into
-continuous review. The seven-owner MT Stack release added five scorecards and
-carried the installer framework and TTS announcement histories into the public
-inventory. `pxpipe` and `ARC-AGI-3-Agents` retain their scorecards and history
-outside continuous review.
+`repositories.yaml` records the verified inventory and which repositories
+receive continuous review. Private MT Stack components require the owner's
+approval for continuous review.
 
 Browse the [repositories tagged
 `mt-stack` on GitHub](https://github.com/search?q=user%3Amikaeltorni+topic%3Amt-stack+is%3Apublic+fork%3Atrue&type=repositories).
@@ -140,9 +137,10 @@ individual repositories on GitHub before reconciling changes.
 1. Read [AGENTS.md](AGENTS.md) before doing any work.
 2. Re-discover `mikaeltorni`'s public repositories from GitHub before editing the
    inventory; do not trust a stale local list.
-3. Reconcile `repositories.yaml` by immutable repository ID. Add new public
-   repositories, correlate renames, and retain scorecards for repositories that
-   become private, archived, or unavailable.
+3. Reconcile `repositories.yaml` by immutable repository ID against GitHub
+   and the MT Stack manifest. Keep scorecards and related documentation only
+   for repositories that meet either eligibility criterion. Archived public
+   repositories keep their scorecards and exit continuous review.
 4. Audit each active repository using the shared GitHub SEO rubric and record
    fresh evidence in its scorecard.
 5. Improve one repository at a time in a task worktree, verify the result, and
@@ -170,7 +168,7 @@ Evaluate AI answers with the same exact-query and cited-URL record. Improve
 the README, About description, topics, and truthful links when a result is
 unclear; do not invent activity or keyword-stuff to chase a score.
 
-Private audits measure the GitHub branch using authenticated access. A
+Audits for private MT Stack components use authenticated GitHub access. A
 scorecard records the measured commit and any local release work so maintainers
 can tell which changes GitHub serves. Visibility changes belong to the owner.
 
