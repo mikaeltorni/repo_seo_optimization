@@ -1,5 +1,7 @@
 # repo_seo_optimization — Repository SEO Scorecards
 
+This repository is part of [Mt_stack](https://github.com/mikaeltorni/mt_stack), a collection of independent Linux setup projects.
+
 [![Last commit](https://img.shields.io/github/last-commit/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/commits/main)
 [![Commit activity](https://img.shields.io/github/commit-activity/m/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/graphs/commit-activity)
 [![Issues](https://img.shields.io/github/issues/mikaeltorni/repo_seo_optimization)](https://github.com/mikaeltorni/repo_seo_optimization/issues)
