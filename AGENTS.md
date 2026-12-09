@@ -16,7 +16,10 @@ gh repo list mikaeltorni --visibility public --limit 1000 \
 For every result, use the immutable GitHub `id` as the identity key and verify
 the current name, full name, URL, visibility, archived state, fork state, and
 default branch with `gh repo view`. Compare that result with
-`repositories.yaml` and reconcile it before any SEO work:
+`repositories.yaml` and reconcile it before any SEO work. Repository-specific SEO material belongs
+here only if the repository is public on the owner's GitHub or is a component of
+MT Stack. Verify MT Stack membership by GitHub ID against its current
+`repositories.json`.
 
 - A new, non-archived public repository is added to `repositories.yaml`, added
   to `active_public_repositories`, and receives a correctly named scorecard.
@@ -24,32 +27,28 @@ default branch with `gh repo view`. Compare that result with
   slug. Update `name`, `full_name`, URL, default branch, and scorecard path as
   needed, while recording the prior name/path in `rename_history` and retaining
   the existing scorecard history.
-- A repository that becomes private or archived is treated as inactive in
-  exactly the same way: remove it from `active_public_repositories` and the
-  active repository table, and mark it inactive in the registry. Retain its
-  scorecard and complete history in this repository; never delete the
-  scorecard.
-- A repository that is temporarily unavailable is also removed from
-  `active_public_repositories` and marked inactive in the registry; retain its
-  scorecard and history.
-- A repository that returns to the public, non-archived inventory, including an
-  unarchived repository, is reactivated by the same immutable `id` and its
-  retained scorecard is resumed.
-- A repository must not be removed merely because its name changed. Do not
-  rename, change visibility, archive, or delete a GitHub repository yourself.
+- A public repository that becomes archived is removed from the active list
+  and table and marked inactive in the registry. Retain its scorecard.
+- A repository that becomes private and is outside MT Stack is removed from
+  the registry, scorecards, and related documentation and evidence. A private
+  MT Stack component remains eligible and requires explicit owner approval
+  for continuous review.
+- If GitHub is temporarily unavailable, verify eligibility when access returns
+  before removing repository material. Suspend review until then.
+- Reactivate an eligible repository by immutable ID when it resumes continuous
+  review. Recover earlier scorecard history from Git if needed.
+- Correlate renames by immutable ID. Visibility, archival, and repository
+  deletion are owner actions.
 
-After reconciliation, report additions, renames, deactivations, and
-reactivations in the relevant registry commit. The combined
+Report inventory changes in the reconciliation commit. The combined
 `active_public_repositories` and `active_private_repositories` lists identify
-the repositories that need continuous SEO review. Private repositories enter
-that workflow only by explicit owner request; they do not become public or join
-the public inventory by being reviewed.
+the repositories that receive continuous SEO review.
 
 ## Active public repositories at initialization
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-12-08 and must be
+continuous SEO review. It was checked against GitHub on 2026-12-09 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -59,7 +58,7 @@ changes.
 | `FluxImageGenerationAgentSystem` | `master` | `scorecards/FluxImageGenerationAgentSystem.md` |
 | `linux_taskbar_window_count` | `master` | `scorecards/linux_taskbar_window_count.md` |
 | `linux_automatic_window_tiling` | `master` | `scorecards/linux_automatic_window_tiling.md` |
-| `linux_codex_claude_code_setup` | `main` | `scorecards/linux_codex_claude_code_setup.md` |
+| `linux_codex_claude_code_setup` | `master` | `scorecards/linux_codex_claude_code_setup.md` |
 | `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `coding_tools` | `master` | `scorecards/coding_tools.md` |
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
@@ -69,11 +68,11 @@ changes.
 | `linux_taskbar_monitor` | `master` | `scorecards/linux_taskbar_monitor.md` |
 | `linux_installations_setup` | `master` | `scorecards/linux_installations_setup.md` |
 | `linux_configuration_setup` | `master` | `scorecards/linux_configuration_setup.md` |
-| `linux_task_workspaces` | `main` | `scorecards/linux_task_workspaces.md` |
-| `linux_active_monitor_placement` | `feat/linux_active_monitor_placement_standalone-placement` | `scorecards/linux_active_monitor_placement.md` |
-| `linux_monitor_window_hotkeys` | `feat/super-up-only-tile` | `scorecards/linux_monitor_window_hotkeys.md` |
+| `linux_task_workspaces` | `master` | `scorecards/linux_task_workspaces.md` |
+| `linux_active_monitor_placement` | `master` | `scorecards/linux_active_monitor_placement.md` |
+| `linux_monitor_window_hotkeys` | `master` | `scorecards/linux_monitor_window_hotkeys.md` |
 | `linux_hotkey_setup` | `master` | `scorecards/linux_hotkey_setup.md` |
-| `linux_workspaces_setup` | `main` | `scorecards/linux_workspaces_setup.md` |
+| `linux_workspaces_setup` | `master` | `scorecards/linux_workspaces_setup.md` |
 | `linux_hotkey_window_tools` | `master` | `scorecards/linux_hotkey_window_tools.md` |
 | `linux_programming_setup` | `master` | `scorecards/linux_programming_setup.md` |
 | `linux_window_selection_indicator` | `master` | `scorecards/linux_window_selection_indicator.md` |
@@ -88,28 +87,16 @@ changes.
 | `linux_keyboard_workflows` | `master` | `scorecards/linux_keyboard_workflows.md` |
 | `linux_discord_rich_presence` | `master` | `scorecards/linux_discord_rich_presence.md` |
 | `linux_git_folder_counts` | `master` | `scorecards/linux_git_folder_counts.md` |
-| `repo_seo_optimization` | `main` | `scorecards/repo_seo_optimization.md` |
+| `repo_seo_optimization` | `master` | `scorecards/repo_seo_optimization.md` |
 
 ## Active private repositories by explicit request
 
 This table mirrors `active_private_repositories` in `repositories.yaml`.
-Private repositories receive continuous SEO review only after an explicit
-owner request. It was checked against GitHub on 2026-11-25.
+Private MT Stack components require explicit owner approval for continuous
+SEO review.
 
 | Repository | Default branch | Scorecard |
 | --- | --- | --- |
-| `scripts` | `master` | `scorecards/scripts.md` |
-
-## Inactive repositories retained for history
-
-These repositories retain their scorecards and complete round history here but
-are excluded from continuous SEO review by owner request.
-
-| Repository | Reason | Scorecard |
-| --- | --- | --- |
-| `pxpipe` | Removed from continuous private review by owner request | `scorecards/pxpipe.md` |
-| `ARC-AGI-3-Agents` | Removed from continuous private review by owner request | `scorecards/ARC-AGI-3-Agents.md` |
-| `mt_stack_private_archive` | Preserves the private history of the former hub identity | `scorecards/mt_stack_private_archive.md` |
 
 ## Scorecard ownership and layout
 
@@ -170,8 +157,8 @@ During every audit, inspect the published README opening and record B3
 separately from I1's commit graph. Every repository in the verified public
 GitHub inventory, including forks, must have one badge block near the README
 opening with these three informational badges: Last commit, Commit activity,
-and Issues. Apply the same requirement to a private repository only after the
-owner explicitly requests its SEO review.
+and Issues. Apply the same requirement to a private MT Stack component after
+the owner explicitly requests its SEO review.
 
 Use the repository's current name and default branch in each destination link:
 

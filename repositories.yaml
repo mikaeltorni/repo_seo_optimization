@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-12-08
+inventory_checked_on: 2026-12-09
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -42,7 +42,6 @@ active_public_repositories:
   - repo_seo_optimization
 
 active_private_repositories:
-  - scripts
 
 repositories:
   - id: R_kgDOOL21WQ
@@ -66,18 +65,6 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/FluxImageGenerationAgentSystem
     scorecard: scorecards/FluxImageGenerationAgentSystem.md
-    continuous_seo_review: true
-    rename_history: []
-
-  - id: R_kgDONznaPA
-    name: scripts
-    full_name: mikaeltorni/scripts
-    visibility: private
-    archived: false
-    is_fork: false
-    default_branch: master
-    canonical_url: https://github.com/mikaeltorni/scripts
-    scorecard: scorecards/scripts.md
     continuous_seo_review: true
     rename_history: []
 
@@ -111,7 +98,7 @@ repositories:
     visibility: public
     archived: false
     is_fork: false
-    default_branch: main
+    default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_codex_claude_code_setup
     scorecard: scorecards/linux_codex_claude_code_setup.md
     continuous_seo_review: true
@@ -177,19 +164,6 @@ repositories:
     continuous_seo_review: true
     rename_history: []
 
-  - id: R_kgDOTiqGJA
-    name: pxpipe
-    full_name: mikaeltorni/pxpipe
-    visibility: private
-    archived: false
-    is_fork: false
-    default_branch: main
-    canonical_url: https://github.com/mikaeltorni/pxpipe
-    scorecard: scorecards/pxpipe.md
-    continuous_seo_review: false
-    inactive_reason: removed from continuous private review by owner request; scorecard retained for history
-    rename_history: []
-
   - id: R_kgDOUma1Iw
     name: codex
     full_name: mikaeltorni/codex
@@ -200,19 +174,6 @@ repositories:
     canonical_url: https://github.com/mikaeltorni/codex
     scorecard: scorecards/codex.md
     continuous_seo_review: true
-    rename_history: []
-
-  - id: R_kgDOPYCnew
-    name: ARC-AGI-3-Agents
-    full_name: mikaeltorni/ARC-AGI-3-Agents
-    visibility: private
-    archived: false
-    is_fork: false
-    default_branch: main
-    canonical_url: https://github.com/mikaeltorni/ARC-AGI-3-Agents
-    scorecard: scorecards/ARC-AGI-3-Agents.md
-    continuous_seo_review: false
-    inactive_reason: removed from continuous private review by owner request; scorecard retained for history
     rename_history: []
 
   - id: R_kgDOStN3Ow
@@ -257,7 +218,7 @@ repositories:
     visibility: public
     archived: false
     is_fork: false
-    default_branch: main
+    default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_task_workspaces
     scorecard: scorecards/linux_task_workspaces.md
     continuous_seo_review: true
@@ -269,7 +230,7 @@ repositories:
     visibility: public
     archived: false
     is_fork: false
-    default_branch: feat/linux_active_monitor_placement_standalone-placement
+    default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_active_monitor_placement
     scorecard: scorecards/linux_active_monitor_placement.md
     continuous_seo_review: true
@@ -281,7 +242,7 @@ repositories:
     visibility: public
     archived: false
     is_fork: false
-    default_branch: feat/super-up-only-tile
+    default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_monitor_window_hotkeys
     scorecard: scorecards/linux_monitor_window_hotkeys.md
     continuous_seo_review: true
@@ -305,7 +266,7 @@ repositories:
     visibility: public
     archived: false
     is_fork: false
-    default_branch: main
+    default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_workspaces_setup
     scorecard: scorecards/linux_workspaces_setup.md
     continuous_seo_review: true
@@ -346,19 +307,6 @@ repositories:
     scorecard: scorecards/linux_window_selection_indicator.md
     continuous_seo_review: true
     rename_history: []
-
-  - id: R_kgDOVTyryw
-    name: mt_stack_private_archive
-    full_name: mikaeltorni/mt_stack_private_archive
-    visibility: private
-    archived: true
-    is_fork: false
-    default_branch: feat/mt_stack_public-linux-stack
-    canonical_url: https://github.com/mikaeltorni/mt_stack_private_archive
-    scorecard: scorecards/mt_stack_private_archive.md
-    continuous_seo_review: false
-    inactive_reason: retains the former private history under its approved archive name
-    rename_history: [mt_stack]
 
   - id: R_kgDOSlSPLA
     name: linux_agent_command_center
@@ -498,7 +446,7 @@ repositories:
     visibility: public
     archived: false
     is_fork: false
-    default_branch: main
+    default_branch: master
     canonical_url: https://github.com/mikaeltorni/repo_seo_optimization
     scorecard: scorecards/repo_seo_optimization.md
     continuous_seo_review: true
