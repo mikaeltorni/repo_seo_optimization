@@ -211,6 +211,29 @@ Diagnostics go to stderr; stdout carries only the report. Set
 `SEO_LOG_LEVEL=DEBUG` for the call trace, or `SEO_LOG_FILE=1` to mirror records
 into `.log/`.
 
+### `check_scorecards.py` flag reference
+
+| Flag | Effect |
+| --- | --- |
+| *(none)* | Verify the registry and scorecards of this checkout; exit 1 and list every problem on failure. |
+| `--repo-root PATH` | Verify a different checkout (default: this script's repository root). |
+| `--checkouts-root PATH` | Additionally check physical paths and effective GitHub fetch/push destinations for active public checkouts. |
+| `--stack-manifest PATH` | Additionally compare an MT Stack `repositories.json` with this registry by immutable GitHub ID. |
+| `--github-inventory PATH` | Additionally compare a `gh repo list --json …` snapshot with the registry by GitHub ID. Requires `gh` authentication. |
+| `--stack-reference PATH` | Require `--stack-manifest` to contain the same GitHub IDs as this reference manifest (errors without `--stack-manifest`). |
+
+### Registry and scorecard format
+
+`repositories.yaml` (`schema_version: 1`) holds the owner, `inventory_checked_on`
+date, `discovery_command`, the `active_public_repositories` and
+`active_private_repositories` lists, and one entry per repository with immutable
+GitHub `id`, `name`, `full_name`, `visibility`, `url`, `default_branch`, and
+`rename_history`. Each `scorecards/<repo-name>.md` must keep the six required
+sections — `## Keyword model`, `## Criteria`, `## Not applicable`, `## Penalties`,
+`## Pending user actions`, `## Round history` — with rubric rows summing to the
+headline totals and a contiguous `Round history` ending at the headline round.
+Evidence files live under `evidence/` named `YYYY-MM-DD-<repo>-<topic>.md`.
+
 ## Frequently asked questions
 
 ### Where are the repository scorecards?
