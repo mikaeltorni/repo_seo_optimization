@@ -1,6 +1,6 @@
 schema_version: 1
 owner: mikaeltorni
-inventory_checked_on: 2026-12-09
+inventory_checked_on: 2026-12-15
 discovery_command: >-
   gh repo list mikaeltorni --visibility public --limit 1000
   --json id,name,nameWithOwner,isPrivate,isArchived,isFork,defaultBranchRef,url,description
@@ -11,6 +11,7 @@ active_public_repositories:
   - linux_taskbar_window_count
   - linux_automatic_window_tiling
   - linux_codex_claude_code_setup
+  - linux_codex_token_counter_dep
   - linux_codex_claude_code_tts_announcements
   - coding_tools
   - prompt_engineering_for_software_development
@@ -101,6 +102,18 @@ repositories:
     default_branch: master
     canonical_url: https://github.com/mikaeltorni/linux_codex_claude_code_setup
     scorecard: scorecards/linux_codex_claude_code_setup.md
+    continuous_seo_review: true
+    rename_history: []
+
+  - id: R_kgDOWToPfg
+    name: linux_codex_token_counter_dep
+    full_name: mikaeltorni/linux_codex_token_counter_dep
+    visibility: public
+    archived: false
+    is_fork: false
+    default_branch: master
+    canonical_url: https://github.com/mikaeltorni/linux_codex_token_counter_dep
+    scorecard: scorecards/linux_codex_token_counter_dep.md
     continuous_seo_review: true
     rename_history: []
 

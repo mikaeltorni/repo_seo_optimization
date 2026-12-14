@@ -48,7 +48,7 @@ the repositories that receive continuous SEO review.
 
 This table is the human-readable mirror of the `active_public_repositories`
 list in `repositories.yaml`: the public, non-archived repositories that receive
-continuous SEO review. It was checked against GitHub on 2026-12-09 and must be
+continuous SEO review. It was checked against GitHub on 2026-12-15 and must be
 updated in the same reconciliation commit whenever the public inventory
 changes.
 
@@ -59,6 +59,7 @@ changes.
 | `linux_taskbar_window_count` | `master` | `scorecards/linux_taskbar_window_count.md` |
 | `linux_automatic_window_tiling` | `master` | `scorecards/linux_automatic_window_tiling.md` |
 | `linux_codex_claude_code_setup` | `master` | `scorecards/linux_codex_claude_code_setup.md` |
+| `linux_codex_token_counter_dep` | `master` | `scorecards/linux_codex_token_counter_dep.md` |
 | `linux_codex_claude_code_tts_announcements` | `master` | `scorecards/linux_codex_claude_code_tts_announcements.md` |
 | `coding_tools` | `master` | `scorecards/coding_tools.md` |
 | `prompt_engineering_for_software_development` | `main` | `scorecards/prompt_engineering_for_software_development.md` |
