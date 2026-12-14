@@ -12,6 +12,11 @@ The registry covers repositories that are public on Mikael Törni's GitHub
 or are listed in the MT Stack manifest. Scorecards live here alongside the
 SEO audit evidence.
 
+## Requirements
+
+- Python 3 and git; the GitHub CLI (`gh`) for verifying GitHub inventory snapshots
+- Runs on any Linux; developed and run on Ubuntu 24.04.5 LTS (x86_64)
+
 ## Quickstart
 
 Clone this repository and check its registry and scorecards:
