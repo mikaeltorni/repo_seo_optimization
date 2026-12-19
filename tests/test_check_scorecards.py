@@ -146,6 +146,191 @@ def agents_with_active_private_repository(name: str) -> str:
     )
 
 
+def make_public_checkout(checkouts: Path, name: str = "alpha") -> Path:
+    """Create a physical Git checkout whose origin matches the registry.
+
+    Parameters: checkouts - parent directory that holds the physical checkouts; name - checkout directory and repository name.
+    Returns: the path of the new checkout.
+    """
+    print(f"checkouts={checkouts} name={name}")
+    checkout = checkouts / name
+    checkout.mkdir(parents=True)
+    subprocess.run(["git", "init", "-q", str(checkout)], check=True)
+    subprocess.run(
+        ["git", "-C", str(checkout), "remote", "add", "origin",
+         f"https://github.com/mikaeltorni/{name}.git"],
+        check=True,
+    )
+    print(f"checkout={checkout}")
+    return checkout
+
+
+def checkout_checker_command(root: Path, checkouts: Path) -> list:
+    """Build the checker CLI invocation for one repository and checkouts root.
+
+    Parameters: root - repository root passed with --repo-root; checkouts - directory passed with --checkouts-root.
+    Returns: the argument list for scripts/check_scorecards.py.
+    """
+    print(f"root={root} checkouts={checkouts}")
+    command = [
+        sys.executable, str(Path(check_scorecards.__file__).resolve()),
+        "--repo-root", str(root), "--checkouts-root", str(checkouts),
+    ]
+    print(f"command={command}")
+    return command
+
+
+def run_checker(command: list) -> subprocess.CompletedProcess:
+    """Run the checker CLI once and capture the result without raising.
+
+    Parameters: command - argument list built by checkout_checker_command.
+    Returns: the completed process with captured stdout and stderr.
+    """
+    print(f"command={command}")
+    result = subprocess.run(command, capture_output=True, text=True, check=False)
+    print(f"result.returncode={result.returncode}")
+    return result
+
+
+def git_in(checkout: Path, *args: str) -> None:
+    """Run one git command inside a checkout.
+
+    Parameters: checkout - path of the Git checkout; args - git arguments that follow -C.
+    Returns: None.
+    """
+    print(f"checkout={checkout} args={args}")
+    subprocess.run(["git", "-C", str(checkout), *args], check=True)
+    print(None)
+
+
+def assert_checker_outcome(case: unittest.TestCase, command: list,
+                           returncode: int, needle: str | None = None) -> None:
+    """Run the checker and assert its exit code plus an optional stdout diagnostic.
+
+    Parameters: case - test case used for the assertions; command - checker CLI argument list; returncode - expected process exit code; needle - optional substring required in stdout.
+    Returns: None.
+    """
+    print(f"case={case} command={command} returncode={returncode} needle={needle}")
+    result = run_checker(command)
+    case.assertEqual(result.returncode, returncode, msg=result.stdout + result.stderr)
+    if needle is not None:
+        case.assertIn(needle, result.stdout)
+    print(None)
+
+
+def verify_equivalent_origin_urls(case: unittest.TestCase, checkout: Path, command: list) -> None:
+    """Accept every equivalent spelling of the canonical origin fetch URL.
+
+    Parameters: case - test case used for subTest and assertions; checkout - physical alpha checkout; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkout={checkout} command={command}")
+    for origin in (
+        "https://github.com/mikaeltorni/alpha.git",
+        "git@github.com:mikaeltorni/alpha.git",
+        "ssh://git@github.com/mikaeltorni/alpha.git",
+    ):
+        with case.subTest(origin=origin):
+            git_in(checkout, "remote", "set-url", "origin", origin)
+            assert_checker_outcome(case, command, 0)
+    print(None)
+
+
+def verify_push_url_matching(case: unittest.TestCase, checkout: Path, command: list) -> None:
+    """Accept a matching push URL and reject one aimed at another repository.
+
+    Parameters: case - test case used for assertions; checkout - physical alpha checkout; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkout={checkout} command={command}")
+    git_in(checkout, "config", "--add", "remote.origin.pushurl",
+           "git@github.com:mikaeltorni/alpha.git")
+    assert_checker_outcome(case, command, 0)
+    git_in(checkout, "config", "--add", "remote.origin.pushurl",
+           "https://github.com/mikaeltorni/old-alpha")
+    assert_checker_outcome(case, command, 1, "alpha origin push URL does not match")
+    print(None)
+
+
+def verify_push_url_without_git_suffix(case: unittest.TestCase, checkout: Path, command: list) -> None:
+    """Accept a push URL without the .git suffix while the fetch URL stays equivalent.
+
+    Parameters: case - test case used for assertions; checkout - physical alpha checkout; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkout={checkout} command={command}")
+    git_in(checkout, "config", "--unset-all", "remote.origin.pushurl")
+    git_in(checkout, "config", "--add", "remote.origin.pushurl",
+           "https://github.com/mikaeltorni/alpha")
+    git_in(checkout, "config", "--add", "remote.origin.url",
+           "git@github.com:mikaeltorni/alpha.git")
+    assert_checker_outcome(case, command, 0)
+    print(None)
+
+
+def verify_stale_origin_url_rejected(case: unittest.TestCase, checkout: Path, command: list) -> None:
+    """Reject a fetch URL list that also contains a stale repository URL.
+
+    Parameters: case - test case used for assertions; checkout - physical alpha checkout; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkout={checkout} command={command}")
+    git_in(checkout, "config", "--add", "remote.origin.url",
+           "https://github.com/mikaeltorni/old-alpha")
+    assert_checker_outcome(case, command, 1, "alpha origin does not match")
+    print(None)
+
+
+def verify_reset_origin_then_stale_set_url(case: unittest.TestCase, checkout: Path, command: list) -> None:
+    """Reject the checkout after resetting its config and setting a stale origin URL.
+
+    Parameters: case - test case used for assertions; checkout - physical alpha checkout; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkout={checkout} command={command}")
+    git_in(checkout, "config", "--unset-all", "remote.origin.url")
+    git_in(checkout, "config", "--add", "remote.origin.url",
+           "https://github.com/mikaeltorni/alpha")
+    git_in(checkout, "config", "--unset-all", "remote.origin.pushurl")
+    git_in(checkout, "remote", "set-url", "origin",
+           "https://github.com/mikaeltorni/old-alpha")
+    assert_checker_outcome(case, command, 1, "alpha origin does not match")
+    print(None)
+
+
+def verify_symlinked_and_missing_checkouts_rejected(
+    case: unittest.TestCase, checkouts: Path, checkout: Path, command: list
+) -> None:
+    """Reject a symlinked checkout path and, once removed, a missing checkout.
+
+    Parameters: case - test case used for assertions; checkouts - parent directory of the checkout; checkout - physical alpha checkout path; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkouts={checkouts} checkout={checkout} command={command}")
+    former = checkouts / "old-alpha"
+    checkout.rename(former)
+    checkout.symlink_to(former, target_is_directory=True)
+    assert_checker_outcome(case, command, 1, "alpha is a symlink")
+    checkout.unlink()
+    assert_checker_outcome(case, command, 1, "alpha checkout is missing")
+    print(None)
+
+
+def verify_non_git_checkout_rejected(
+    case: unittest.TestCase, checkouts: Path, checkout: Path, command: list
+) -> None:
+    """Reject a checkout directory that is not a Git checkout root.
+
+    Parameters: case - test case used for assertions; checkouts - parent directory of the checkout; checkout - physical alpha checkout path; command - checker CLI argument list.
+    Returns: None.
+    """
+    print(f"case={case} checkouts={checkouts} checkout={checkout} command={command}")
+    subprocess.run(["git", "init", "-q", str(checkouts)], check=True)
+    checkout.mkdir()
+    assert_checker_outcome(case, command, 1, "alpha is not a Git checkout root")
+    print(None)
+
+
 class CheckScorecardsTest(unittest.TestCase):
     """Exercise run_checks against healthy and deliberately broken repositories."""
 
@@ -215,83 +400,15 @@ class CheckScorecardsTest(unittest.TestCase):
         """
         print(f"self={self}")
         checkouts = self.root / "projects"
-        alpha = checkouts / "alpha"
-        alpha.mkdir(parents=True)
-        subprocess.run(["git", "init", "-q", str(alpha)], check=True)
-        subprocess.run(
-            ["git", "-C", str(alpha), "remote", "add", "origin", "https://github.com/mikaeltorni/alpha.git"],
-            check=True,
-        )
-        command = [
-            sys.executable, str(Path(check_scorecards.__file__).resolve()),
-            "--repo-root", str(self.root), "--checkouts-root", str(checkouts),
-        ]
-        for origin in (
-            "https://github.com/mikaeltorni/alpha.git",
-            "git@github.com:mikaeltorni/alpha.git",
-            "ssh://git@github.com/mikaeltorni/alpha.git",
-        ):
-            with self.subTest(origin=origin):
-                subprocess.run(["git", "-C", str(alpha), "remote", "set-url", "origin", origin], check=True)
-                result = subprocess.run(command, capture_output=True, text=True, check=False)
-                self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
-
-        git = ["git", "-C", str(alpha)]
-        subprocess.run(git + ["config", "--add", "remote.origin.pushurl",
-                              "git@github.com:mikaeltorni/alpha.git"], check=True)
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
-
-        subprocess.run(git + ["config", "--add", "remote.origin.pushurl",
-                              "https://github.com/mikaeltorni/old-alpha"], check=True)
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
-        self.assertIn("alpha origin push URL does not match", result.stdout)
-
-        subprocess.run(git + ["config", "--unset-all", "remote.origin.pushurl"], check=True)
-        subprocess.run(git + ["config", "--add", "remote.origin.pushurl",
-                              "https://github.com/mikaeltorni/alpha"], check=True)
-        subprocess.run(git + ["config", "--add", "remote.origin.url",
-                              "git@github.com:mikaeltorni/alpha.git"], check=True)
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
-
-        stale_url = "https://github.com/mikaeltorni/old-alpha"
-        subprocess.run(git + ["config", "--add", "remote.origin.url", stale_url], check=True)
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
-        self.assertIn("alpha origin does not match", result.stdout)
-
-        subprocess.run(git + ["config", "--unset-all", "remote.origin.url"], check=True)
-        subprocess.run(git + ["config", "--add", "remote.origin.url",
-                              "https://github.com/mikaeltorni/alpha"], check=True)
-        subprocess.run(git + ["config", "--unset-all", "remote.origin.pushurl"], check=True)
-
-        subprocess.run(
-            ["git", "-C", str(alpha), "remote", "set-url", "origin", "https://github.com/mikaeltorni/old-alpha"],
-            check=True,
-        )
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
-        self.assertIn("alpha origin does not match", result.stdout)
-
-        former = checkouts / "old-alpha"
-        alpha.rename(former)
-        alpha.symlink_to(former, target_is_directory=True)
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
-        self.assertIn("alpha is a symlink", result.stdout)
-
-        alpha.unlink()
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
-        self.assertIn("alpha checkout is missing", result.stdout)
-
-        subprocess.run(["git", "init", "-q", str(checkouts)], check=True)
-        alpha.mkdir()
-        result = subprocess.run(command, capture_output=True, text=True, check=False)
-        self.assertEqual(result.returncode, 1, msg=result.stdout + result.stderr)
-        self.assertIn("alpha is not a Git checkout root", result.stdout)
+        alpha = make_public_checkout(checkouts)
+        command = checkout_checker_command(self.root, checkouts)
+        verify_equivalent_origin_urls(self, alpha, command)
+        verify_push_url_matching(self, alpha, command)
+        verify_push_url_without_git_suffix(self, alpha, command)
+        verify_stale_origin_url_rejected(self, alpha, command)
+        verify_reset_origin_then_stale_set_url(self, alpha, command)
+        verify_symlinked_and_missing_checkouts_rejected(self, checkouts, alpha, command)
+        verify_non_git_checkout_rejected(self, checkouts, alpha, command)
         print(None)
 
     def test_cli_matches_stack_manifest_by_immutable_id(self) -> None:
