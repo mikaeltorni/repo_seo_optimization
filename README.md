@@ -239,6 +239,17 @@ sections — `## Keyword model`, `## Criteria`, `## Not applicable`, `## Penalti
 headline totals and a contiguous `Round history` ending at the headline round.
 Evidence files live under `evidence/` named `YYYY-MM-DD-<repo>-<topic>.md`.
 
+## Environment variables
+
+The repository owns the `SEO_*` variables below. They are read from the
+environment only; this repository has no installer and writes no variables
+into shell rc files, `/etc/environment`, or systemd units.
+
+| Variable | Meaning | Default | Where it is read/written |
+| --- | --- | --- | --- |
+| `SEO_LOG_LEVEL` | Level for the shared `seo` logger; `DEBUG` enables the `@traced` call trace. | `INFO` | `scripts/seo_logging.py` (`_configure_root`), used by every script via `get_logger` |
+| `SEO_LOG_FILE` | When set (for example `1`), also mirror log records into `.log/seo_optimization.log` at the repository root. | unset (stderr only) | `scripts/seo_logging.py` (`_configure_root`) |
+
 ## Frequently asked questions
 
 ### Where are the repository scorecards?
