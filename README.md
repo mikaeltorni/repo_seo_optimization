@@ -62,7 +62,7 @@ To update, run `git pull`. To uninstall, delete the folder. The [mt_stack](https
 After you rename a repository on GitHub, rename its local folder and update its `origin` remote. Then run this with the folder that holds your checkouts:
 
 ```bash
-python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects
+python3 scripts/check_scorecards.py --checkouts-root ~/projects
 ```
 
 Follow the [full rename steps](docs/inventory.md#verify-a-renamed-checkout) if the repository has linked worktrees or belongs to MT Stack.
@@ -85,7 +85,9 @@ Both are optional. They only control the checker's log output.
 | Variable | Default | What it does |
 | --- | --- | --- |
 | `SEO_LOG_LEVEL` | `INFO` | Log detail; `DEBUG` shows each call |
-| `SEO_LOG_FILE` | unset | Set to `1` to also write logs to `.log/seo_optimization.log` |
+| `SEO_LOG_FILE` | unset | Set to `1` to also write logs to `.log/seo_optimization.log` in the project folder |
+
+For example, `SEO_LOG_LEVEL=DEBUG python3 scripts/check_scorecards.py` shows each step of one run.
 
 ## Frequently asked questions
 

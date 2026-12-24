@@ -64,7 +64,7 @@ checkouts together. Replace the path with the directory that holds your
 checkouts.
 
 ```bash
-python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects
+python3 scripts/check_scorecards.py --checkouts-root ~/projects
 ```
 
 This checks each expected directory and every effective Git `origin` fetch
@@ -77,7 +77,7 @@ against the registry by GitHub ID. It checks each component's current name,
 source URL, default branch, and public visibility.
 
 ```bash
-python3 scripts/check_scorecards.py --checkouts-root /home/mk/projects --stack-manifest /home/mk/projects/mt_stack/repositories.json
+python3 scripts/check_scorecards.py --checkouts-root ~/projects --stack-manifest ~/projects/mt_stack/repositories.json
 ```
 
 
@@ -91,7 +91,7 @@ stack_head="$(gh api "repos/mikaeltorni/mt_stack/commits/$stack_branch" --jq .sh
 stack_reference="$(mktemp)"
 gh api -X GET repos/mikaeltorni/mt_stack/contents/repositories.json -f ref="$stack_head" --jq .content |
   base64 -d > "$stack_reference"
-python3 scripts/check_scorecards.py --stack-manifest /home/mk/projects/mt_stack/repositories.json --stack-reference "$stack_reference"
+python3 scripts/check_scorecards.py --stack-manifest ~/projects/mt_stack/repositories.json --stack-reference "$stack_reference"
 ```
 
 The reference supplies only the expected GitHub IDs. The check reports missing
