@@ -2,7 +2,7 @@
 
 This repository is part of [Mt_stack](https://github.com/mikaeltorni/mt_stack), a collection of independent Linux setup projects.
 
-GitHub repository SEO scorecards track topics and README evidence, with a Python checker for inventory and score consistency.
+GitHub repository SEO scorecards track topics and README evidence, with a Rust checker for inventory and score consistency.
 
 The registry covers repositories that are public on Mikael Törni's GitHub
 or are listed in the MT Stack manifest. Scorecards live here alongside the
@@ -25,10 +25,10 @@ This project records and checks audits. It does not change your repositories or 
 
 ## Requirements
 
-- Linux with Python 3 and Git. Developed and run on Ubuntu 24.04.5 LTS (x86_64).
+- Linux with Python 3, Git and [Rust](https://rustup.rs/). Python only starts the checker; Rust builds it. Developed and run on Ubuntu 24.04.5 LTS (x86_64).
 - The [GitHub CLI](https://cli.github.com/) (`gh`), signed in, only for comparing the registry with GitHub.
 
-The basic check needs no account and no extra Python packages.
+The basic check needs no account. The first run downloads the checker's Rust packages, so it needs an internet connection.
 
 ## Quickstart
 
@@ -40,7 +40,7 @@ cd repo_seo_optimization
 python3 scripts/check_scorecards.py
 ```
 
-There is nothing to install. A successful check prints a line that starts with `OK:`. A failed check lists every problem and exits with an error.
+There is no separate install step. The first run builds the checker into the `target` folder, which took about 20 seconds on the development computer. Later runs start at once, and an update rebuilds it automatically. A successful check prints a line that starts with `OK:`. A failed check lists every problem and exits with an error.
 
 To update, run `git pull`. To uninstall, delete the folder. The [mt_stack](https://github.com/mikaeltorni/mt_stack) hub also lists this project.
 
@@ -73,7 +73,7 @@ A round is one dated audit of a repository. Before you commit a new score, run t
 
 ```bash
 python3 scripts/check_scorecards.py
-python3 -m unittest discover -s tests
+cargo test
 ```
 
 The [scoring guide](docs/scoring.md) explains the audit steps, the checker rules and the scorecard format.

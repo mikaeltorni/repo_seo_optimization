@@ -1,0 +1,15 @@
+[package]
+name = "check-scorecards"
+version = "0.1.0"
+edition = "2021"
+description = "Verify the SEO registry and scorecards"
+repository = "https://github.com/mikaeltorni/repo_seo_optimization"
+publish = false
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+regex = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[dev-dependencies]
+tempfile = "3"

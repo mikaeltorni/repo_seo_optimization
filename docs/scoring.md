@@ -75,10 +75,11 @@ round is never committed on an unverified number. It checks that
 
 ```bash
 python3 scripts/check_scorecards.py    # exits non-zero and lists every problem
-python3 -m unittest discover -s tests  # Registry and scorecard validation tests
+cargo test                             # Registry and scorecard validation tests
 python3 scripts/check_scorecards.py --repo-root .  # Check an explicitly selected checkout
 ```
 
+The command builds the Rust checker from `src/` when needed and then runs it.
 Diagnostics go to stderr; stdout carries only the report. Set
 `SEO_LOG_LEVEL=DEBUG` for the call trace, or `SEO_LOG_FILE=1` to mirror records
 into `.log/`.
