@@ -7,7 +7,7 @@ authors:
   family-names: Törni
 repository-code: https://github.com/mikaeltorni/repo_seo_optimization
 abstract: GitHub repository SEO scorecards track topics and README evidence, with
-  a Python checker for inventory and score consistency.
+  a Rust checker for inventory and score consistency.
 keywords:
 - github-seo
 - repository-discoverability
