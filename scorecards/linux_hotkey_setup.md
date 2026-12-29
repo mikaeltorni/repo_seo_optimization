@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_hotkey_setup>
 - Round: 4   Date: 2026-12-08   Score: 55.6/100 (45/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `b59865c4583da3797482dacdf6cbedc7354dcede`. GitHub repository ID `R_kgDOSuZUkQ`; visibility public.
+- GitHub default branch: `master` at `3e353f470e2e4ce4fea6ba011b34b4b1fe3b55b4` on 2026-12-29. Public repository ID `R_kgDOSuZUkQ`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Ubuntu Hotkeys Setup — Configurable GNOME keyboard shortcuts. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes configurable screenshot, numbered workspace and window placement bindings and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 20/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 20/month and zero open. Update on 2026-12-29 — At `3e353f4`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 312-line guide has a navigation row and 4 verified internal links. | — |
@@ -55,43 +56,45 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD b59865c 2026-12-08 Merge commit '94d3a1c5f1417e8be91e7c497981749e4fbc7963' into chore/linux_hotkey_setup_stack-publish matches origin/master. GitHub pushedAt=2026-12-07T22:16:28Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 3e353f4 2026-12-29 Merge branch 'docs/linux_hotkey_setup_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:38:46Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `3e353f470e2e4ce4fea6ba011b34b4b1fe3b55b4`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   b59865c 2026-12-08 Merge commit '94d3a1c5f1417e8be91e7c497981749e4fbc7963' into chore/linux_hotkey_setup_stack-publish
+*   3e353f4 2026-12-29 Merge branch 'docs/linux_hotkey_setup_guidance'
 |\
-| * 94d3a1c 2026-11-25 docs: improve public installation discovery
-* |   48e60a7 2026-12-07 Merge branch 'feat/linux_hotkey_setup_build-pins'
-|\ \
-| * | c1d140a 2026-12-07 fix(scripts): --locked cargo builds + pinned rust image in build_lhs_tools.sh
-* | |   e8ddf1b 2026-12-07 Merge branch 'feat/linux_hotkey_setup_loader-pin'
-|\ \ \
-| * | | 1cddf44 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
-| |/ /
-* | |   fb13cfc 2026-12-07 Merge branch 'fix/linux_hotkey_setup_canonical-repository-names'
-|\ \ \
-| |/ /
-|/| |
-| * | 172b066 2026-12-07 docs: use current MT Stack repository names
-|/ /
-* |   c8e7584 2026-12-02 Merge branch 'docs/linux_hotkey_setup_stack-dependencies'
-|\ \
-| * | ff805f7 2026-12-02 docs: explain Mt_stack installation prerequisites
-|/ /
-* |   91e5bc5 2026-11-28 Merge branch 'fix/linux_hotkey_setup_target-pointer-discovery'
-|\ \
-| * | a2b0a93 2026-11-28 docs: explain window tiler input access
+| * 4f346e3 2026-12-29 docs: explain tiling prerequisites
+|/
+*   7d91d59 2026-12-29 Merge branch 'docs/linux_hotkey_setup_installer-performance'
+|\
+| * 1c828e0 2026-12-29 docs(linux_hotkey_setup): guide efficient installer updates
+|/
+*   fb59ed0 2026-12-25 Merge branch 'chore/linux_hotkey_setup_refresh-installer-support'
+|\
+| * 7c7b577 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   a4cac95 2026-12-25 Merge branch 'refactor/linux_hotkey_setup_rust-overhaul'
+|\
+| * 9591bb8 2026-12-25 docs: describe the conflicts command
+| * f914352 2026-12-25 refactor: remove uncalled gsettings and workspace functions
+| * 5547fe1 2026-12-25 refactor: move inline gsettings Python into lhs-tools
+|/
+*   8e7022c 2026-12-24 Merge branch 'docs/linux_hotkey_setup_complete-setup-docs'
+|\
+| * 699fde3 2026-12-24 docs: complete installer changes, update and removal steps
+|/
 ```
 
 ### Verified local changes
@@ -153,7 +156,6 @@ The [published README](https://github.com/mikaeltorni/linux_hotkey_setup/blob/b5
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local quickstart | Commit `281046c` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_hotkey_setup push origin master` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 

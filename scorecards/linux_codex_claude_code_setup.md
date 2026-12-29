@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_codex_claude_code_setup>
 - Round: 6   Date: 2026-12-08   Score: 65.4/100 (53/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `6bc35775ed02e8157d8c8c733ab9736ff8b47575`. GitHub repository ID `R_kgDOTAr_kw`; visibility public.
+- GitHub default branch: `master` at `e021011e9c3cab638584ac3a47098cc8d6101c5e` on 2026-12-29. Public repository ID `R_kgDOTAr_kw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub has no custom preview. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Codex and Claude Code Setup — Linux CLI Installer. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes isolated Linux CLI accounts, selectable Codex sources and plugins and identifies the installer audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 60/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 60/month and zero open. Update on 2026-12-29 — At `e021011`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The published opening diagram depicts the CLI selection and setup flow with descriptive alt text. Its file returned 200. | — |
 | B5 | Instant start | 2 | 1 | The expected codex_cli component appeared in a fresh public clone. The published guide starts from an existing checkout. | Show the clone and read-only catalog commands. |
 | B6 | Navigation | 2 | 2 | The 768-line guide has a navigation row and 8 verified internal links. | — |
@@ -55,39 +56,47 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack guide explains the owner's role and links to the repository. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 6bc3577 2026-12-08 Merge commit 'e24e851e5a52a15a8b4448d3f0b6162b39e22836' into chore/linux_codex_claude_code_setup_stack-publish matches origin/main. GitHub pushedAt=2026-12-07T22:16:28Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD e021011 2026-12-29 Merge branch 'docs/linux_codex_claude_code_setup_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:38:27Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `e021011e9c3cab638584ac3a47098cc8d6101c5e`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   6bc3577 2026-12-08 Merge commit 'e24e851e5a52a15a8b4448d3f0b6162b39e22836' into chore/linux_codex_claude_code_setup_stack-publish
+*   e021011 2026-12-29 Merge branch 'docs/linux_codex_claude_code_setup_guidance'
 |\
-| * e24e851 2026-11-25 docs: improve public installation discovery
-* |   e168409 2026-12-07 Merge branch 'feat/linux_codex_claude_code_setup_grok-hooktrust-autoupdate'
-|\ \
-| * | 1802bf6 2026-12-07 fix(vendors): update grok installer script pin to live sha256
-| * | f816363 2026-12-07 fix: autoupdate installs pinned versions by default with a 24h floor
-| * | dec0dea 2026-12-07 fix: make Codex hook-trust bypass opt-in (default off)
-| * | 2219ead 2026-12-07 fix: pin Grok CLI to sha256-verified installer script and stable 1.0.104
-* | |   b480081 2026-12-07 Merge branch 'fix/linux_codex_claude_code_setup_canonical-repository-names'
-|\ \ \
-| * | | 1294c30 2026-12-07 test: check both ACC checkout names in CLI isolation
-* | | | 6cd432e 2026-12-07 Merge branch 'fix/linux_codex_claude_code_setup_canonical-repository-names'
-|\| | |
-| |/ /
-|/| |
-| * | 5fbc96b 2026-12-07 docs: use current MT Stack repository names
-| * | fc72229 2026-12-07 fix: discover renamed provider dependencies
-|/ /
+| * e34e7ae 2026-12-29 docs: align coding agent setup guidance
+|/
+*   f104ec5 2026-12-29 Merge branch 'docs/linux_codex_claude_code_setup_installer-performance'
+|\
+| * 6e2c402 2026-12-29 docs(linux_codex_claude_code_setup): guide efficient installer updates
+|/
+*   dd88bc2 2026-12-25 Merge branch 'fix/linux_codex_claude_code_setup_provider-untrusted-tool-output'
+|\
+| * 73fa761 2026-12-25 fix(providers): disable untrusted_as_tool_output for non-OpenAI providers
+|/
+*   d1a2e26 2026-12-25 Merge branch 'feat/linux_codex_claude_code_setup_qwen4-default' (docs)
+|\
+| * be2ef3b 2026-12-25 docs: update qwen4-35b-a3b and 131072 context examples in README
+|/
+*   02c039c 2026-12-25 Merge branch 'feat/linux_codex_claude_code_setup_qwen4-default'
+|\
+| * 6f8c54a 2026-12-25 feat(qwen): default local Codex to qwen4-35b-a3b at 128K context
+|/
+*   c65dc88 2026-12-25 Merge branch 'feat/linux_codex_claude_code_setup_fork-main-snapshot'
+|\
+| *   fc375b8 2026-12-25 Merge branch 'refactor/linux_codex_claude_code_setup_rust-overhaul' into feat/linux_codex_claude_code_setup_fork-main-snapshot
+| |\
 ```
 
 ### Verified local changes
@@ -156,7 +165,6 @@ With owner approval, the CLI installer replaced `cli-tools` with `mt-stack`. Git
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the framework reference review | README-only review `dae7efc` links the canonical framework owner. | After approval, run `git -C /home/mk/projects/.worktrees/linux_codex_claude_code_setup/linux_codex_claude_code_setup_docs-framework-reference push origin dae7efc128f4d671c8ef3c2184f4847eb460438f:refs/heads/main`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 

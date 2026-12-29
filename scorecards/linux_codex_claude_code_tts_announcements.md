@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_codex_claude_code_tts_announcements>
 - Round: 6   Date: 2026-12-08   Score: 65.4/100 (53/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `03758f38197b7932a8ca2a8971b50df0145bd305`. GitHub repository ID `R_kgDOS_lGWA`; visibility public.
+- GitHub default branch: `master` at `669338f5f825e7690438d643a063b49d14696e15` on 2026-12-29. Public repository ID `R_kgDOS_lGWA`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -25,7 +26,7 @@
 | A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
 | B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux Codex/Claude Code TTS Announcements — Linux TTS hook engine. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes Linux TTS engine and coding-agent lifecycle announcements. | — |
-| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 39/month and zero issues. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 39/month and zero issues. Update on 2026-12-29 — At `669338f`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The opening embeds the published `docs/social-card.png` with descriptive alt text. The asset returned 200. | — |
 | B5 | Instant start | 2 | 2 | The published opening has a clone-to-catalog route. The public clone listed `engine`. | — |
 | B6 | Navigation | 2 | 2 | The opening offers navigation and all 9 internal anchors resolve. | — |
@@ -57,43 +58,45 @@
 | H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes the standalone speech engine and coding-agent notices. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 03758f3 2026-12-07 Merge branch 'feat/linux_codex_claude_code_tts_announcements_loader-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:44Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 669338f 2026-12-29 Merge branch 'docs/linux_codex_claude_code_tts_announcements_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:22:32Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `669338f5f825e7690438d643a063b49d14696e15`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   03758f3 2026-12-07 Merge branch 'feat/linux_codex_claude_code_tts_announcements_loader-pin'
+*   669338f 2026-12-29 Merge branch 'docs/linux_codex_claude_code_tts_announcements_installer-performance'
 |\
-| * 6a8785c 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
-| * 29f14ac 2026-12-07 fix(linux_codex_claude_code_tts_announcements): pin vendored framework ref and sha256-verify downloaded support files
-* |   c039f80 2026-12-07 Merge branch 'fix/linux_codex_claude_code_tts_announcements_canonical-repository-names'
-|\ \
+| * dc05544 2026-12-29 docs(linux_codex_claude_code_tts_announcements): guide efficient installer updates
+|/
+*   e8d2f93 2026-12-25 Merge branch 'refactor/linux_codex_claude_code_tts_announcements_rust-overhaul'
+|\
+| * bd26488 2026-12-25 test(hooks): cover replacing an installed Codex notifier
+| * c6f27c1 2026-12-25 chore(installer): refresh shared installer support
+| *   eaf37e4 2026-12-25 Merge branch 'master' into refactor/linux_codex_claude_code_tts_announcements_rust-overhaul
+| |\
 | |/
 |/|
-| * 0f550b6 2026-12-07 docs: use current MT Stack repository names
-|/
-*   f9e2a91 2026-12-07 Merge branch 'feat/linux_codex_claude_code_tts_announcements_hub-trust-and-pins'
-|\
-| * 9d06856 2026-12-07 fix(linux_codex_claude_code_tts_announcements): pin legacy kokoro uvx fallback to kokoro-tts==2.3.2
-|/
-*   337852a 2026-12-02 Merge branch 'fix/linux_codex_claude_code_tts_announcements_harness-dependencies'
-|\
-| * 1af8c09 2026-12-02 test(tts): verify both Claude completion hooks in selected installs
-|/
-*   ffa6be2 2026-12-02 Merge branch 'fix/linux_codex_claude_code_tts_announcements_harness-parity'
-|\
-| * 2e36757 2026-12-02 docs(tts): explain Claude failure handling
-* | c301525 2026-12-02 Merge branch 'fix/linux_codex_claude_code_tts_announcements_harness-parity'
-|\|
+* |   32d4bef 2026-12-25 Merge branch 'feat/linux_codex_claude_code_tts_announcements_announce-workspace'
+|\ \
+| * | 8a15d18 2026-12-25 docs(readme): describe announce --workspace
+|/ /
+* |   5b299fc 2026-12-25 Merge branch 'feat/linux_codex_claude_code_tts_announcements_announce-workspace'
+|\ \
+| * | 655629c 2026-12-25 feat(cli): accept a known workspace on announce
+|/ /
+| * 8b3f90f 2026-12-25 style(settings): simplify the blank value filter
+| * 961cc14 2026-12-25 refactor(installer): configure hooks and speech in Rust
 ```
 
 ### Verified local improvements
@@ -148,7 +151,6 @@ The scored round retains its originally measured evidence.
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated README review | Review `8112668` changes only `README.md`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_codex_claude_code_tts_announcements/linux_codex_claude_code_tts_announcements_docs-provider-publication push origin 81126681f56ba093cfde07a373803f89a475b852:refs/heads/master`. |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 published asset `docs/social-card.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Linux Codex/Claude Code TTS Announcements is a Linux TTS hook engine that speaks lifecycle updates for developers using coding agents. |

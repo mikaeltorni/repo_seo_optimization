@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_programming_setup>
 - Round: 4   Date: 2026-12-08   Score: 59.3/100 (48/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `d80f71f2ef76d6643a906646395282dc89a686e0`. GitHub repository ID `R_kgDOSv7CLw`; visibility public.
+- GitHub default branch: `master` at `e0a7d2bb0dba1f66c5e71eb8dbbe30ff39eed75a` on 2026-12-29. Public repository ID `R_kgDOSv7CLw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -24,7 +25,7 @@
 | A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
 | B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux Programming Setup — Cursor editor setup on Ubuntu. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes Cursor editor setup with extensions, coding skills and optional Continue. | — |
-| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 26/month and zero issues. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 26/month and zero issues. Update on 2026-12-29 — At `e0a7d2b`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening has no project diagram or screenshot. | Show the actual component catalog or a representative interface. |
 | B5 | Instant start | 2 | 1 | The installer catalog listed `cursor` in a fresh anonymous clone. The published opening lacks a complete read-only clone-to-catalog example. | Show the clone and component query together. |
 | B6 | Navigation | 2 | 2 | The opening offers navigation and all 4 internal anchors resolve. | — |
@@ -56,41 +57,42 @@
 | H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The MT Stack guide describes Cursor skill deployment and links to the setup repository. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD d80f71f 2026-12-08 Merge commit 'f001842bf74cf12abd8610ed2bdf2f7193e93445' into chore/linux_programming_setup_stack-publish matches origin/master. GitHub pushedAt=2026-12-07T22:16:30Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD e0a7d2b 2026-12-29 Merge branch 'docs/linux_programming_setup_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:22:16Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `e0a7d2bb0dba1f66c5e71eb8dbbe30ff39eed75a`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   d80f71f 2026-12-08 Merge commit 'f001842bf74cf12abd8610ed2bdf2f7193e93445' into chore/linux_programming_setup_stack-publish
+*   e0a7d2b 2026-12-29 Merge branch 'docs/linux_programming_setup_installer-performance'
 |\
-| * f001842 2026-11-25 docs: improve public installation discovery
-* |   bccde09 2026-12-07 Merge branch 'feat/linux_programming_setup_secure-apt-and-debs'
-|\ \
-| * | 02b3cf2 2026-12-07 feat(cursor): pin Cursor 3.33.23 download and verify sha256 before apt install
-|/ /
-* |   6895319 2026-12-02 Merge branch 'docs/linux_programming_setup_stack-dependencies'
-|\ \
-| * | 9743d65 2026-12-02 docs: explain Mt_stack installation prerequisites
-|/ /
-* |   c45347a 2026-11-28 Merge branch 'fix/linux_programming_setup_continue-owner-availability'
-|\ \
-| * | 79881b1 2026-11-28 docs: explain Continue model dependency failures
-* | | 8307584 2026-11-28 Merge branch 'fix/linux_programming_setup_continue-owner-availability'
-|\| |
-| * | 359d1de 2026-11-28 fix: require the LM Studio owner for Continue models
-|/ /
-* |   1ce2df4 2026-11-27 Merge commit '0ff7b01'
-|\ \
-| * | 0ff7b01 2026-11-27 docs: describe Continue model installer delegation
+| * ea57b68 2026-12-29 docs(linux_programming_setup): guide efficient installer updates
+|/
+*   15a64d2 2026-12-25 Merge branch 'chore/linux_programming_setup_refresh-installer-support'
+|\
+| * bfe1c33 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   a7839d0 2026-12-25 Merge branch 'refactor/linux_programming_setup_rust-overhaul'
+|\
+| * 62c6f96 2026-12-25 docs(tests): name the native model key rule
+| * 1f2dbc7 2026-12-25 refactor(continue): deploy config and profile with the native helper
+| * 76e3e7b 2026-12-25 fix(continue): keep existing config when the model key is invalid
+| * efd1ab1 2026-12-25 refactor: remove retired Python deployer and unused gsettings helper
+|/
+*   8d2b522 2026-12-24 Merge branch 'fix/linux_programming_setup_cursor-startup-off'
+|\
+| * c0cd1c2 2026-12-24 fix(cursor): keep Cursor off at login by default
+|/
+*   02859fa 2026-12-24 Merge branch 'docs/linux_programming_setup_complete-setup-docs'
+|\
 ```
 
 ### Verified local changes

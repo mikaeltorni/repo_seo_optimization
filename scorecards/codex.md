@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/codex>
 - Round: 6   Date: 2026-12-08   Score: 58/100 (47/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `dba8582b7ce4e6884f776dbcf5e7a72eca93c4e6`. GitHub repository ID `R_kgDOUma1Iw`; visibility public.
+- GitHub default branch: `main` at `9aef70578cba9343e728ae5e86b30038e220c9a2` on 2026-12-29. Public repository ID `R_kgDOUma1Iw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 0 | GitHub has no custom preview and the published fork tree has no dedicated social card. | Prepare a fork-specific preview. |
 | B1 | H1 | 3 | 3 | The rendered README opens with one H1, Codex CLI Fork — Goal shortcuts and Code Mode. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes fork-specific Goal shortcuts and how to build both executables. | — |
-| B3 | Badges | 2 | 1 | All three activity badge images resolved with yesterday, 23/month and zero issues. The graph and issue pages returned 200. The branch commits web page returned 429 and the branch API returned 200. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three activity badge images resolved with yesterday, 23/month and zero issues. The graph and issue pages returned 200. The branch commits web page returned 429 and the branch API returned 200. Update on 2026-12-29 — At `9aef70578c`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 1.5 | The opening splash returned 200 and has alt text. It depicts upstream Codex. | Use an image of the fork’s Goal or Code Mode interface. |
 | B5 | Instant start | 2 | 1 | The published one-command preview listed `codex_cli` in a fresh anonymous clone. The snippet assumes a checkout. | Include the clone and directory commands. |
 | B6 | Navigation | 2 | 2 | The 400-line guide has 4 verified navigation anchors. | — |
@@ -55,45 +56,42 @@
 | H2 | Directories and lists | 3 | 0 | Current searches found no independently verified fork-specific listing. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The MT Stack guide explains the project’s role and links to the canonical repository. | Evaluate a dedicated write-up if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD dba8582b7c 2026-12-08 Merge commit 'b87b9262cc1eef8c1ae978c471d3737b71805294' into chore/codex_stack-publish matches origin/main. GitHub pushedAt=2026-12-07T22:16:29Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 9aef70578c 2026-12-10 chore: ignore root tmp directory matches origin/main. GitHub pushedAt=2026-12-09T22:59:13Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no current project release milestone was verified. | Review cadence on a supported release. |
 | I3 | Triage | 1 | 0 | GitHub shows zero open issue and pull request records. Issues are disabled. | — |
 | I4 | Entry point | 1 | 0 | GitHub shows zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/main` agreed on `9aef70578cba9343e728ae5e86b30038e220c9a2`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/main
 ```
 
 ```text
-*   dba8582b7c 2026-12-08 Merge commit 'b87b9262cc1eef8c1ae978c471d3737b71805294' into chore/codex_stack-publish
+* 9aef70578c 2026-12-10 chore: ignore root tmp directory
+*   6001b138fb 2026-12-08 Merge branch 'feat/codex_gar-sync'
 |\
+| * 29e7ccb569 2026-12-08 fix(installer-support): sync declare -gar allowlist fix from linux_installation_scripts_functions@b62e2a0
+|/
+*   81f338677a 2026-12-08 Merge branch 'docs/codex_source-preview'
+|\
+| * caf96ef4e9 2026-12-08 docs: make the fork preview self-contained
+|/
+*   2d6d1fbb74 2026-12-08 Merge branch 'feat/codex_helpers-allowlist'
+|\
+| * 9a745db969 2026-12-07 fix(installer): sync vendored installer_helpers.sh repo-URL allowlist from framework f5576109
+* |   dba8582b7c 2026-12-08 Merge commit 'b87b9262cc1eef8c1ae978c471d3737b71805294' into chore/codex_stack-publish
+|\ \
+| |/
+|/|
 | * b87b9262cc 2026-11-25 docs: improve public installation discovery
 * |   4d178cfd5d 2026-12-07 Merge branch 'feat/codex_loader-pin'
 |\ \
 | * | c949889fca 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
 | * | 4db0a2f7cf 2026-12-07 fix(codex): pin vendored framework ref and sha256-verify downloaded support files
-* | |   995fb6bc7e 2026-12-07 Merge branch 'fix/codex_canonical-repository-names'
-|\ \ \
-| |/ /
-|/| |
-| * | a61ff995bc 2026-12-07 docs: use current MT Stack repository names
-|/ /
-* |   8135764c5d 2026-12-01 Merge branch 'docs/codex_membership-links'
-|\ \
-| * | cd49486c2b 2026-12-01 docs: link to Mt_stack from README
-|/ /
-* |   c524f4b829 2026-11-27 Merge branch 'docs/codex_ubuntu-openssl-prerequisite'
-|\ \
-| * | 73432ff7ea 2026-11-27 docs: include the Ubuntu OpenSSL build dependency
-|/ /
-* |   1d36659df4 2026-11-25 Merge branch 'docs/codex_mt-stack-seo'
-|\ \
-| |/
-|/|
 ```
 
 ### Verified local changes

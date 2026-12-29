@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_configuration_setup>
 - Round: 4   Date: 2026-12-08   Score: 55.6/100 (45/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `5860ca3f9158d1349b0c3cd92ef8760685f734ab`. GitHub repository ID `R_kgDOSwWN8A`; visibility public.
+- GitHub default branch: `master` at `910d0fa4de7869f6b5481c4db692ff683e08aa9e` on 2026-12-29. Public repository ID `R_kgDOSwWN8A`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Configuration Setup — Ubuntu GNOME desktop configuration. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes repeatable Ubuntu GNOME appearance, autostart, Kitty and tmux settings and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 77/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 77/month and zero open. Update on 2026-12-29 — At `910d0fa`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 662-line guide has a navigation row and 5 verified internal links. | — |
@@ -55,40 +56,44 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 5860ca3 2026-12-08 Merge commit '675d846ca1bebc3087fd0eb53215aba64d0d952c' into chore/linux_configuration_setup_stack-publish matches origin/master. GitHub pushedAt=2026-12-07T22:16:31Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 910d0fa 2026-12-29 Merge branch 'docs/linux_configuration_setup_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:38:34Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `910d0fa4de7869f6b5481c4db692ff683e08aa9e`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   5860ca3 2026-12-08 Merge commit '675d846ca1bebc3087fd0eb53215aba64d0d952c' into chore/linux_configuration_setup_stack-publish
+*   910d0fa 2026-12-29 Merge branch 'docs/linux_configuration_setup_guidance'
 |\
-| * 675d846 2026-11-25 docs: improve public installation discovery
-* |   bf29c47 2026-12-07 Merge branch 'feat/linux_configuration_setup_loader-pin'
-|\ \
-| * | b4ad396 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
-| * | 4cda1bb 2026-12-07 fix(linux_configuration_setup): pin vendored framework ref and sha256-verify downloaded support files
-* | |   77442c6 2026-12-07 Merge branch 'fix/linux_configuration_setup_canonical-repository-names'
-|\ \ \
-| |/ /
-|/| |
-| * | 669c604 2026-12-07 fix: read desktop diagnostics from the current keyboard workflows checkout
-|/ /
-* |   d6aed60 2026-12-07 Merge branch 'feat/linux_configuration_setup_security-hardening-pins'
-|\ \
-| * | a6f1e84 2026-12-07 fix(dash_to_panel): mandatory sha256 verification of the release zip
-| * | 827140c 2026-12-07 fix(keyring): shred the exported snapshot after import and lock down its file mode
-| * | 195fc55 2026-12-07 feat(installer): make security-weakening options explicitly skippable
-| * | 6e00d31 2026-12-07 feat(gnome_desktop): install pinned, sha256-verified uv 0.13.10 from GitHub releases
-|/ /
+| * c8e918d 2026-12-29 docs: explain terminal settings and Shell activation prerequisites
+|/
+*   7a39890 2026-12-29 Merge branch 'docs/linux_configuration_setup_installer-performance'
+|\
+| * 2c14b89 2026-12-29 docs(linux_configuration_setup): guide efficient installer updates
+|/
+*   2f1094d 2026-12-28 Merge branch 'chore/linux_configuration_setup_remove-smartgit'
+|\
+| * 4dbc30c 2026-12-28 docs: remove SmartGit from startup guides
+| * 4778896 2026-12-28 chore: remove SmartGit from legacy extension exclusions
+|/
+*   11fb8eb 2026-12-25 Merge branch 'chore/linux_configuration_setup_refresh-installer-support'
+|\
+| * 6982a93 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   1cdd54b 2026-12-25 Merge branch 'refactor/linux_configuration_setup_rust-overhaul'
+|\
+| * c3c6d8b 2026-12-25 fix(keyring): shred exported snapshots when shred is available
+| * 0d35ad4 2026-12-25 refactor(rust): run idl, idlm and the mute watcher natively
 ```
 
 ### Verified local changes
@@ -175,7 +180,6 @@ The [published README](https://github.com/mikaeltorni/linux_configuration_setup/
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | Review `5ceae1d` contains `CITATION.cff`, `README.md`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_configuration_setup/linux_configuration_setup_docs-citation-publication push origin 5ceae1d74564d9c8a07b7e4abb813c94f7c587ff:refs/heads/master`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 

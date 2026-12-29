@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_agentic_coding_cli_status_bar>
 - Round: 3   Date: 2026-12-08   Score: 61.7/100 (52/81 raw, 2 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `a6e43511d585ce7f0a8caa254319e9ed2d0effe6`. GitHub repository ID `R_kgDOTMf8nw`; visibility public.
+- GitHub default branch: `master` at `af79868b0297d1e784de4b8999739d61812d6470` on 2026-12-29. Public repository ID `R_kgDOTMf8nw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -24,7 +25,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub has no custom preview. The published catalog screenshot measures 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Taskbar Agentic Coding CLI Status Bar — GNOME panel rate-limit monitor. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes GNOME panel usage and reset times for coding agents. | — |
-| B3 | Badges | 2 | 1 | All three badge images resolved with yesterday, 291/month and zero issues. Graph and issue destinations returned 200. GitHub rate-limited the branch history web page. The branch API returned 200. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three badge images resolved with yesterday, 291/month and zero issues. Graph and issue destinations returned 200. GitHub rate-limited the branch history web page. The branch API returned 200. Update on 2026-12-29 — At `af79868`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The published 1280 × 640 installer catalog screenshot resolves and has descriptive alt text. | — |
 | B5 | Instant start | 2 | 2 | The published anonymous clone and installer catalog commands resolved and listed `codex_monitor`. | — |
 | B6 | Navigation | 2 | 2 | The 1202-line guide has a navigation row and two working rendered internal links. | — |
@@ -56,41 +57,46 @@
 | H2 | Directories and lists | 3 | 0 | Current exact-slug searches did not identify a verified independent directory listing. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes the tool and links to the repository. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | This project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD a6e4351 2026-12-07 Merge branch 'fix/linux_taskbar_agentic_coding_cli_status_bar_canonical-repository-names' matches origin/master. GitHub pushedAt=2026-12-07T22:15:43Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD af79868 2026-12-29 Merge branch 'docs/linux_taskbar_agentic_coding_cli_status_bar_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:23Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no announced stable milestone surfaced. | Review cadence on a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled and GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | No pinned issues or Discussions; Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `af79868b0297d1e784de4b8999739d61812d6470`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   a6e4351 2026-12-07 Merge branch 'fix/linux_taskbar_agentic_coding_cli_status_bar_canonical-repository-names'
+*   af79868 2026-12-29 Merge branch 'docs/linux_taskbar_agentic_coding_cli_status_bar_guidance'
 |\
-| * c40db43 2026-12-07 docs: use current MT Stack repository names
+| * ddbf265 2026-12-29 docs: clarify panel activation and prerequisites
 |/
-*   0e09556 2026-12-07 Merge branch 'fix/linux_taskbar_agentic_coding_cli_status_bar_cx-click-dividers'
+*   49dd5ee 2026-12-29 Merge branch 'docs/linux_taskbar_agentic_coding_cli_status_bar_installer-performance'
 |\
-| * e82428b 2026-12-07 docs: document Ctrl-click on CX tiles
-* | fdfec96 2026-12-07 Merge branch 'fix/linux_taskbar_agentic_coding_cli_status_bar_cx-click-dividers'
-|\|
-| * f708f6f 2026-12-07 fix: paint the teal CX underline in GNOME Shell
-| * 8c08450 2026-12-07 fix: draw one divider between visible usage segments
-| * 3460bff 2026-12-07 fix: toggle CX priority with Ctrl-click
+| * 3b36a56 2026-12-29 docs(linux_taskbar_agentic_coding_cli_status_bar): guide efficient installer updates
 |/
-*   a287a8e 2026-12-07 Merge branch 'feat/linux_taskbar_agentic_coding_cli_status_bar_cx-priority'
+*   54ce8e0 2026-12-29 Merge branch 'refactor/linux_taskbar_agentic_coding_cli_status_bar_opencode-rate-limit-cleanup'
 |\
-| * 0239c1e 2026-12-07 docs: explain the CX priority underline and shortcut
-* | 358eee3 2026-12-07 Merge branch 'feat/linux_taskbar_agentic_coding_cli_status_bar_cx-priority'
-|\|
-| * 44bd084 2026-12-07 feat: mark the priority CX tile
+| * 477f371 2026-12-29 refactor(opencode-free): trim verbose menu and snapshot fields
+|/
+*   333c20c 2026-12-29 Merge branch 'feat/linux_taskbar_agentic_coding_cli_status_bar_ctrl-super-fullscreen-preview'
+|\
+| * db3a6a5 2026-12-29 feat(taskbar): expand Super prompt preview to 90% of primary monitor with Ctrl
+|/
+*   352df30 2026-12-28 Merge branch 'docs/linux_taskbar_agentic_coding_cli_status_bar_shell-reload-guidance'
+|\
+| * 6b302c7 2026-12-28 docs(agents): require audible gnome-shell-reload after extension edits
+|/
+*   5b80b8a 2026-12-28 Merge branch 'feat/popup-reset-countdowns'
+|\
+| * 1c2d77a 2026-12-28 feat: show AFK-style reset countdowns in status popup menu
+|/
 ```
-
 
 ### Verified local improvements
 

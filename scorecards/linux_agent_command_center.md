@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_agent_command_center>
 - Round: 7   Date: 2026-12-08   Score: 56.8/100 (48/81 raw, 2 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `de33025f9eb36a0c125810f4a96ea1f3355a1f2d`. GitHub repository ID `R_kgDOSlSPLA`; visibility public.
+- GitHub default branch: `master` at `a5c68101c4fa1cadf23091b476d1efa7c60264ed` on 2026-12-29. Public repository ID `R_kgDOSlSPLA`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 0 | GitHub usesCustomOpenGraphImage is false. No project social card was found in the published tree. | Prepare and set a reviewed social preview. |
 | B1 | H1 | 3 | 3 | The rendered README has one H1: Agent Command Center — Linux coding-agent workspace. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes Linux coding-agent launch, tracking and resumption before the installation guide. | — |
-| B3 | Badges | 2 | 1 | Three opening badge images and destinations resolved. Last commit and commit-activity badges still display the December 5 snapshot, preceding this default head. | Publish the locally verified current activity block. |
+| B3 | Badges | 2 | 1 | Scored round — Three opening badge images and destinations resolved. Last commit and commit-activity badges still display the December 5 snapshot, preceding this default head. Update on 2026-12-29 — At `a5c68101`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The opening README includes a labeled Mermaid flow of launch, tracking and reopening. | — |
 | B5 | Instant start | 2 | 1 | A new unauthenticated clone returned 18 components with bash install.sh --list-components. The published preview starts from an existing checkout. | Make the preview self-contained. |
 | B6 | Navigation | 2 | 2 | The 3418-line README has useful navigation before the main examples. Its 5 distinct internal links match published heading IDs. | — |
@@ -55,41 +56,45 @@
 | H2 | Directories and lists | 3 | 0 | Searches for the exact canonical slug and independent directory listings did not establish a qualifying listing. | Review a relevant directory before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | No separate discoverability write-up with a canonical backlink was verified. The published incident notes do not serve this purpose. | Evaluate an onboarding guide for a distinct reader need. |
 | H4 | Profile surfaces | 2 | 0 | GitHub shows four other profile pins. The profile README API returned 404. | Profile promotion needs the owner’s approval. |
-| I1 | Activity | 2 | 2 | Published HEAD de33025 2026-12-07 Merge branch 'docs/linux_agent_command_center_canonical-readme-references' matches origin/master. GitHub pushedAt=2026-12-07T22:15:48Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD a5c68101 2026-12-29 Merge branch 'feat/linux_agent_command_center_antigravity-quota-autocontinue' matches origin/master. GitHub pushedAt=2026-12-29T16:38:24Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub reports zero releases and the README makes no current stable-release claim. | Recheck after an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issues and pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | Publishing a pinned quickstart requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-GitHub's API head matched the fetched origin/master.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `a5c68101c4fa1cadf23091b476d1efa7c60264ed`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   de33025 2026-12-07 Merge branch 'docs/linux_agent_command_center_canonical-readme-references'
+*   a5c68101 2026-12-29 Merge branch 'feat/linux_agent_command_center_antigravity-quota-autocontinue'
 |\
-| * c2cf818 2026-12-07 docs(acc): use the canonical repository name
-|/
-*   829eb6e 2026-12-07 Merge branch 'feat/agent_command_center_acc-pins2'
-|\
-| * bed0d24 2026-12-07 fix(acc): restrict NVIDIA proxy bind host to loopback, fail closed
-| * b7a840a 2026-12-07 fix(acc): pin graphify uv tool to graphifyy==0.9.124 and drop default --upgrade
-| * 450f150 2026-12-07 fix(acc): pin kokoro TTS model downloads with sha256 and fail closed
-* |   68ab2cf 2026-12-07 Merge branch 'feat/agent_command_center_loader-pin'
-|\ \
-| * | 8fb18ff 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
-| |/
-* |   9212b12 2026-12-07 Merge branch 'fix/agent_command_center_canonical-repository-names'
+| * f808b131 2026-12-29 feat(antigravity): add quota countdown timer and auto-continue
+* |   d1171c1a 2026-12-29 Merge branch 'fix/linux_agent_command_center_portable'
 |\ \
 | |/
 |/|
-| * 46df9f4 2026-12-07 docs: use current MT Stack repository names
-| * 4a4c4d1 2026-12-07 fix: prefer current checkout paths for ACC workspace helpers
-| * 3b1fa8f 2026-12-07 fix: use canonical ACC and status bar repository references
+| * 7c4ec088 2026-12-29 fix: resolve the greeting harness project under the current home
+| * ef70291a 2026-12-29 chore: document greeting session cleanup and redact summary diagnostics
 |/
+*   e835cb8f 2026-12-29 Merge branch 'docs/linux_agent_command_center_installer-performance'
+|\
+| * ef855f88 2026-12-29 docs(linux_agent_command_center): guide efficient installer updates
+|/
+*   62ceff01 2026-12-29 Merge branch 'perf/linux_agent_command_center_tracker-install'
+|\
+| * d8932ba1 2026-12-29 perf(install): avoid redundant setup and batch tracker builds
+| * 9e55db7e 2026-12-29 chore(install): document setup status and trace test exits
+|/
+*   9b208c16 2026-12-29 Merge branch 'fix/linux_agent_command_center_antigravity-boot-continuation'
+|\
+| * 288d2ccc 2026-12-29 fix(antigravity): recover shutdown-interrupted Antigravity sessions on boot
 ```
 
 ### Verified local changes
@@ -172,7 +177,6 @@ The [published README](https://github.com/mikaeltorni/linux_agent_command_center
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | The isolated review changes README.md only. The review removes links to the old installer repository and builds on published head `de33025f9eb3`. | Inspect the isolated diff with `git -C /home/mk/projects/.worktrees/linux_agent_command_center/linux_agent_command_center_docs-seo-publication diff de33025f9eb3..2648099c0327`. After approval, publish with `git -C /home/mk/projects/.worktrees/linux_agent_command_center/linux_agent_command_center_docs-seo-publication push origin 2648099c0327da1270a5ec2110bf60cb78ef7ce9:refs/heads/master`. |
 | Social preview and pinned entry point | GitHub has no custom social image or pinned quickstart. | Social preview caption: Agent Command Center, a Linux coding-agent workspace. Quickstart draft: Preview the installer components, choose standalone or Mt_stack installation, then run acc sessions list. |
 
 | Release authorization | The repository is public. GitHub still serves zero tags and releases. | Review the 0.1.0 release candidate and CHANGELOG.md when selecting the first release. |

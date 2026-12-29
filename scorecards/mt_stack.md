@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/mt_stack>
 - Round: 4   Date: 2026-12-08   Score: 62.3/100 (50.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `d23b781371bdc2350beb034929e34d2a62d51e88`. GitHub repository ID `R_kgDOV7XcKg`. Public.
+- GitHub default branch: `master` at `89786fed018c5460223df6c404e221c5ee03fdea` on 2026-12-29. Public repository ID `R_kgDOV7XcKg`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` is 1280 × 640. GitHub reports `usesCustomOpenGraphImage=false`. | Set the existing card as the social preview. |
 | B1 | H1 | 3 | 3 | One H1 reads MT Stack — Ubuntu GNOME Workstation Installer. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence names the audience and describes component selection before the quickstart. | — |
-| B3 | Badges | 2 | 1 | The opening has the three activity badges. Shields rendered yesterday, 67/month, and 0 open. All images and two destinations returned HTTP 200. The commits page returned 429 and the branch commits API returned the matching SHA. | Recheck the web commits destination when GitHub accepts it. |
+| B3 | Badges | 2 | 1 | Scored round — The opening has the three activity badges. Shields rendered yesterday, 67/month, and 0 open. All images and two destinations returned HTTP 200. The commits page returned 429 and the branch commits API returned the matching SHA. Update on 2026-12-29 — At `89786fe`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The opening quickstart embeds the fetched workstation-selection SVG with alt text describing the displayed focused-window outline command. | — |
 | B5 | Instant start | 2 | 2 | Fresh clone at the published head ran the three-line default preview, owner list, single-owner preview and outline catalog. The catalog returned the `outline` component. | — |
 | B6 | Navigation | 2 | 2 | The 558-line README has four verified section links and an MIT license link before the quickstart. | — |
@@ -55,41 +56,47 @@
 | H2 | Directories and lists | 3 | 0 | No mention was found in the current callpri/Awesome-Ubuntu-Linux or Kazhnuz/awesome-gnome READMEs. Search did not establish a qualifying listing. | Review listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 2 | Published MIGRATION.md documents the legacy cutover, public manifest and verification, and links to the canonical hub. | — |
 | H4 | Profile surfaces | 2 | 0 | GitHub GraphQL returned four profile pins without MT Stack. The profile README API returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD d23b781 2026-12-07 Merge branch 'feat/mt_stack_public_loader-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:47Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 89786fe 2026-12-29 Merge branch 'test/mt_stack_verification' matches origin/master. GitHub pushedAt=2026-12-29T16:40:08Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub reports zero releases. The README documents tested Ubuntu settings without declaring a stable release. | Recheck after an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL returned zero open issues and zero open pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues and zero discussions. Issues are enabled. | Posting and pinning a quickstart needs approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-GitHub's API head matched the fetched origin/master.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `89786fed018c5460223df6c404e221c5ee03fdea`.
+The published tree includes a root `CITATION.cff`. All 27 linked repositories include a link to MT Stack in their published READMEs.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   d23b781 2026-12-07 Merge branch 'feat/mt_stack_public_loader-pin'
+*   89786fe 2026-12-29 Merge branch 'test/mt_stack_verification'
 |\
-| * 9de1962 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+| * e91b4f4 2026-12-29 test: check profile evidence and pin verification in the hub suite
 |/
-*   4e2b985 2026-12-07 Merge branch 'feat/mt_stack_public_legacy-cutover'
+*   8a01629 2026-12-29 Merge branch 'docs/mt_stack_dependencies'
 |\
-| * 703e709 2026-12-07 docs: document the MT Stack installer cutover
-* | e207f80 2026-12-07 Merge branch 'feat/mt_stack_public_legacy-cutover'
-|\|
-| * 5aa1708 2026-12-07 feat: integrate every legacy installer owner in both profiles
+| * 19344cb 2026-12-29 docs: map workstation component and setup dependencies
 |/
-*   4cec7de 2026-12-05 Merge branch 'fix/mt_stack_public_acc-native-node-prerequisite'
+*   4c8f1a8 2026-12-29 Merge branch 'docs/mt_stack_architecture'
 |\
-| * f22a839 2026-12-05 docs: explain Node prerequisites for ACC workstation installs
-* | a157ccb 2026-12-05 Merge branch 'fix/mt_stack_public_acc-native-node-prerequisite'
-|\|
-| * 5a1554a 2026-12-05 fix: provision Node for ACC workstation installs
+| * 9c7e622 2026-12-29 docs: illustrate hub architecture and installer boundaries
 |/
-*   6b746e8 2026-12-02 Merge branch 'fix/mt_stack_public_installer-dependencies'
+*   fc1a1ea 2026-12-29 Merge branch 'docs/mt_stack_onboarding'
 |\
-| * 6c27e96 2026-12-02 docs: align prerequisite guide with active profiles
+| * dfba124 2026-12-29 docs: start with a safe preview and explain menu downloads
+|/
+*   5a1f99c 2026-12-29 Merge branch 'fix/mt_stack_preview'
+|\
+| * 233b6d8 2026-12-29 fix: explain incomplete previews and stop with actionable recovery advice
+|/
+*   18bd893 2026-12-29 Merge branch 'fix/mt_stack_routing'
+|\
+| * b37eb06 2026-12-29 fix: align Cline prerequisites and ACC checkout overrides across profiles
+|/
 ```
 
 ### Membership backlink evidence (2026-12-01; supplemental, not a new scored round)
@@ -295,11 +302,7 @@ GitHub repository metadata shows the `mt-stack` topic on the hub and all 25 repo
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the combined MT Stack documentation review | Review `d8c581b` includes the 25-component catalog, checkout naming guide, and citation on the verified GitHub base `d23b781371bd`. | After approval, run `git -C /home/mk/projects/.worktrees/mt_stack/mt_stack_docs-catalog-and-names push origin d8c581bce0b0b9576113806d2ec5f8e64c690442:refs/heads/master`. |
-| Publish the `linux_active_monitor_placement` documentation review | Publish the backlink and citation for Active Monitor Placement. The checked GitHub base is `b414b3d7c784`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_active_monitor_placement/linux_active_monitor_placement_docs-seo-publication push origin e1efee447a5a25d4d1bda3868acc2e395fad5885:refs/heads/feat/linux_active_monitor_placement_standalone-placement`. |
-| Publish the `linux_monitor_window_hotkeys` documentation review | Publish the backlink and citation for Monitor Window Hotkeys. The checked GitHub base is `dd39668c225b`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_monitor_window_hotkeys/linux_monitor_window_hotkeys_docs-seo-publication push origin a446a2a86d7e423ec85d0bcaf0a33c1d971bf831:refs/heads/feat/super-up-only-tile`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
-| Publish the local installer fixes when the VM checks are ready | Publishing moves the public default branch. | From the MT Stack checkout, run `git push origin master` after choosing the verified revision. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
 ## Round history

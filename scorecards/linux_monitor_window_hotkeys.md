@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_monitor_window_hotkeys>
 - Round: 4   Date: 2026-12-08   Score: 56.8/100 (46/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `feat/super-up-only-tile` at `dd39668c225b247381a0a2ca70638e422f92b196`. GitHub repository ID `R_kgDOTaSqkw`; visibility public.
+- GitHub default branch: `master` at `ef700bc30c38800a73151aa5b75ed92300887ac0` on 2026-12-29. Public repository ID `R_kgDOTaSqkw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Monitor & Window Hotkeys — GNOME monitor and tiling shortcuts. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes moving focused windows, tiling screen halves, and workspace send-mode and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read november, 3/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read november, 3/month and zero open. Update on 2026-12-29 — At `ef700bc`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 225-line guide has a navigation row and 4 verified internal links. | — |
@@ -55,46 +56,46 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD dd39668 2026-11-25 docs: improve public installation discovery matches origin/feat/super-up-only-tile. GitHub pushedAt=2026-12-07T22:15:45Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD ef700bc 2026-12-29 Merge branch 'docs/linux_monitor_window_hotkeys_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:17Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `ef700bc30c38800a73151aa5b75ed92300887ac0`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/feat/super-up-only-tile'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-* dd39668 2026-11-25 docs: improve public installation discovery
-*   fdb053f 2026-11-14 Merge framework comment cleanup
+*   ef700bc 2026-12-29 Merge branch 'docs/linux_monitor_window_hotkeys_guidance'
 |\
-| * eee899c 2026-11-14 docs: correct framework bootstrap comment
+| * 4b543f8 2026-12-29 docs: clarify GNOME Shell activation
 |/
-*   cc291a4 2026-11-07 Merge reconciled monitor histories into default branch
+*   ab52d5c 2026-12-29 Merge branch 'docs/linux_monitor_window_hotkeys_installer-performance'
 |\
-| * 857fc46 2026-11-07 chore(git): reconcile monitor default and master histories
-|/|
-| *   4e0cac3 2026-11-05 Merge workspace send-mode documentation
-| |\
-| * \   d6f1e57 2026-11-05 Merge workspace send-mode recovery
-| |\ \
-* | \ \   0f1f324 2026-11-05 Merge workspace send-mode recovery into default branch
-|\ \ \ \
-| | |_|/
-| |/| |
-| * | | ab54f5e 2026-11-05 docs: describe workspace send-mode recovery
-| | |/
-| |/|
-| * | 62d3e43 2026-11-05 fix: release workspace send mode reliably
-| |/
-| *   25862d8 2026-10-25 Merge retained monitor hotkey dependency notes
-| |\
-| * \   4d980d7 2026-10-25 Merge verified installer documentation
-| |\ \
+| * 032c400 2026-12-29 docs(linux_monitor_window_hotkeys): guide efficient installer updates
+|/
+*   1f9780b 2026-12-28 Merge branch 'docs/linux_monitor_window_hotkeys_shell-reload-guidance'
+|\
+| * b80cbd5 2026-12-28 docs(agents): replace stale Alt+F2 r with gnome-shell-reload
+|/
+*   cb40f2a 2026-12-25 Merge branch 'chore/linux_monitor_window_hotkeys_refresh-installer-support'
+|\
+| * 3c03734 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   884f1d0 2026-12-25 Merge branch 'refactor/linux_monitor_window_hotkeys_rust-overhaul'
+|\
+| * ea0779b 2026-12-25 test: convert the installer and asset tests to Rust
+| * d327fd1 2026-12-25 refactor: apply GNOME bindings from the Rust helper
+|/
+*   4d9574a 2026-12-24 Merge branch 'docs/linux_monitor_window_hotkeys_complete-setup-docs'
+|\
 ```
 
 ### Verified local changes
@@ -173,7 +174,6 @@ The [published README](https://github.com/mikaeltorni/linux_monitor_window_hotke
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | The review contains the MT Stack backlink, quickstart and validated citation metadata. | After approval, run `git -C /home/mk/projects/.worktrees/linux_monitor_window_hotkeys/linux_monitor_window_hotkeys_docs-seo-publication push origin a446a2a86d7e423ec85d0bcaf0a33c1d971bf831:refs/heads/feat/super-up-only-tile`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 

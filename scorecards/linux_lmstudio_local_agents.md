@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_lmstudio_local_agents>
 - Round: 3   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `6b19faff0819677defdb69f8a5776f39c4f4e51f`. GitHub repository ID `R_kgDOTApu4g`; visibility public.
+- GitHub default branch: `master` at `6c7961419c6d33ab9b175aebc855bb5a3213f77f` on 2026-12-29. Public repository ID `R_kgDOTApu4g`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -25,7 +26,7 @@
 | A5 | Social preview | 3 | 1.5 | The published `docs/component-catalog.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
 | B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux LM Studio Local Agents — LM Studio server installer. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes LM Studio server installer and GGUF model selection. | — |
-| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 52/month and zero issues. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 52/month and zero issues. Update on 2026-12-29 — At `6c79614`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The opening embeds the published `docs/component-catalog.png` with descriptive alt text. The asset returned 200. | — |
 | B5 | Instant start | 2 | 2 | The published opening has a clone-to-catalog route. The public clone listed `models`. | — |
 | B6 | Navigation | 2 | 2 | The opening offers navigation and all 2 internal anchors resolve. | — |
@@ -57,42 +58,44 @@
 | H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes LM Studio model serving and selection. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 6b19faf 2026-12-07 Merge branch 'feat/linux_lmstudio_local_agents_lmstudio-pins' matches origin/master. GitHub pushedAt=2026-12-07T22:15:42Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 6c79614 2026-12-29 Merge branch 'docs/linux_lmstudio_local_agents_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:22:19Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `6c7961419c6d33ab9b175aebc855bb5a3213f77f`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   6b19faf 2026-12-07 Merge branch 'feat/linux_lmstudio_local_agents_lmstudio-pins'
+*   6c79614 2026-12-29 Merge branch 'docs/linux_lmstudio_local_agents_installer-performance'
 |\
-| * 782d8c3 2026-12-07 fix: make sha256 mandatory for custom http(s) model downloads
-| * fccb7ef 2026-12-07 fix: pin the LM Studio daemon installer sha256 and daemon version
-| * 7f10745 2026-12-07 fix: verify the LM Studio AppImage against a pinned sha256
-| * 1a14b6a 2026-12-07 fix: pin rustup-init 1.29.3 bootstrap sha256 in lm_studio.sh
-* |   7eb194c 2026-12-07 Merge branch 'feat/linux_lmstudio_local_agents_loader-pin'
-|\ \
-| * | 97139e9 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
-| |/
-* |   b56b96e 2026-12-07 Merge branch 'fix/linux_lmstudio_local_agents_canonical-repository-names'
-|\ \
-| |/
-|/|
-| * 9ae29d1 2026-12-07 docs: use current MT Stack repository names
+| * ee2d79f 2026-12-29 docs(linux_lmstudio_local_agents): guide efficient installer updates
 |/
-*   9ca3d5c 2026-12-01 Merge branch 'docs/linux_lmstudio_local_agents_membership-links'
+*   1ddf5f6 2026-12-25 Merge branch 'feat/linux_lmstudio_local_agents_qwen4-default-model' (docs)
 |\
-| * 1d84862 2026-12-01 docs: link to Mt_stack from README
+| * 5c25309 2026-12-25 docs: document Qwen4-35B-A3B 128K profile, runtime 2.89.0, and llmster 0.1.6-1
 |/
-*   9624855 2026-11-28 Merge branch 'test/linux_lmstudio_local_agents_initialize-receipt-fixture'
+*   f607838 2026-12-25 Merge branch 'feat/linux_lmstudio_local_agents_qwen4-default-model'
 |\
+| * d006fb9 2026-12-25 feat(models): default to uncensored Qwen4-35B-A3B Heretic v3 at 128K on RTX 4090
+|/
+*   35fd844 2026-12-25 Merge branch 'feat/linux_lmstudio_local_agents_runtime-and-multishard' (sha256 fix)
+|\
+| * 7937975 2026-12-25 fix(daemon): record full sha256 pin for llmster 0.1.6-1 installer
+* | 26e05d9 2026-12-25 Merge branch 'feat/linux_lmstudio_local_agents_runtime-and-multishard'
+|\|
+| * e234c10 2026-12-25 feat(download): pin llmster 0.1.6-1 and support multi-shard GGUF downloads
+|/
+*   df11918 2026-12-25 Merge branch 'chore/linux_lmstudio_local_agents_refresh-installer-support'
+|\
+| * a078f87 2026-12-25 chore(installer): refresh shared installer support
+|/
 ```
 
 ### Verified local improvements
