@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_active_monitor_placement>
 - Round: 4   Date: 2026-12-08   Score: 54.9/100 (44.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `feat/linux_active_monitor_placement_standalone-placement` at `b414b3d7c78499aca39f2ccff8217dbf21afe1d2`. GitHub repository ID `R_kgDOV0UyUg`; visibility public.
+- GitHub default branch: `master` at `f8cdb9ec5814bdc985849d8c83766090120feece` on 2026-12-29. Public repository ID `R_kgDOV0UyUg`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Active Monitor Placement — GNOME multi-monitor window placement. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes new-window placement under the pointer and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read november, 1/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read november, 1/month and zero open. Update on 2026-12-29 — At `f8cdb9e`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 91-line guide has a navigation row and 2 verified internal links. | — |
@@ -55,23 +56,49 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD b414b3d 2026-11-25 docs: improve public installation discovery matches origin/feat/linux_active_monitor_placement_standalone-placement. GitHub pushedAt=2026-12-07T22:15:44Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD f8cdb9e 2026-12-29 Merge branch 'docs/linux_active_monitor_placement_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:38:17Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `f8cdb9ec5814bdc985849d8c83766090120feece`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/feat/linux_active_monitor_placement_standalone-placement'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-* b414b3d 2026-11-25 docs: improve public installation discovery
-* 2722e48 2026-11-07 feat: extract active monitor placement
-* 2a43778 2026-11-07 chore: establish licensed project
+*   f8cdb9e 2026-12-29 Merge branch 'docs/linux_active_monitor_placement_guidance'
+|\
+| * 1649db1 2026-12-29 docs: clarify extension activation after login
+|/
+*   d6a235a 2026-12-29 Merge branch 'docs/linux_active_monitor_placement_installer-performance'
+|\
+| * 6128707 2026-12-29 docs(linux_active_monitor_placement): guide efficient installer updates
+|/
+*   5f6fe68 2026-12-28 Merge branch 'chore/linux_active_monitor_placement_remove-smartgit'
+|\
+| *   5a40e28 2026-12-28 Merge branch 'master' into chore/linux_active_monitor_placement_remove-smartgit
+| |\
+| |/
+|/|
+* |   ee1cf28 2026-12-28 Merge branch 'chore/linux_active_monitor_placement_remove-smartgit'
+|\ \
+| | * d2219d3 2026-12-28 docs: update fixed monitor exclusions
+| |/
+| * 431b9e6 2026-12-28 chore: remove SmartGit monitor exclusion
+|/
+*   0ce331d 2026-12-25 Merge branch 'chore/linux_active_monitor_placement_refresh-installer-support'
+|\
+| * c8425dd 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   241704c 2026-12-25 Merge branch 'refactor/linux_active_monitor_placement_rust-overhaul'
+|\
 ```
 
 ### Verified local changes
@@ -150,7 +177,6 @@ The [published README](https://github.com/mikaeltorni/linux_active_monitor_place
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | The review contains the MT Stack backlink, quickstart and validated citation metadata. | After approval, run `git -C /home/mk/projects/.worktrees/linux_active_monitor_placement/linux_active_monitor_placement_docs-seo-publication push origin e1efee447a5a25d4d1bda3868acc2e395fad5885:refs/heads/feat/linux_active_monitor_placement_standalone-placement`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
