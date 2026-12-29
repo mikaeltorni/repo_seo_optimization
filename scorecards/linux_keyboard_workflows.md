@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_keyboard_workflows>
 - Round: 2   Date: 2026-12-08   Score: 37/100 (32/81 raw, 2 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `8f8cd1d1004e804f9e1e15e2fcb354778579efd6`. GitHub repository ID `R_kgDOWH7msw`; visibility public.
+- GitHub default branch: `master` at `b6eae0889362a578e08c862cb3033292a4fe8c2b` on 2026-12-29. Public repository ID `R_kgDOWH7msw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -25,7 +26,7 @@
 | A5 | Social preview | 3 | 0 | GitHub has no custom preview and the tree has no dedicated social card. | Prepare a project preview. |
 | B1 | H1 | 3 | 1.5 | The rendered opening has one H1, Linux Keyboard Workflows. | Include the keyboard use case in the title. |
 | B2 | Value proposition | 3 | 3 | The opening describes Linux keyboard automation, saved commands and worktree review. | — |
-| B3 | Badges | 2 | 0 | No activity badge appeared in the published opening. | Publish the locally verified badge block. |
+| B3 | Badges | 2 | 0 | Scored round — No activity badge appeared in the published opening. Update on 2026-12-29 — At `b6eae08`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening has no project diagram or screenshot. | Show the actual component catalog or a representative interface. |
 | B5 | Instant start | 2 | 0 | The installer catalog listed `sequence_overlay` in a fresh anonymous clone. The published opening lacks a complete read-only clone-to-catalog example. | Show the clone and component query together. |
 | B6 | Navigation | 2 | 0 | The 2321-line guide has no opening navigation. | Add links to installation, commands and lifecycle. |
@@ -57,38 +58,49 @@
 | H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack project table describes keyboard shortcuts, commands, notes and worktree review. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 8f8cd1d 2026-12-08 Merge branch 'feat/linux_keyboard_workflows_stack-session-review' matches origin/master. GitHub pushedAt=2026-12-07T22:15:47Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD b6eae08 2026-12-29 Merge branch 'fix/linux_keyboard_workflows_portable' matches origin/master. GitHub pushedAt=2026-12-29T16:39:03Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `b6eae0889362a578e08c862cb3033292a4fe8c2b`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   8f8cd1d 2026-12-08 Merge branch 'feat/linux_keyboard_workflows_stack-session-review'
+*   b6eae08 2026-12-29 Merge branch 'fix/linux_keyboard_workflows_portable'
 |\
-| * 22cde30 2026-12-08 docs: explain renamed Mt_stack checkout discovery
-* | 09b0eee 2026-12-08 Merge branch 'feat/linux_keyboard_workflows_stack-session-review'
-|\|
-| * dca2146 2026-12-08 fix(review): resolve renamed stack checkouts by origin
-* | 1145c0b 2026-12-07 Merge branch 'feat/linux_keyboard_workflows_stack-session-review'
-|\|
-| * 2fe78be 2026-12-07 docs: explain Mt_stack session review and ordered pushes
-* | 28d6b0d 2026-12-07 Merge branch 'feat/linux_keyboard_workflows_stack-session-review'
-|\|
-| * 4574734 2026-12-07 fix(review): include canonical Mt_stack checkout members
-* | 09b734e 2026-12-07 Merge branch 'feat/linux_keyboard_workflows_stack-session-review'
-|\|
-| * c392423 2026-12-07 fix(review): preserve the selected session through confirmation
-* | 2760994 2026-12-07 Merge branch 'feat/linux_keyboard_workflows_stack-session-review'
-|\|
-| * ee49ef2 2026-12-07 fix(review): review consecutive deliveries from one worktree
+| * 5e73877 2026-12-29 fix: resolve portable keyboard paths
+|/
+*   4e0b1fd 2026-12-29 Merge branch 'fix/linux_keyboard_workflows_review-commit-ignored-tmp'
+|\
+| * f521f35 2026-12-29 fix(review): stage linked worktrees without failing on ignored tmp
+* |   373d7c1 2026-12-29 Merge branch 'docs/linux_keyboard_workflows_installer-performance'
+|\ \
+| |/
+|/|
+| * c9b0273 2026-12-29 docs(linux_keyboard_workflows): guide efficient installer updates
+|/
+*   cfa8cdb 2026-12-29 Merge branch 'fix/linux_keyboard_workflows_startup-restore-network-gate'
+|\
+| * 150b728 2026-12-29 fix(notes): wait for network before login-time session restore
+* |   d84ba08 2026-12-29 Merge branch 'perf/linux_keyboard_workflows_review-preload'
+|\ \
+| |/
+|/|
+| * 52c582c 2026-12-29 perf(review): preload worktree diffs for Right Arrow navigation
+|/
+*   074fb3b 2026-12-28 Merge branch 'fix/linux_keyboard_workflows_session-queue'
+|\
+| * 1a78117 2026-12-28 fix: include unmerged CLI commits in taskbar review
+|/
 ```
 
 ### GitHub About and topics (2026-12-08)
@@ -194,7 +206,6 @@ The [published README](https://github.com/mikaeltorni/linux_keyboard_workflows/b
 
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | The current review includes the three verified README badges and the CFF 1.2.0 citation synced to GitHub About in `d018f75`. It starts from published head `8f8cd1d1004e` and changes only `README.md` and `CITATION.cff`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_keyboard_workflows/linux_keyboard_workflows_docs-seo-publication push origin 16a6f84368ce8bbb0e456eabde35f773d782414c:refs/heads/master`. |
 
 ## Round history
 
