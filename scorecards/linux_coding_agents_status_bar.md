@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_coding_agents_status_bar>
 - Round: 3   Date: 2026-12-08   Score: 60.5/100 (49/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `9948a3e2ec127d47358c76ce49a7ee0cf4d1d87f`. GitHub repository ID `R_kgDOS26I2A`; visibility public.
+- GitHub default branch: `master` at `73cb606406490db0594c7679802e88e894133696` on 2026-12-29. Public repository ID `R_kgDOS26I2A`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -24,7 +25,7 @@
 | A5 | Social preview | 3 | 0 | GitHub usesCustomOpenGraphImage is false. No project social card was found in the published tree. | Prepare and set a reviewed social preview. |
 | B1 | H1 | 3 | 3 | The rendered README has one H1: Linux Coding Agents Status Bar — Terminal status line toolkit. | — |
 | B2 | Value proposition | 3 | 3 | The opening identifies terminal status-line configuration for coding agents and the separate panel monitor. | — |
-| B3 | Badges | 2 | 2 | All three canonical activity badge images and their destinations returned HTTP 200. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three canonical activity badge images and their destinations returned HTTP 200. Update on 2026-12-29 — At `73cb606`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The published installer catalog screenshot resolves and its alt text explains component names and defaults. | — |
 | B5 | Instant start | 2 | 0 | The public quickstart clones linux_coding_agents_status_bar but then enters the former claude_code_status_bar directory. The clean canonical checkout returned all seven catalog rows. | Publish the verified canonical quickstart already on local master. |
 | B6 | Navigation | 2 | 2 | The 342-line README has useful navigation before the main examples. Its 2 distinct internal links match published heading IDs. | — |
@@ -56,43 +57,42 @@
 | H2 | Directories and lists | 3 | 0 | Searches for the exact canonical slug and independent directory listings did not establish a qualifying listing. | Review a relevant directory before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack hub describes the status-bar role and links to this project. | Add a distinct reader guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | GitHub shows four other profile pins. The profile README API returned 404. | Profile promotion needs the owner’s approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 9948a3e 2026-12-07 Merge branch 'fix/claude_code_status_bar_canonical-repository-names' matches origin/master. GitHub pushedAt=2026-12-07T22:15:42Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 73cb606 2026-12-29 Merge branch 'docs/linux_coding_agents_status_bar_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:38:29Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub reports zero releases and the README makes no current stable-release claim. | Recheck after an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issues and pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | Publishing a pinned quickstart requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-GitHub's API head matched the fetched origin/master.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `73cb606406490db0594c7679802e88e894133696`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   9948a3e 2026-12-07 Merge branch 'fix/claude_code_status_bar_canonical-repository-names'
+*   73cb606 2026-12-29 Merge branch 'docs/linux_coding_agents_status_bar_guidance'
 |\
-| * 63a3632 2026-12-07 docs: use current MT Stack repository names
-| * 0309d28 2026-12-07 fix: recognize the canonical status bar menu owner
+| * 006b748 2026-12-29 docs: explain status display prerequisites
 |/
-*   dcd4975 2026-12-02 Merge branch 'docs/claude_code_status_bar_stack-dependencies'
+*   e3e45fc 2026-12-29 Merge branch 'docs/linux_coding_agents_status_bar_installer-performance'
 |\
-| * 8d1e959 2026-12-02 docs: explain Mt_stack installation prerequisites
+| * 8788408 2026-12-29 docs(linux_coding_agents_status_bar): guide efficient installer updates
 |/
-*   ff381c8 2026-12-01 Merge branch 'docs/claude_code_status_bar_membership-links'
+*   d477a12 2026-12-25 Merge branch 'chore/linux_coding_agents_status_bar_refresh-installer-support'
 |\
-| * 8054132 2026-12-01 docs: link to Mt_stack from README
+| * 06227e4 2026-12-25 chore(installer): refresh shared installer support
 |/
-*   6183c8b 2026-11-25 Merge branch 'docs/claude_code_status_bar_seven-owner-seo'
+*   d15cd00 2026-12-25 Merge branch 'refactor/linux_coding_agents_status_bar_rust-overhaul'
 |\
-| * ab10656 2026-11-25 docs: improve terminal status line toolkit discovery
-|/
-*   9ec8bfc 2026-11-19 Merge branch 'fix/claude_code_status_bar_standalone-stack'
-|\
-| * e084d1d 2026-11-19 fix: exercise bundled status bar installer coverage
-|/
-*   c9d9ed1 2026-11-15 Merge docs: correct renderer source guidance
-|\
+| * 3699b66 2026-12-25 test: build the release programs before the Python tests
+| * ee86b02 2026-12-25 refactor: print entry and exit of Rust functions on stderr
+| * 651f173 2026-12-25 refactor: remove Python code replaced by the Rust tools
+| * 5deffdf 2026-12-25 refactor: move status-bar install and removal steps from Bash to Rust
+| * b614161 2026-12-25 test: cover values that lose precision without exact parsing
 ```
 
 ### Verified local improvements
@@ -192,8 +192,6 @@ The [published README](https://github.com/mikaeltorni/linux_coding_agents_status
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated README review | Review `efa712c` changes only `README.md`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_coding_agents_status_bar/linux_coding_agents_status_bar_docs-provider-publication push origin efa712cb017ceafbd9215ef97c4304b765c51995:refs/heads/master`. |
-| Publish reviewed source docs | Local commits `dddcddf` and `d3d56fb` await publication authorization. | `git -C /home/mk/projects/linux_coding_agents_status_bar push origin master` |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Claude Code Status Bar is a terminal status line toolkit that lets developers configure and preview fields for Claude Code and Codex-based launchers on Ubuntu. |
