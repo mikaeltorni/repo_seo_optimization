@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_monitor>
 - Round: 8   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `1e353bb27fbca96f65690e7009eb3138533d88fb`. GitHub repository ID `R_kgDOStN3Ow`; visibility public.
+- GitHub default branch: `master` at `b95a4c2b1188232087aa3f2f0bc1baf5fffa2c34` on 2026-12-29. Public repository ID `R_kgDOStN3Ow`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the existing card as the preview. |
 | B1 | H1 | 3 | 3 | One published H1 reads Linux Taskbar Monitor — Ubuntu GNOME System Monitor. | — |
 | B2 | Value proposition | 3 | 3 | Opening prose explains the CPU, memory, disk, network and GPU metrics before the quickstart. | — |
-| B3 | Badges | 2 | 2 | All three opening activity badges and their destinations returned HTTP 200. SVG labels show yesterday, 21/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three opening activity badges and their destinations returned HTTP 200. SVG labels show yesterday, 21/month and zero open. Update on 2026-12-29 — At `b95a4c2`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The opening attachment returned HTTP 200. Its descriptive alt text identifies compact Resource Monitor metrics in the GNOME panel. | — |
 | B5 | Instant start | 2 | 1 | The published component command ran in a clean clone and listed refresh interval and gradient color controls. The published example starts from an existing checkout. | Publish the local three-command clone-and-preview guide. |
 | B6 | Navigation | 2 | 2 | The 551-line README includes contents and 15 verified section anchors. | — |
@@ -55,42 +56,42 @@
 | H2 | Directories and lists | 3 | 0 | An exact canonical-slug directory search did not establish a qualifying listing. The upstream GNOME Extensions listing belongs to Resource Monitor. | Evaluate relevant installer directories before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | The published README contains the installation guide. No separate canonical write-up was verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 1e353bb 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_build-pins' matches origin/master. GitHub pushedAt=2026-12-07T21:24:11Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD b95a4c2 2026-12-29 Merge branch 'docs/linux_taskbar_monitor_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:28Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | No GitHub releases and no published stable-release statement. | Recheck after an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues and zero discussions. | Publishing a pinned quickstart requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-GitHub's API head matched the fetched origin/master.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `b95a4c2b1188232087aa3f2f0bc1baf5fffa2c34`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   1e353bb 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_build-pins'
+*   b95a4c2 2026-12-29 Merge branch 'docs/linux_taskbar_monitor_guidance'
 |\
-| * 63a8919 2026-12-07 fix(scripts): pin rust:1.99.1-bookworm image in build_rm_monitor.sh
-* |   db12746 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_loader-pin'
-|\ \
-| |/
-|/|
-| * d95cd20 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
-| * 6b5bd26 2026-12-07 fix(linux_taskbar_monitor): pin vendored framework ref and sha256-verify downloaded support files
+| * 845adb3 2026-12-29 docs: explain how to load monitor changes on GNOME
+| * 4cb7bb1 2026-12-29 fix: preserve executable mode for the installer safety helper
 |/
-*   38093d6 2026-12-07 Merge branch 'feat/linux_taskbar_monitor_hub-trust-and-pins'
+*   a54c6ef 2026-12-29 Merge branch 'docs/linux_taskbar_monitor_installer-performance'
 |\
-| * 0017c22 2026-12-07 fix(linux_taskbar_monitor): make Resource Monitor zip SHA-256 verification mandatory
+| * d2637c4 2026-12-29 docs(linux_taskbar_monitor): guide efficient installer updates
 |/
-*   142c18d 2026-12-07 Merge branch 'fix/linux_taskbar_monitor_flash-scope-dim'
+*   b17f623 2026-12-25 Merge branch 'chore/linux_taskbar_monitor_refresh-installer-support'
 |\
-| * 0ced812 2026-12-07 docs: document disk-only flash scope and --dim-opacity for patch-flash
-| * 3a2c8ef 2026-12-07 fix: flash only the disk free-space readout, raise dim opacity to 128
+| * 049b468 2026-12-25 chore(installer): refresh shared installer support
 |/
-*   7f1d66e 2026-12-03 Merge branch 'feat/linux_taskbar_monitor_low-resource-flash-alerts'
+*   c6d7347 2026-12-25 Merge branch 'refactor/linux_taskbar_monitor_rust-overhaul'
 |\
-| * 7c106c9 2026-12-03 docs: document the low-resource flashing component and patch-flash subcommand
+| * ada3a20 2026-12-25 refactor: test shipped colour code and drop its unused copy
+| * 5bd29e8 2026-12-25 refactor: write window rules with rm-monitor
+| * a1872dc 2026-12-25 refactor: install and configure the core with rm-monitor
+| * 445c86c 2026-12-25 fix: keep the working extension when a core patch fails
 ```
 
 ### Verified local changes
@@ -159,7 +160,6 @@ The [published README](https://github.com/mikaeltorni/linux_taskbar_monitor/blob
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | Branch `docs/linux_taskbar_monitor_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
 | Set the social preview | The 1280×640 image is ready. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 
 ## Round history
