@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/programming_prompts>
 - Round: 13   Date: 2026-12-08   Score: 72.2/100 (58.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `5e13d1371123b110cab2effaba2af473e37c14c6`. GitHub repository ID `R_kgDOOL21WQ`; visibility public.
+- GitHub default branch: `master` at `11a945f8d15920ee21b4102e173380a8be0883f1` on 2026-12-29. Public repository ID `R_kgDOOL21WQ`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub has no custom preview. The published `docs/social-card.png` is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The rendered README opens with one H1, Programming Prompts — AI Coding-Agent Prompts. | — |
 | B2 | Value proposition | 3 | 3 | The opening defines the reusable prompt library and names Codex and Claude Code users. | — |
-| B3 | Badges | 2 | 1 | All three activity badge images resolved with yesterday, 87/month and zero issues. The graph and issue pages returned 200. The branch commits web page returned 429 and the branch API returned 200. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three activity badge images resolved with yesterday, 87/month and zero issues. The graph and issue pages returned 200. The branch commits web page returned 429 and the branch API returned 200. Update on 2026-12-29 — At `11a945f`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The published opening has the source-to-skill diagram with descriptive alt text. Its asset returned 200. | — |
 | B5 | Instant start | 2 | 2 | The published clone and sed commands printed the testing skill in a fresh anonymous clone. | — |
 | B6 | Navigation | 2 | 2 | The 1301-line guide has 7 verified navigation anchors. | — |
@@ -55,42 +56,45 @@
 | H2 | Directories and lists | 3 | 1.5 | The AgentsCLI directory names the canonical project. Its advertised skill path is absent from the published tree. | Verify or correct the directory entry before counting full credit. |
 | H3 | Canonical write-up | 2 | 1 | The MT Stack guide explains the project’s role and links to the canonical repository. | Evaluate a dedicated write-up if needed. |
 | H4 | Profile surfaces | 2 | 1 | The project appears in the public profile pins. The profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 5e13d13 2026-12-07 Merge branch 'feat/programming_prompts_loader-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:45Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 11a945f 2026-12-29 Merge branch 'docs/programming_prompts_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:24:01Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no current project release milestone was verified. | Review cadence on a supported release. |
 | I3 | Triage | 1 | 1 | GitHub shows zero open issue and pull request records. Issues are enabled. | — |
 | I4 | Entry point | 1 | 0 | GitHub shows zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `11a945f8d15920ee21b4102e173380a8be0883f1`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   5e13d13 2026-12-07 Merge branch 'feat/programming_prompts_loader-pin'
+*   11a945f 2026-12-29 Merge branch 'docs/programming_prompts_installer-performance'
 |\
-| * 9e43f16 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
-| * 25ec17c 2026-12-07 fix(programming_prompts): pin vendored framework ref and sha256-verify downloaded support files
-* |   cb31bfe 2026-12-07 Merge branch 'fix/programming_prompts_canonical-repository-names'
-|\ \
-| |/
-|/|
-| * 6ab8f5d 2026-12-07 docs: use current MT Stack repository names
+| * 717b037 2026-12-29 docs(programming_prompts): guide efficient installer updates
 |/
-*   a2c0ddf 2026-12-07 Merge branch 'feat/programming_prompts_no-transcript-push'
+*   7e6f622 2026-12-29 Merge branch 'feat/programming_prompts_codebase-port'
 |\
-| * 934f8a5 2026-12-07 docs: document global transcript handling
-* | a73df8d 2026-12-07 Merge branch 'feat/programming_prompts_no-transcript-push'
-|\|
-| * 5d97bcf 2026-12-07 feat: prevent pushing session transcripts in global instructions
+| * 632a2ec 2026-12-29 feat(skills): batch cross-language codebase ports until final verification
 |/
-*   6004d22 2026-12-07 Merge branch 'fix/programming_prompts_visible-investigation'
+*   262fc30 2026-12-28 Merge branch 'fix/programming_prompts_audible-shell-reload-policy'
 |\
-| * a0d14ac 2026-12-07 docs(workflow): describe the visible investigation phase
-* | 0e3321f 2026-12-07 Merge branch 'fix/programming_prompts_visible-investigation'
-|\|
+| * c6af2e4 2026-12-28 fix(linux-configuration): require audible shell reload and guard truncated global instructions
+|/
+*   f88fb89 2026-12-28 Merge branch 'docs/programming_prompts_inside'
+|\
+| * 0361d20 2026-12-28 docs(workflow): describe labels inside active steps
+|/
+*   e8b310a 2026-12-28 Merge branch 'feat/programming_prompts_owners'
+|\
+| * a002e7a 2026-12-28 feat(workflow): assign stable subagent plan numbers
+|/
+*   a8ad3d5 2026-12-28 Merge branch 'feat/programming_prompts_retries'
+|\
+| * 0025aed 2026-12-28 feat(workflow): extend failed features through resolver retries
+|/
 ```
 
 ### Verified local changes
