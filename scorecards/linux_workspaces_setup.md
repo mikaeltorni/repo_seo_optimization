@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_workspaces_setup>
 - Round: 4   Date: 2026-12-08   Score: 55.6/100 (45/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `e89ff3807ef5e23f332867379d5388b4b0b3406c`. GitHub repository ID `R_kgDOS9TFRg`; visibility public.
+- GitHub default branch: `master` at `96a744ae9cca40f9ce56d90cbb7a5e798c872eb4` on 2026-12-29. Public repository ID `R_kgDOS9TFRg`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Workspaces Setup — GNOME workspace rules and navigation. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes numbered workspace feedback and per-application placement and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 26/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 26/month and zero open. Update on 2026-12-29 — At `96a744a`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 344-line guide has a navigation row and 4 verified internal links. | — |
@@ -55,43 +56,44 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD e89ff38 2026-12-08 Merge commit '80192db614cbf008706f7e02832357935d6aa2be' into chore/linux_workspaces_setup_stack-publish matches origin/main. GitHub pushedAt=2026-12-07T22:16:30Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 96a744a 2026-12-29 Merge branch 'docs/linux_workspaces_setup_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:34Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `96a744ae9cca40f9ce56d90cbb7a5e798c872eb4`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   e89ff38 2026-12-08 Merge commit '80192db614cbf008706f7e02832357935d6aa2be' into chore/linux_workspaces_setup_stack-publish
+*   96a744a 2026-12-29 Merge branch 'docs/linux_workspaces_setup_guidance'
 |\
-| * 80192db 2026-11-25 docs: improve public installation discovery
-* |   fb806f7 2026-12-07 Merge branch 'feat/linux_workspaces_setup_build-pins'
-|\ \
-| * | 3078c43 2026-12-07 fix(scripts): pin rust:1.99.1-bookworm image in build_wss_tools.sh
-* | |   614f809 2026-12-07 Merge branch 'feat/linux_workspaces_setup_loader-pin'
-|\ \ \
-| |/ /
-|/| |
-| * | db1586e 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
-|/ /
-* |   fba1d7d 2026-12-07 Merge branch 'feat/linux_workspaces_setup_hub-trust-and-pins'
-|\ \
-| * | d0a57dd 2026-12-07 fix(linux_workspaces_setup): pin auto-move-windows clone to per-branch commit SHAs
-|/ /
-* |   abe9892 2026-12-02 Merge branch 'docs/linux_workspaces_setup_stack-dependencies'
-|\ \
-| * | 9e3efcf 2026-12-02 docs: explain Mt_stack installation prerequisites
-|/ /
-* |   6d401a1 2026-11-27 Merge branch 'fix/linux_workspaces_setup_primary-paste-bootstrap'
-|\ \
-| * | 0b610a8 2026-11-27 docs: explain primary paste blocker installation
+| * 28af379 2026-12-29 docs: clarify GNOME activation and workspace prerequisites
+|/
+*   f0e7421 2026-12-29 Merge branch 'docs/linux_workspaces_setup_installer-performance'
+|\
+| * ad65ddb 2026-12-29 docs(linux_workspaces_setup): guide efficient installer updates
+|/
+*   3162800 2026-12-28 Merge branch 'chore/linux_workspaces_setup_remove-smartgit'
+|\
+| * 1a1bb82 2026-12-28 docs: remove SmartGit from app placement guide
+| * a49962d 2026-12-28 chore: remove SmartGit workspace defaults
+|/
+*   c97d92e 2026-12-25 Merge branch 'chore/linux_workspaces_setup_refresh-installer-support'
+|\
+| * 3a66aac 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   c4cb538 2026-12-25 Merge branch 'refactor/linux_workspaces_setup_rust-overhaul'
+|\
+| * 902601d 2026-12-25 fix: keep GSettings lists unchanged when they cannot be read
+| * 584cff5 2026-12-25 refactor: remove the unused sticky rules alias
 ```
 
 ### Verified local changes
@@ -154,7 +156,6 @@ The [published README](https://github.com/mikaeltorni/linux_workspaces_setup/blo
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local quickstart | Commit `be17bc6` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_workspaces_setup push origin main` |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
