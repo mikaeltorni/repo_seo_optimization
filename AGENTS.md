@@ -308,3 +308,19 @@ site, submit directory listings, edit the owner's profile,
 or send external messages without explicit authorization in the current task.
 Remote About descriptions/topics are separate metadata writes; record them and
 verify them, but do not infer permission to publish repository history.
+
+## Installer performance
+
+This repository has no installer. For targeted scorecard checks with
+`python3 scripts/check_scorecards.py`, reuse prerequisites only after
+verifying them. If detection fails or finds missing, stale or uncertain
+inputs, refresh and verify them before continuing. Honor explicit updates.
+
+Batch compatible targets per Cargo workspace and profile in
+one `cargo build --locked` invocation. Let Cargo schedule jobs and reuse
+its cache. Show progress and lock waits on stderr, keeping stdout clean.
+Measure link-time optimization costs before changing release settings.
+
+Verify clean, repeated and overlapping checks in isolation. Inspect shared
+build directories and final outputs. Simulate detection and build failures
+to confirm stale artifacts cannot mask errors.
