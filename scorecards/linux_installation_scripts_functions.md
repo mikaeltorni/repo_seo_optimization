@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_installation_scripts_functions>
 - Round: 4   Date: 2026-12-08   Score: 64.8/100 (52.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `3f13782f742228dfe242af81909ec938c8552be6`. GitHub repository ID `R_kgDOS_sumg`; visibility public.
+- GitHub default branch: `master` at `3f7b0e3984aedacf2f4f6b17e4169e806a12d240` on 2026-12-29. Public repository ID `R_kgDOS_sumg`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -24,7 +25,7 @@
 | A5 | Social preview | 3 | 0 | GitHub has no custom preview and the published tree has no social-card image. | Prepare a project preview if needed. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Installation Scripts Functions — Bash installer component framework. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes shared Bash terminal menus, component selection and offline support and identifies the installer audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 22/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 22/month and zero open. Update on 2026-12-29 — At `3f7b0e3`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The published opening screenshot shows the framework module catalog and has descriptive alt text. Its file returned 200. | — |
 | B5 | Instant start | 2 | 2 | The published three-command clone and catalog block passed in a fresh public checkout. | — |
 | B6 | Navigation | 2 | 2 | The 498-line guide has a navigation row and 6 verified internal links. | — |
@@ -56,44 +57,44 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The published MT Stack guide explains the owner's role and links to the repository. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 3f13782 2026-12-07 Merge branch 'feat/linux_installation_scripts_functions_helpers-pin' matches origin/master. GitHub pushedAt=2026-12-07T22:15:42Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 3f7b0e3 2026-12-29 Merge branch 'fix/linux_installation_scripts_functions_support' matches origin/master. GitHub pushedAt=2026-12-29T16:38:59Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `3f7b0e3984aedacf2f4f6b17e4169e806a12d240`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   3f13782 2026-12-07 Merge branch 'feat/linux_installation_scripts_functions_helpers-pin'
+*   3f7b0e3 2026-12-29 Merge branch 'fix/linux_installation_scripts_functions_support'
 |\
-| * f557610 2026-12-07 fix: pin linked-repo clone/pull in installer_helpers.sh
-* |   2d32ba1 2026-12-07 Merge branch 'feat/linux_installation_scripts_functions_loader-pin'
-|\ \
-| * | 922cf52 2026-12-07 fix(loader): pin remote fallback to a commit SHA and verify sha256 before source
-| |/
-* |   a2b74b2 2026-12-07 Merge branch 'fix/linux_installation_scripts_functions_canonical-repository-names'
-|\ \
-| |/
-|/|
-| * eb9167d 2026-12-07 fix: prefer the keyboard workflows checkout for alert audio
+| * 2a69445 2026-12-29 fix: preserve executable mode in support exports
 |/
-*   4a5c61e 2026-12-01 Merge branch 'docs/linux_installation_scripts_functions_membership-links'
+*   c2eac9b 2026-12-29 Merge branch 'docs/linux_installation_scripts_functions_installer-performance'
 |\
-| * bfbe968 2026-12-01 docs: link to Mt_stack from README
+| * c4da953 2026-12-29 docs(linux_installation_scripts_functions): guide efficient installer updates
 |/
-*   fc8b051 2026-11-28 Merge branch 'fix/linux_installation_scripts_functions_target-owned-receipts'
+*   74d9897 2026-12-25 Merge branch 'refactor/linux_installation_scripts_functions_rust-overhaul'
 |\
-| * 83f4625 2026-11-28 docs: describe installer receipt ownership
-* | 6238dc5 2026-11-28 Merge branch 'fix/linux_installation_scripts_functions_target-owned-receipts'
-|\|
-| * bb213ec 2026-11-28 fix: write default installer receipts as the desktop user
+| * 11ab7cc 2026-12-25 fix: treat empty angle brackets as key text in the Rust hotkey command
+| * a5f8678 2026-12-25 test: run three pytest files the suite skipped silently
+| * 55789ce 2026-12-25 perf: resolve hotkey fields inside the calling shell
+| * 5a32d3f 2026-12-25 fix: explain rejected hotkey values on stderr
 |/
+*   25d1209 2026-12-24 Merge branch 'docs/linux_installation_scripts_functions_complete-setup-docs'
+|\
+| * 6930768 2026-12-24 docs: complete user setup, settings and saved selection guide
+|/
+*   889a666 2026-12-23 Merge user-friendly installer framework docs
+|\
 ```
 
 ### Verified local improvements
@@ -165,7 +166,6 @@ The [published README](https://github.com/mikaeltorni/linux_installation_scripts
 
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish reviewed source docs | Approval is required to publish source changes. | `git -C /home/mk/projects/linux_installation_scripts_functions push origin master` |
 | Social preview | GitHub reports no custom image. | Settings → General → Social preview. Upload the verified 1280×640 local asset `docs/component-catalog.png`. |
 | Versioned release or registry distribution | Requires choosing and supporting an artifact. | Review notes and confirm the distribution format before tagging and publishing. |
 | Profile feature, directory submission or pinned quickstart | These are public account actions. | Draft title: Linux Installation Scripts Functions is a Bash installer component framework for building terminal menus, selecting setup modules, and packaging offline support. |
