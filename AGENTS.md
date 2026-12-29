@@ -324,3 +324,30 @@ Measure link-time optimization costs before changing release settings.
 Verify clean, repeated and overlapping checks in isolation. Inspect shared
 build directories and final outputs. Simulate detection and build failures
 to confirm stale artifacts cannot mask errors.
+
+## First use and consistency across repositories
+
+Apply these checks during documentation and SEO reviews. Respect the requested
+scope. Fix confirmed issues in the repository that owns the behavior when
+edits are authorized. Keep published scores tied to published evidence.
+
+- Follow the README as a newcomer in a clean environment. Start with a safe,
+  copyable example and an observable result. Explain prerequisites, downloads,
+  permissions, defaults, cancellation, recovery, update and removal limits
+  before the steps where they matter.
+- Compare help, menus, examples and guides with actual commands and settings.
+  Check links and anchors. Across related repositories, verify names, branches,
+  component IDs, environment variables, prerequisite providers and clean versus
+  repeat installs. Exercise the standalone and aggregate paths in isolation.
+- Link readable architecture and dependency diagrams from the README when
+  readers need to understand several parts. Prefer GitHub Mermaid. Show the
+  direction of each dependency and distinguish optional integrations. Check
+  the diagram against source and manifests when either changes.
+- Inspect installer stdout and stderr separately. Keep ordinary output short
+  with useful progress, warnings, prompts and actionable failures. Put detailed
+  diagnostics behind an opt-in flag such as `--verbose`. Check that it preserves
+  machine-readable output, exit codes and secret handling.
+- Record dated evidence here with the tested revisions, environment, commands,
+  actual results and gaps. Separate local and published versions, previews and
+  installs, detection and observed behavior. When defaults change, compare the
+  exact selections and label older runs with their original scope.
