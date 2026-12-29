@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_automatic_window_tiling>
 - Round: 5   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `e61fbb833c53813ae9860e02f86f9252845651f7`. GitHub repository ID `R_kgDOSyUGBQ`; visibility public.
+- GitHub default branch: `master` at `5f8bb16d62fbd8205735f3243d33b957187b3753` on 2026-12-29. Public repository ID `R_kgDOSyUGBQ`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Automatic Window Tiling for GNOME Shell. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes shortcut-driven same-application or all-window tiling and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 20/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 20/month and zero open. Update on 2026-12-29 — At `5f8bb16`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The quickstart diagram depicts same-application versus all-window tiling, with descriptive alt text. Its file returned HTTP 200. | — |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 525-line guide has a navigation row and 10 verified internal links. | — |
@@ -55,42 +56,44 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD e61fbb8 2026-12-07 Merge branch 'feat/linux_automatic_window_tiling_build-pins' matches origin/master. GitHub pushedAt=2026-12-07T21:24:16Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 5f8bb16 2026-12-29 Merge branch 'docs/linux_automatic_window_tiling_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:22:29Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `5f8bb16d62fbd8205735f3243d33b957187b3753`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   e61fbb8 2026-12-07 Merge branch 'feat/linux_automatic_window_tiling_build-pins'
+*   5f8bb16 2026-12-29 Merge branch 'docs/linux_automatic_window_tiling_installer-performance'
 |\
-| * 62895e8 2026-12-07 fix(scripts): --locked cargo builds + pinned rust image in build_awt_tools.sh
-* |   cb0d8bd 2026-12-07 Merge branch 'feat/linux_automatic_window_tiling_loader-pin'
-|\ \
-| |/
-|/|
-| * c9c7120 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
-| * 79d2e05 2026-12-07 fix(linux_automatic_window_tiling): pin vendored framework ref and sha256-verify downloaded support files
+| * 05afdc2 2026-12-29 docs(linux_automatic_window_tiling): guide efficient installer updates
 |/
-*   4e47e47 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_ibus-test-cleanup'
+*   8f79746 2026-12-25 Merge branch 'chore/linux_automatic_window_tiling_refresh-installer-support'
 |\
-| * 6d9ea09 2026-12-06 docs: describe isolated GNOME X11 testing
-* | fa0db9f 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_ibus-test-cleanup'
-|\|
-| * ee04443 2026-12-06 fix(test): contain nested GNOME test processes
+| * e48c1cc 2026-12-25 chore(installer): refresh shared installer support
 |/
-*   91cff01 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_minimized-tiling'
+*   a12cfdf 2026-12-25 Merge branch 'refactor/linux_automatic_window_tiling_rust-overhaul'
 |\
-| * 837f901 2026-12-06 docs: explain tiling shortcut modifiers
-* | 0b61c2e 2026-12-06 Merge branch 'fix/linux_automatic_window_tiling_minimized-tiling'
+| * 89aed30 2026-12-25 docs: describe the installer helper commands
+| * 37bb321 2026-12-25 refactor: deploy the extension from the Rust helper
+| * fa0d69b 2026-12-25 refactor: write tiling settings from the Rust helper
+|/
+*   0b2e6f7 2026-12-24 Merge branch 'feat/linux_automatic_window_tiling_close-retile' docs
+|\
+| * 9667708 2026-12-24 docs: describe close-retile D-Bus method
+* | 56df518 2026-12-24 Merge branch 'feat/linux_automatic_window_tiling_close-retile'
 |\|
+| * 424f442 2026-12-24 feat: tile remaining application windows after a window closes
+|/
 ```
 
 ### Verified local changes
@@ -146,7 +149,6 @@ The [published README](https://github.com/mikaeltorni/linux_automatic_window_til
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the verified local quickstart | Commit `5fda134` awaits publication authorization. Review outgoing commits before publishing. | `git -C /home/mk/projects/linux_automatic_window_tiling push origin master` |
 | Set the social preview | The prepared card is distinct and visually verified. | Upload `docs/social-card.png` in GitHub Settings → General → Social preview. |
 
 ## Round history
