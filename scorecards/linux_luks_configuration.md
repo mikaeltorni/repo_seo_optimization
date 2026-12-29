@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_luks_configuration>
 - Round: 3   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `968d9b670e0facbc842c29d9cc82da2204b83a9c`. GitHub repository ID `R_kgDOTIZmKw`; visibility public.
+- GitHub default branch: `master` at `b1f632c908e6a213967b001d0326dd3858f5a9ec` on 2026-12-29. Public repository ID `R_kgDOTIZmKw`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -25,7 +26,7 @@
 | A5 | Social preview | 3 | 1.5 | The published `docs/component-catalog.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
 | B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux LUKS Configuration — LUKS provisioning installer. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes opt-in LUKS tools and explicitly confirmed volume provisioning. | — |
-| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 12/month and zero issues. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Shields reported yesterday, 12/month and zero issues. Update on 2026-12-29 — At `b1f632c`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The opening embeds the published `docs/component-catalog.png` with descriptive alt text. The asset returned 200. | — |
 | B5 | Instant start | 2 | 2 | The published opening has a clone-to-catalog route. The public clone listed `cryptsetup_tools`. | — |
 | B6 | Navigation | 2 | 2 | The opening offers navigation and all 2 internal anchors resolve. | — |
@@ -57,43 +58,40 @@
 | H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
 | H3 | Canonical write-up | 2 | 1 | The MT Stack guide describes the provisioning component and links to its device checks. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 968d9b6 2026-12-07 Merge branch 'feat/linux_luks_configuration_luks-env' matches origin/master. GitHub pushedAt=2026-12-07T22:15:45Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD b1f632c 2026-12-29 Merge branch 'docs/linux_luks_configuration_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:22:18Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `b1f632c908e6a213967b001d0326dd3858f5a9ec`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   968d9b6 2026-12-07 Merge branch 'feat/linux_luks_configuration_luks-env'
+*   b1f632c 2026-12-29 Merge branch 'docs/linux_luks_configuration_installer-performance'
 |\
-| * c047051 2026-12-07 fix(luks): keep the passphrase out of the process environment
-* |   5995591 2026-12-07 Merge branch 'feat/linux_luks_configuration_loader-pin'
-|\ \
-| |/
-|/|
-| * 378cdd0 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
+| * b9fa94a 2026-12-29 docs(linux_luks_configuration): guide efficient installer updates
 |/
-*   21664f2 2026-12-01 Merge branch 'docs/linux_luks_configuration_membership-links'
+*   bf7c8f3 2026-12-25 Merge branch 'chore/linux_luks_configuration_refresh-installer-support'
 |\
-| * 1656182 2026-12-01 docs: link to Mt_stack from README
+| * 45060c2 2026-12-25 chore(installer): refresh shared installer support
 |/
-*   319d85a 2026-11-25 Merge branch 'docs/linux_luks_configuration_seven-owner-seo'
+*   875714a 2026-12-25 Merge branch 'refactor/linux_luks_configuration_rust-overhaul'
 |\
-| * 3e28315 2026-11-25 docs: improve luks provisioning installer discovery
+| * 1c742bf 2026-12-25 test: recognise the LUKS checkout by its Rust source
+| * 757063e 2026-12-25 fix: keep crypttab and fstab records of similarly named mappings
+| * 947ee03 2026-12-25 fix: protect the disk behind a Btrfs subvolume root
+| * 404fa6d 2026-12-25 refactor: move LUKS provisioning and prompts from Bash to Rust
+| * e06c294 2026-12-25 fix: keep missing LUKS format consent missing in --collect-config
 |/
-*   b9c6920 2026-11-19 Merge branch 'fix/linux_luks_configuration_standalone-stack'
+*   aaee0bc 2026-12-24 Merge branch 'docs/linux_luks_configuration_complete-setup-docs'
 |\
-| * 6b1b201 2026-11-19 docs: describe disposable LUKS installer verification
-* | a7509ab 2026-11-19 Merge branch 'fix/linux_luks_configuration_standalone-stack'
-|\|
-| * 575f8bc 2026-11-19 fix: enforce explicit LUKS format consent
+| * 3dc578a 2026-12-24 docs: cover restarts, header backups, temporary files and logs
 |/
 ```
 
