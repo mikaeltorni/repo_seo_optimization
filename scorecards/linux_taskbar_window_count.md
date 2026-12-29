@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_taskbar_window_count>
 - Round: 4   Date: 2026-12-08   Score: 64.2/100 (52/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `01276da36d36e909e00ae7edfee75c3a95c67b04`. GitHub repository ID `R_kgDOS32qVA`; visibility public.
+- GitHub default branch: `master` at `4052d6f69e63f9faa1ec3d652684e1bda98b054f` on 2026-12-29. Public repository ID `R_kgDOS32qVA`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the existing card as the preview. |
 | B1 | H1 | 3 | 3 | One published H1 reads Linux Taskbar Window Count for GNOME Shell. | — |
 | B2 | Value proposition | 3 | 3 | The opening definition explains per-app window counts on taskbar icons by monitor and workspace. | — |
-| B3 | Badges | 2 | 2 | All three opening activity badges and the three Ubuntu, GNOME and MIT badges resolved with their destinations. Activity labels showed yesterday, 22/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three opening activity badges and the three Ubuntu, GNOME and MIT badges resolved with their destinations. Activity labels showed yesterday, 22/month and zero open. Update on 2026-12-29 — At `4052d6f`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 3 | The published window-count-scope SVG returned HTTP 200. Its alt text explains which monitor shows a count of three. | — |
 | B5 | Instant start | 2 | 1 | The published quickstart's component command ran in a clean clone and listed badge position and count threshold. The published example starts from an existing checkout. | Publish the local three-command clone-and-preview example. |
 | B6 | Navigation | 2 | 2 | The 409-line README includes a contents list and 14 valid section anchors. | — |
@@ -55,43 +56,44 @@
 | H2 | Directories and lists | 3 | 0 | The exact canonical slug search and published Awesome GNOME list did not show a listing. | Review directory fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | No separate canonical write-up was verified. The published page contains the install and verification guides. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 01276da 2026-12-07 Merge branch 'feat/linux_taskbar_window_count_build-pins' matches origin/master. GitHub pushedAt=2026-12-07T21:24:14Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 4052d6f 2026-12-29 Merge branch 'docs/linux_taskbar_window_count_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:31Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | No GitHub releases and no published stable-release statement. | Recheck after an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL returned zero pinned issues and zero discussions. | Publishing a pinned quickstart requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-GitHub's API head matched the fetched origin/master.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `4052d6f69e63f9faa1ec3d652684e1bda98b054f`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
 git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   01276da 2026-12-07 Merge branch 'feat/linux_taskbar_window_count_build-pins'
+*   4052d6f 2026-12-29 Merge branch 'docs/linux_taskbar_window_count_guidance'
 |\
-| * a980f64 2026-12-07 fix(scripts): pin rust:1.99.1-bookworm image in build_wwc_tools.sh
-* |   7c37364 2026-12-07 Merge branch 'feat/linux_taskbar_window_count_loader-pin'
-|\ \
-| |/
-|/|
-| * 617b70d 2026-12-07 fix(linux_taskbar_window_count): hash-verify the runtime-sourced support file before sourcing
+| * b91083c 2026-12-29 docs: explain how to activate updated window count code
+| * 7b6a660 2026-12-29 fix: preserve generated installer helper executable mode
 |/
-*   165375f 2026-12-01 Merge branch 'docs/linux_taskbar_window_count_membership-links'
+*   7460c09 2026-12-29 Merge branch 'docs/linux_taskbar_window_count_installer-performance'
 |\
-| * 4ec6266 2026-12-01 docs: link to Mt_stack from README
+| * 88ab69f 2026-12-29 docs(linux_taskbar_window_count): guide efficient installer updates
 |/
-*   7614d02 2026-11-28 Merge branch 'fix/linux_taskbar_window_count_preview-without-build'
+*   0c3fb6a 2026-12-28 Merge branch 'docs/linux_taskbar_window_count_shell-reload-guidance'
 |\
-| * 933617d 2026-11-28 docs: describe build-free window-count menu cancellation
-* | 88351d9 2026-11-28 Merge branch 'fix/linux_taskbar_window_count_preview-without-build'
-|\|
-| * 3568d60 2026-11-28 fix: defer window-count tools until menu confirmation
+| * 9de7862 2026-12-28 docs(agents): require audible gnome-shell-reload after extension edits
 |/
-*   1b4660a 2026-11-25 Merge branch 'docs/linux_taskbar_window_count_mt-stack-seo'
+*   cafebcc 2026-12-25 Merge branch 'chore/linux_taskbar_window_count_refresh-installer-support'
 |\
-| * 3de8780 2026-11-25 docs: explain GNOME taskbar window counts
+| * 9fdb4f4 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   627924b 2026-12-25 Merge branch 'refactor/linux_taskbar_window_count_rust-overhaul'
+|\
+| * 30349d9 2026-12-25 fix(installer): stop announcing variables the installer ignores
+| * 204e3aa 2026-12-25 refactor(installer): run the whole installer from the Rust helper
 |/
 ```
 
@@ -161,7 +163,6 @@ The [published README](https://github.com/mikaeltorni/linux_taskbar_window_count
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | Branch `docs/linux_taskbar_window_count_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
 | Set custom social preview | Prepared and visually checked diagram export. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 
 ## Round history
