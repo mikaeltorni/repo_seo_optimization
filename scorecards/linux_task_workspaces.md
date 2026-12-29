@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_task_workspaces>
 - Round: 4   Date: 2026-12-08   Score: 56.2/100 (45.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `8f21b611c165794e663f5069547a45071787ec5e`. GitHub repository ID `R_kgDOU-z5AQ`; visibility public.
+- GitHub default branch: `master` at `91d90e58692ad4eb9ed7a6849c80cf24e5fd70a6` on 2026-12-29. Public repository ID `R_kgDOU-z5AQ`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -24,7 +25,7 @@
 | A5 | Social preview | 3 | 1.5 | The published `docs/social-card.png` measures 1280 × 640. GitHub has no custom preview. | Set the reviewed card. |
 | B1 | H1 | 3 | 3 | The rendered opening has one H1, Linux Task Workspaces — GNOME workspace and tmux snapshot CLI. | — |
 | B2 | Value proposition | 3 | 3 | The opening describes GNOME workspace and tmux snapshots for named task layouts. | — |
-| B3 | Badges | 2 | 1 | All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. | Recheck the web destination with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — All three badge images loaded. Graph and issue destinations returned 200. The browser history URL returned 429 and the branch API returned its exact SHA. Update on 2026-12-29 — At `91d90e5`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening has no project diagram or screenshot. | Show the actual component catalog or a representative interface. |
 | B5 | Instant start | 2 | 1 | The installer catalog listed `task_workspaces` in a fresh anonymous clone. The published opening lacks a complete read-only clone-to-catalog example. | Show the clone and component query together. |
 | B6 | Navigation | 2 | 2 | The opening offers navigation and all 2 internal anchors resolve. | — |
@@ -56,43 +57,46 @@
 | H2 | Directories and lists | 3 | 0 | Exact-name searches did not establish a qualifying independent list. GitHub topic pages and generic mirrors are not independent listings. | Check listing eligibility before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | No qualifying project write-up was verified outside the source README. | Assess a dedicated guide if needed. |
 | H4 | Profile surfaces | 2 | 0 | The project is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 8f21b61 2026-12-08 Merge commit '15882b2512ce35dcfafcdbfb0beda19a6bb6e631' into chore/linux_task_workspaces_stack-publish matches origin/main. GitHub pushedAt=2026-12-07T22:16:28Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 91d90e5 2026-12-29 Merge branch 'docs/linux_task_workspaces_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:20Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no independent release cadence was established. | Revisit at a supported release. |
 | I3 | Triage | 1 | 1 | Issues are enabled. GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | GitHub reports zero pinned issues and zero discussions. Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `91d90e58692ad4eb9ed7a6849c80cf24e5fd70a6`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   8f21b61 2026-12-08 Merge commit '15882b2512ce35dcfafcdbfb0beda19a6bb6e631' into chore/linux_task_workspaces_stack-publish
+*   91d90e5 2026-12-29 Merge branch 'docs/linux_task_workspaces_guidance'
 |\
-| * 15882b2 2026-11-25 docs: improve public installation discovery
-* |   d1bba92 2026-12-07 Merge branch 'fix/linux_task_workspaces_rustup-pin'
-|\ \
-| * | 14341d4 2026-12-07 fix(installer): pin rustup bootstrap to verified rustup-init 1.29.3
-* | |   3133156 2026-12-07 Merge branch 'feat/linux_task_workspaces_loader-pin'
-|\ \ \
-| * | | 8a803ef 2026-12-07 fix(installer-support): resolve loader pin to framework commit SHA
-| * | | 9676daa 2026-12-07 fix(linux_task_workspaces): pin vendored framework ref and sha256-verify downloaded support files
-| |/ /
-* | |   ad004d5 2026-12-07 Merge branch 'fix/linux_task_workspaces_canonical-repository-names'
-|\ \ \
-| |/ /
-|/| |
-| * | e20ac8f 2026-12-07 docs: use current MT Stack repository names
-|/ /
-* |   5d0df74 2026-12-02 Merge branch 'docs/linux_task_workspaces_stack-dependencies'
-|\ \
-| * | f6ce727 2026-12-02 docs: explain Mt_stack installation prerequisites
-|/ /
-* |   738b8c2 2026-11-28 Merge branch 'fix/linux_task_workspaces_tmux-printable-formats'
-|\ \
+| * 0bb5ed2 2026-12-29 docs: clarify GNOME activation and tmux requirements
+|/
+*   dda3278 2026-12-29 Merge branch 'docs/linux_task_workspaces_installer-performance'
+|\
+| * 838be5c 2026-12-29 docs(linux_task_workspaces): guide efficient installer updates
+|/
+*   1071fea 2026-12-25 Merge branch 'chore/linux_task_workspaces_refresh-installer-support'
+|\
+| * f33179e 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   933824e 2026-12-25 Merge branch 'refactor/linux_task_workspaces_rust-overhaul'
+|\
+| * d52c7a9 2026-12-25 test(installer): replace Bash contract scripts with Rust tests
+| * 6f7e41d 2026-12-25 refactor(installer): move post-build installation steps to Rust
+|/
+*   6e9f44c 2026-12-24 Merge branch 'docs/linux_task_workspaces_complete-setup-docs'
+|\
+| * 75d1ddc 2026-12-24 docs: cover persistent settings, logs and full removal
+|/
+*   b86fc13 2026-12-23 Merge docs/linux_task_workspaces_user-friendly-readme
+|\
 ```
 
 ### Verified local changes
@@ -160,7 +164,6 @@ The [published README](https://github.com/mikaeltorni/linux_task_workspaces/blob
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | Review `00118da` contains `CITATION.cff`. | After approval, run `git -C /home/mk/projects/.worktrees/linux_task_workspaces/linux_task_workspaces_docs-citation-publication push origin 00118dabcc1fb4a9cc9f928d87967c56546a7631:refs/heads/main`. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
