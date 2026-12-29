@@ -351,3 +351,19 @@ edits are authorized. Keep published scores tied to published evidence.
   actual results and gaps. Separate local and published versions, previews and
   installs, detection and observed behavior. When defaults change, compare the
   exact selections and label older runs with their original scope.
+
+## Manual to-do list for the user
+
+End each review with a short, prioritized checklist printed in the reply.
+Include only outstanding actions that need the user’s access, judgment or
+explicit approval, plus work they asked to defer. For each item, name the
+repository, what to do and how to tell it is done. Combine duplicate items
+across repositories. Say when no manual action remains.
+
+For visual tools, identify useful screenshots and a short demonstration
+video, with the exact view or interaction to capture and any private data
+to hide. Leave capture, release management, tagging and publication to the
+user unless explicitly requested. Include relevant release decisions and
+missing real-device checks. Do not generate a separate TODO file or issue.
+Keep required scorecard evidence and Pending user actions in their usual
+sections. Never list completed work as a manual task.
