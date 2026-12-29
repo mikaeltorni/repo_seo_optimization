@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_codex_token_counter_dep>
 - Round: 1   Date: 2026-12-15   Score: 50.6/100 (41.0/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master`, public ID `R_kgDOWToPfg`.
+- GitHub default branch: `master` at `ebdeb87c4a09aa7fe94b8c72856e9a1b0ef0cfc3` on 2026-12-29. Public repository ID `R_kgDOWToPfg`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 Linux Codex token counter, local rollout usage, rolling Git commit counts.
@@ -18,7 +19,7 @@ Linux Codex token counter, local rollout usage, rolling Git commit counts.
 | A5 | Social preview | 3 | 0 | No custom Open Graph image. | — |
 | B1 | H1 | 3 | 3 | H1 names the Linux Codex counter. | — |
 | B2 | Value proposition | 3 | 3 | Opening explains local usage and the two consumers. | — |
-| B3 | Badges | 2 | 2 | Three activity badges at 982b3bf. Images, issues and activity returned HTTP 200. Commits page returned 429, API verified. | — |
+| B3 | Badges | 2 | 2 | Scored round — Three activity badges at 982b3bf. Images, issues and activity returned HTTP 200. Commits page returned 429, API verified. Update on 2026-12-29 — At `ebdeb87`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | No screenshot or sample output. | — |
 | B5 | Instant start | 2 | 2 | Two runnable commands in the opening. | — |
 | B6 | Navigation | 2 | 1 | Two descriptive H2 headings, no contents list. | — |
@@ -50,35 +51,45 @@ Linux Codex token counter, local rollout usage, rolling Git commit counts.
 | H2 | Directories and lists | 3 | 0 | No directory listing linked. | — |
 | H3 | Canonical write-up | 2 | 0 | No separate write-up linked. | — |
 | H4 | Profile surfaces | 2 | 0 | No profile promotion verified. | — |
-| I1 | Activity | 2 | 2 | See graph below. 982b3bf 2026-12-15 Merge counter documentation. pushedAt 2026-12-14T22:40:53Z. | — |
+| I1 | Activity | 2 | 2 | Published HEAD ebdeb87 2026-12-29 Merge branch 'docs/linux_codex_token_counter_dep_installer-performance' matches origin/master. GitHub pushedAt=2026-12-29T13:22:35Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | No release listed. | — |
 | I3 | Triage | 1 | 1 | GitHub reported zero issues. | — |
 | I4 | Entry point | 1 | 0 | No pinned issue identified. | — |
 
 ### Recent default-branch commit graph (I1 evidence)
 
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `ebdeb87c4a09aa7fe94b8c72856e9a1b0ef0cfc3`.
+The published tree does not include a root `CITATION.cff`. The README links to MT Stack.
+
+```bash
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
+```
+
 ```text
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master | sed 's/[[:space:]]*$//'
-*   982b3bf 2026-12-15 Merge counter documentation
+*   ebdeb87 2026-12-29 Merge branch 'docs/linux_codex_token_counter_dep_installer-performance'
 |\
-| * 6b19384 2026-12-15 docs: link counter activity and issue history
+| * 3c67f63 2026-12-29 docs(linux_codex_token_counter_dep): guide efficient installer updates
 |/
-*   5837d19 2026-12-13 Merge branch 'fix/linux_codex_token_counter_dep_shared-local-commits'
+*   ef1d870 2026-12-25 Merge branch 'chore/linux_codex_token_counter_dep_refresh-installer-support'
 |\
-| * 4897043 2026-12-13 docs: explain local branch and calendar counts
-* | 22bd580 2026-12-13 Merge branch 'fix/linux_codex_token_counter_dep_shared-local-commits'
-|\|
-| * eee9d03 2026-12-13 fix: share local branch history across activity counters
+| * 3947b68 2026-12-25 chore(installer): refresh shared installer support
 |/
-*   81b46df 2026-12-13 Merge branch 'fix/linux_codex_token_counter_dep_rolling-project-commits'
+*   7f902c7 2026-12-25 Merge branch 'refactor/linux_codex_token_counter_dep_rust-overhaul'
 |\
-| * 04a1846 2026-12-13 docs: explain the rolling Git query
-* | 508fd95 2026-12-13 Merge branch 'fix/linux_codex_token_counter_dep_rolling-project-commits'
-|\|
-| * 31d84a6 2026-12-13 fix: count unique project commits in the rolling window
+| * 486c598 2026-12-25 perf: read project commit histories concurrently
+| * 2cc733f 2026-12-25 perf: skip unrelated rollout lines before parsing
 |/
-* da8a01b 2026-12-12 docs: clarify the rolling query and retain source attribution
-* 86ed5a1 2026-12-12 perf: skip inactive rollouts in rolling token queries```
+*   73ca623 2026-12-24 Merge branch 'docs/linux_codex_token_counter_dep-complete-setup-docs'
+|\
+| * 3934ce3 2026-12-24 docs: complete setup, configuration and removal instructions
+|/
+*   90154bc 2026-12-23 Merge branch 'docs/linux_codex_token_counter_dep_user-friendly-readme'
+|\
+| * af5a520 2026-12-23 docs: add requirements, install steps and FAQ to README
+|/
+*   b52942a 2026-12-23 Merge branch 'refactor/linux_codex_token_counter_dep_clean-code-round2'
+|\
+```
 
 ## Not applicable
 Central exclusions cover D2, E2–E4 and F1–F5.
