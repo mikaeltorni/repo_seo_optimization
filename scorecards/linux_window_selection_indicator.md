@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/linux_window_selection_indicator>
 - Round: 4   Date: 2026-12-08   Score: 53.7/100 (43.5/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `master` at `7fb406af633bc9384adb3be5b5d5594d60ef4e6b`. GitHub repository ID `R_kgDOUks40g`; visibility public.
+- GitHub default branch: `master` at `9da7be8e841994ec7cdf4e479e8983104ef0cf8e` on 2026-12-29. Public repository ID `R_kgDOUks40g`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 | Role | Terms | Why |
@@ -23,7 +24,7 @@
 | A5 | Social preview | 3 | 1.5 | GitHub usesCustomOpenGraphImage is false. The published social card is 1280 × 640. | Set the reviewed card as the preview. |
 | B1 | H1 | 3 | 3 | The README opens with one H1, Linux Window Selection Indicator — GNOME focused-window outline. | — |
 | B2 | Value proposition | 3 | 3 | The first prose sentence describes a visible outline that follows the focused window and identifies the GNOME audience. | — |
-| B3 | Badges | 2 | 2 | All three activity badge images and destinations returned 200. Labels read yesterday, 18/month and zero open. | — |
+| B3 | Badges | 2 | 2 | Scored round — All three activity badge images and destinations returned 200. Labels read yesterday, 18/month and zero open. Update on 2026-12-29 — At `9da7be8`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The opening shows commands and descriptions without an illustration, recording or screenshot. | Add a visual only if it clarifies the workflow. |
 | B5 | Instant start | 2 | 1 | The expected component appeared when the catalog command ran in a new public clone. The published preview starts from an existing checkout. | Show the clone and checkout commands. |
 | B6 | Navigation | 2 | 2 | The 268-line guide has a navigation row and 4 verified internal links. | — |
@@ -55,46 +56,46 @@
 | H2 | Directories and lists | 3 | 0 | Current web searches did not establish an independent directory listing for the canonical project. | Check listing fit before drafting a submission. |
 | H3 | Canonical write-up | 2 | 0 | Published coverage inspected is the repository README and repository links. A separate canonical onboarding article was not verified. | Evaluate a distinct guide if readers need one. |
 | H4 | Profile surfaces | 2 | 0 | The repository is absent from the four public profile pins and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 7fb406a 2026-12-08 Merge commit '15c47a8b62c6baeae03527ca352652ccd63e097d' into chore/linux_window_selection_indicator_stack-publish matches origin/master. GitHub pushedAt=2026-12-07T22:16:31Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 9da7be8 2026-12-29 Merge branch 'docs/linux_window_selection_indicator_guidance' matches origin/master. GitHub pushedAt=2026-12-29T16:39:34Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists no releases. The README documents tested GNOME versions without a stable release declaration. | Revisit on an approved release. |
 | I3 | Triage | 1 | 1 | GitHub GraphQL shows zero open issue and pull request records. | — |
 | I4 | Entry point | 1 | 0 | GitHub GraphQL shows zero pinned issues and zero discussions. | A pinned quickstart requires owner approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `9da7be8e841994ec7cdf4e479e8983104ef0cf8e`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/master'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   7fb406a 2026-12-08 Merge commit '15c47a8b62c6baeae03527ca352652ccd63e097d' into chore/linux_window_selection_indicator_stack-publish
+*   9da7be8 2026-12-29 Merge branch 'docs/linux_window_selection_indicator_guidance'
 |\
-| * 15c47a8 2026-11-25 docs: improve public installation discovery
-* |   b03316b 2026-12-07 Merge branch 'feat/linux_window_selection_indicator_loader-pin'
-|\ \
-| * | 7fa44c0 2026-12-07 fix: pin vendored framework downloads to the manifest source commit and sha256-verify them
-* | |   eda6a62 2026-12-07 Merge branch 'fix/linux_window_selection_indicator_canonical-repository-names'
-|\ \ \
-| |/ /
-|/| |
-| * | df9b790 2026-12-07 docs: use current MT Stack repository names
-|/ /
-* |   f70f511 2026-12-07 Merge branch 'docs/linux_window_selection_indicator_stack-attribution'
-|\ \
-| * | 9a1e311 2026-12-07 docs: link the MT Stack installer
-|/ /
-* |   7394082 2026-11-25 Merge branch 'docs/linux_window_selection_indicator_mt-stack-seo'
-|\ \
-| * | e124d42 2026-11-25 docs: improve public installation discovery
-|/ /
-* |   ba12752 2026-11-25 Merge branch 'docs/linux_window_selection_indicator_release-readiness'
-|\ \
-| |/
-|/|
-| * 70791be 2026-11-25 docs: prepare installation and release discovery
+| * b3b101f 2026-12-29 docs: clarify extension activation after login
 |/
+*   638e443 2026-12-29 Merge branch 'docs/linux_window_selection_indicator_installer-performance'
+|\
+| * 868a7f2 2026-12-29 docs(linux_window_selection_indicator): guide efficient installer updates
+|/
+*   1cd0e3d 2026-12-25 Merge branch 'chore/linux_window_selection_indicator_refresh-installer-support'
+|\
+| * 888e5d4 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   c19f6af 2026-12-25 Merge branch 'refactor/linux_window_selection_indicator_rust-overhaul'
+|\
+| * f837c44 2026-12-25 refactor: enable the extension with Rust instead of inline Python
+| * d792b1e 2026-12-25 refactor: rewrite the lwsi command in Rust
+|/
+*   2ffd04c 2026-12-24 Merge branch 'docs/linux_window_selection_indicator_complete-setup-docs'
+|\
+| * 28be217 2026-12-24 docs: complete setup, settings and removal steps
+|/
+*   af1b8d8 2026-12-23 Merge docs/linux_window_selection_indicator_user-friendly-readme
+|\
 ```
 
 ### Verified local changes
@@ -158,7 +159,6 @@ The [published README](https://github.com/mikaeltorni/linux_window_selection_ind
 ## Pending user actions
 | Action | Why it needs the user | Exact command or draft |
 | --- | --- | --- |
-| Publish the isolated documentation review | Branch `docs/linux_window_selection_indicator_seo-publication` contains the reviewed README and citation. Confirm publication approval and check the published base again. | In the review worktree, inspect `git diff origin/master..HEAD` and publish with `git push origin HEAD:refs/heads/master` after approval. |
 | Set the custom GitHub social preview | The verified 1280×640 card is checked into the published repository. | Upload `docs/social-card.png` in Settings → General → Social preview. |
 | Review packaging and promotion | New releases, profile changes, and third-party submissions require a separate publication decision. | Select a supported release or listing and verify its distribution before submission. |
 
