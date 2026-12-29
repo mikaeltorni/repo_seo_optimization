@@ -3,7 +3,8 @@
 - Canonical URL: <https://github.com/mikaeltorni/repo_seo_optimization>
 - Round: 3   Date: 2026-12-08   Score: 48.1/100 (39/81 raw, 0 penalty)
 - Verdict: in progress
-- GitHub default branch: `main` at `9150aa589c69e57895cf83fbcab0aa09540551a7`. GitHub repository ID `R_kgDOUFuCdA`; visibility public.
+- GitHub default branch: `master` at `352bcd00d057e460b85e1b3207686303b2608640` on 2026-12-29. Public repository ID `R_kgDOUFuCdA`.
+- The score and penalties reflect the dated round above. The 2026-12-29 publication check updates B3 and I1 evidence only.
 
 ## Keyword model
 
@@ -25,7 +26,7 @@
 | A5 | Social preview | 3 | 0 | GitHub has no custom preview and the published tree has no dedicated social card. | Prepare a project preview. |
 | B1 | H1 | 3 | 3 | The published README opens with one descriptive H1, repo_seo_optimization — Repository SEO Scorecards. | — |
 | B2 | Value proposition | 3 | 3 | The opening uses the live About definition and explains the project’s purpose. | — |
-| B3 | Badges | 2 | 1 | The three required badge images loaded with activity and issue data. Issue and activity pages returned 200. GitHub returned 429 for browser commit history, and the branch API returned the exact head. | Recheck browser history with a fresh quota. |
+| B3 | Badges | 2 | 1 | Scored round — The three required badge images loaded with activity and issue data. Issue and activity pages returned 200. GitHub returned 429 for browser commit history, and the branch API returned the exact head. Update on 2026-12-29 — At `352bcd0`, the README opening has Last commit, Commit activity and Issues. All three images and their three GitHub destinations returned HTTP 200. | — |
 | B4 | Visual proof | 3 | 0 | The published opening lacks a project screenshot or diagram. | Use verified visual evidence. |
 | B5 | Instant start | 2 | 2 | The documented clone and checker ran successfully against the published checkout. | — |
 | B6 | Navigation | 2 | 2 | The published guide is 169 lines. All rendered internal navigation links were verified. | — |
@@ -57,39 +58,47 @@
 | H2 | Directories and lists | 3 | 0 | Current exact-name searches did not identify a verified independent directory listing. | — |
 | H3 | Canonical write-up | 2 | 0 | No qualifying project write-up was verified outside the source README. | — |
 | H4 | Profile surfaces | 2 | 0 | The public profile pins omit this project and the profile README endpoint returned 404. | Profile placement requires owner approval. |
-| I1 | Activity | 2 | 2 | Published HEAD 9150aa5 2026-12-08 Merge branch 'fix/repo_seo_optimization_stack-inventory' matches origin/main. GitHub pushedAt=2026-12-08T13:08:17Z. See graph below. | — |
+| I1 | Activity | 2 | 2 | Published HEAD 352bcd0 2026-12-29 Merge branch 'docs/repo_seo_optimization_manual-list' matches origin/master. GitHub pushedAt=2026-12-29T16:40:13Z. See the graph below. | — |
 | I2 | Release cadence | 1 | 0 | GitHub lists zero releases and no announced stable milestone surfaced. | — |
 | I3 | Triage | 1 | 1 | Issues are enabled and GitHub reports zero open issues or pull requests. | — |
 | I4 | Entry point | 1 | 0 | No pinned issues or Discussions; Discussions are disabled. | A pinned entry requires approval. |
 
 ### Recent default-branch commit graph (I1 evidence)
 
-The GitHub API head matches the fetched remote-tracking ref.
+On 2026-12-29, GitHub’s commits API and the fetched `origin/master` agreed on `352bcd00d057e460b85e1b3207686303b2608640`.
+The published tree includes a root `CITATION.cff`. The README links to MT Stack.
+
+The previous publication instructions targeted an earlier branch state. Review any remaining changes against this published revision before choosing what to release.
 
 ```bash
-git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 'origin/main'
+git log --graph --oneline --date=short --no-decorate --pretty=format:'%h %ad %s' -n 12 origin/master
 ```
 
 ```text
-*   9150aa5 2026-12-08 Merge branch 'fix/repo_seo_optimization_stack-inventory'
+*   352bcd0 2026-12-29 Merge branch 'docs/repo_seo_optimization_manual-list'
 |\
-| * 3cc29b5 2026-12-08 docs(scorecard): record thesis quickstart and citation review
-* |   6e89e1b 2026-12-08 Merge branch 'docs/repo_seo_optimization_rename-runbook'
-|\ \
-| * | 70c5bab 2026-12-08 docs: document canonical checkout verification
-|/ /
-* | 34fea39 2026-12-08 Merge branch 'fix/repo_seo_optimization_stack-inventory'
-|\|
-| * 4c4c0ec 2026-12-08 docs(scorecard): record canonical ACC installer review
-* | d0acb9c 2026-12-08 Merge branch 'fix/repo_seo_optimization_stack-inventory'
-|\|
-| * e4f8d8d 2026-12-08 docs(scorecard): record linux_discord_rich_presence reader documentation review
-| * cb092ee 2026-12-08 docs(scorecard): record linux_keyboard_workflows reader documentation review
-| * 15d98ef 2026-12-08 docs(scorecard): record repo_seo_optimization reader documentation review
-* |   fba2dfd 2026-12-08 Merge branch 'docs/repo_seo_optimization_reader-questions'
-|\ \
-| * | d554be4 2026-12-08 docs: answer common setup and usage questions
-|/ /
+| * d0f12c4 2026-12-29 docs: print outstanding manual tasks at handoff
+|/
+*   15aee2e 2026-12-29 Merge branch 'docs/repo_seo_optimization_policy'
+|\
+| * df97c2f 2026-12-29 docs: require first-use, diagram, installer and evidence checks
+|/
+*   926fef1 2026-12-29 Merge branch 'docs/repo_seo_optimization_installer-performance'
+|\
+| * c70d774 2026-12-29 docs(repo_seo_optimization): guide efficient installer updates
+|/
+*   89cd8ff 2026-12-28 Merge branch 'docs/repo_seo_optimization_remove-smartgit'
+|\
+| * 5d20405 2026-12-28 docs: record desktop client configuration review
+|/
+*   625637f 2026-12-25 Merge branch 'chore/repo_seo_optimization_refresh-installer-support'
+|\
+| * 692a1fa 2026-12-25 chore(installer): refresh shared installer support
+|/
+*   91c6342 2026-12-25 Merge branch 'refactor/repo_seo_optimization_rust-overhaul'
+|\
+| * 86910c6 2026-12-25 refactor: convert the scorecard checker to Rust
+|/
 ```
 
 ### GitHub About and topics (2026-12-08)
@@ -212,7 +221,6 @@ The [published repository instructions](https://github.com/mikaeltorni/repo_seo_
 | Action | Why it needs the user | Exact command / draft |
 | --- | --- | --- |
 
-| Publish the isolated checker and citation review | The current review covers the scope above. | After approval, run `git -C /home/mk/projects/.worktrees/repo_seo_optimization/repo_seo_optimization_fix-checker-publication push origin e016e21b3b227d15c7d3ccbdd901780970006cbb:refs/heads/main`. |
 
 ## Round history
 
